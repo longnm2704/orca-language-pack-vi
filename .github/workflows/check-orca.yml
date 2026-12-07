@@ -4,7 +4,7 @@ name: Check Orca release
 
 on:
   schedule:
-    - cron: '17 2 * * *'
+    - cron: '0 2 * * *' # 09:00 Asia/Ho_Chi_Minh (UTC+7)
   workflow_dispatch:
 
 permissions:
