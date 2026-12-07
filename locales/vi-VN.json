@@ -15780,7 +15780,46 @@
             "staleCodexSessions_one": "{{count}} Phiên Codex vẫn còn trên tài khoản cũ.",
             "staleCodexSessions_other": "{{count}} Phiên Codex vẫn còn trên tài khoản cũ.",
             "windowWeeks": "{{value0}} tuần",
-            "zcodeUsageMenu": "Cách sử dụng ZCode"
+            "zcodeUsageMenu": "Cách sử dụng ZCode",
+            "c1df0d67ec": "Sử dụng Gemini",
+            "retryReset": "Thử lại",
+            "retryResetTooltip": "Đặt lại chưa hoàn tất. Thử lại sẽ không dùng một credit thứ hai.",
+            "useResetTooltip_one": "Dùng 1 trong {{count}} credit đặt lại",
+            "useResetTooltip_other": "Dùng 1 trong {{count}} credit đặt lại",
+            "resetClaudeLimitTitle": "Đặt lại giới hạn Claude?",
+            "claudeRetryResetTooltip": "Đặt lại chưa hoàn tất. Thử lại dùng cùng một yêu cầu.",
+            "claudeUseSingleKindTooltip": "Dùng 1 trong {{count}} {{kind}}",
+            "claudeUseMultiKindTooltip_one": "Dùng 1 trong {{count}} đặt lại giới hạn",
+            "claudeUseMultiKindTooltip_other": "Dùng 1 trong {{count}} đặt lại giới hạn",
+            "claudeLimitResetsAvailable_one": "{{count}} đặt lại giới hạn có sẵn",
+            "claudeLimitResetsAvailable_other": "{{count}} đặt lại giới hạn có sẵn",
+            "claudeResetKindSessionTitle": "Đặt lại 5 giờ",
+            "claudeResetKindWeeklyTitle": "Đặt lại hàng tuần",
+            "claudeResetKindFableTitle": "Đặt lại Fable",
+            "claudeResetKindFullTitle": "Đặt lại đầy đủ",
+            "claudeResetKindSession_one": "Đặt lại 5 giờ",
+            "claudeResetKindSession_other": "Đặt lại 5 giờ",
+            "claudeResetKindWeekly_one": "Đặt lại hàng tuần",
+            "claudeResetKindWeekly_other": "Đặt lại hàng tuần",
+            "claudeResetKindFable_one": "Đặt lại Fable",
+            "claudeResetKindFable_other": "Đặt lại Fable",
+            "claudeResetKindFull_one": "Đặt lại đầy đủ",
+            "claudeResetKindFull_other": "Đặt lại đầy đủ",
+            "claudeResetEffectSession": "điền lại giới hạn 5 giờ ngay bây giờ",
+            "claudeResetEffectWeekly": "điền lại giới hạn hàng tuần ngay bây giờ",
+            "claudeResetEffectFable": "trả lại những gì Fable đã dùng cho giới hạn hàng tuần",
+            "claudeResetEffectFull": "điền lại giới hạn 5 giờ và hàng tuần ngay bây giờ",
+            "claudeResetOptionLeft": "{{count}} còn lại",
+            "claudeResetOptionLeftUntil": "{{count}} còn lại · dùng trước {{date}}",
+            "claudeConfirmHostReset": "Điều này dùng một {{kind}} cho {{account}} trên {{host}} và {{effect}}.",
+            "claudeConfirmHostResetCount": "Điều này dùng một trong {{count}} {{kind}} cho {{account}} trên {{host}} và {{effect}}.",
+            "claudeConfirmAccountReset": "Điều này dùng một {{kind}} cho {{account}} và {{effect}}.",
+            "claudeConfirmAccountResetCount": "Điều này dùng một trong {{count}} {{kind}} cho {{account}} và {{effect}}.",
+            "claudeConfirmActiveReset": "Điều này dùng một {{kind}} cho tài khoản đang hoạt động và {{effect}}.",
+            "claudeConfirmActiveResetCount": "Điều này dùng một trong {{count}} {{kind}} cho tài khoản đang hoạt động và {{effect}}.",
+            "antigravityUsageMenu": "Sử dụng Antigravity",
+            "deepseekUsageMenu": "Số dư DeepSeek",
+            "copilotUsageMenu": "Sử dụng Copilot"
           },
           "StatusBarUsageChangeNotices": {
             "compactBody": "Một chỉ số tiêu đề cho mỗi nhà cung cấp. Chọn <detailed>Chi tiết</detailed> Trong menu Sử dụng để hiển thị nhiều giới hạn hơn.",
@@ -15833,7 +15872,9 @@
             "title": "Cách sử dụng",
             "usageDetails": "Chi tiết và lịch sử sử dụng",
             "usageUnavailable": "Không sử dụng được",
-            "wslUsageNotShown": "Chưa hiển thị mức sử dụng WSL"
+            "wslUsageNotShown": "Chưa hiển thị mức sử dụng WSL",
+            "refreshProvider": "Làm mới sử dụng {{provider}}",
+            "refreshing": "Đang làm mới…"
           },
           "WorkspaceSpaceCompactPanel": {
             "0582df6d2e": "Quét",
@@ -16072,6 +16113,11 @@
             },
             "zcode": {
               "mcp": "MCP"
+            },
+            "deepseek": {
+              "expired": {
+                "apiKey": "Khóa API DeepSeek đã bị từ chối. Hãy thay thế nó trong Cài đặt."
+              }
             }
           },
           "usagePercentageLabel": {
@@ -16135,6 +16181,16 @@
           },
           "workspaceSpaceGitRefresh": {
             "ownerUnavailable": "Chủ sở hữu không gian làm việc không còn nữa"
+          },
+          "prepaidBalance": {
+            "balanceTitle": "Số dư",
+            "noBalanceEntries": "Không có số dư nào được báo cáo",
+            "insufficientBalance": "Không đủ số dư để gọi API",
+            "currencyBalance": "Số dư ({{currency}})",
+            "toppedUp": "Đã nạp {{amount}}",
+            "granted": "Đã cấp {{amount}}",
+            "splitShort": "({{toppedUp}} đã nạp · {{granted}} đã cấp)",
+            "insufficientShort": "Không đủ số dư"
           }
         }
       },
