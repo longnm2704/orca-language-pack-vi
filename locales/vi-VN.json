@@ -27945,13 +27945,21 @@
         "nameTaken": "Đã có máy chủ tên {{name}}. Hãy chọn tên khác.",
         "sourceHint": "Dán URL máy chủ, lệnh khởi động hoặc cấu hình, hoặc tự nhập thông tin chi tiết.",
         "sourceLabel": "URL máy chủ, lệnh khởi động hoặc cấu hình",
-        "title": "Máy chủ tùy chỉnh"
+        "title": "Máy chủ tùy chỉnh",
+        "found_one": "Tìm thấy {{count}} máy chủ",
+        "found_other": "Tìm thấy {{count}} máy chủ"
       },
       "description": "Các máy chủ mà agent của bạn có thể sử dụng. Thay đổi áp dụng cho phiên mới.",
       "empty": {
         "copied": "Đã sao chép {{count}} máy chủ từ {{host}}",
         "copyFrom": "Sao chép từ {{host}}",
-        "title": "Không có máy chủ MCP trên {{host}}"
+        "title": "Không có máy chủ MCP trên {{host}}",
+        "copying": "Đang sao chép…",
+        "copyNote": "Sao chép địa chỉ và lệnh từ {{host}}. Các khóa và lần đăng nhập đã lưu không được sao chép.",
+        "copied_one": "Đã sao chép {{count}} máy chủ từ {{host}}",
+        "copied_other": "Đã sao chép {{count}} máy chủ từ {{host}}",
+        "copiedPartial": "Đã sao chép {{copied}} của {{total}} máy chủ trước khi xảy ra lỗi: {{reason}}",
+        "copyProgress": "Đang sao chép các máy chủ từ {{host}} ({{done}} của {{total}})… Các khóa và lần đăng nhập đã lưu không được sao chép."
       },
       "found": {
         "actions": "Thao tác {{name}}",
@@ -27962,14 +27970,24 @@
         "onlyIn": "Chỉ {{agents}} · {{projects}}",
         "open": "Mở",
         "summary": "Đã tìm thấy {{count}} máy chủ trong {{agents}}",
-        "title": "Trong các agent của bạn"
+        "title": "Trong các agent của bạn",
+        "moved": "Đã di chuyển {{name}} sang Orca",
+        "movedMany_one": "Đã di chuyển {{count}} máy chủ sang Orca",
+        "movedMany_other": "Đã di chuyển {{count}} máy chủ sang Orca",
+        "movedPartial": "Đã di chuyển {{moved}} của {{total}} máy chủ trước khi xảy ra lỗi: {{reason}}",
+        "summary_one": "Tìm thấy {{count}} máy chủ trong {{agents}}",
+        "summary_other": "Tìm thấy {{count}} máy chủ trong {{agents}}"
       },
       "fromPlugins": "Từ các plugin",
       "launch": {
         "args": "Đối số",
         "command": "Lệnh",
         "env": "Môi trường",
-        "title": "Ra mắt"
+        "title": "Ra mắt",
+        "loading": "Đang đọc chi tiết máy chủ…",
+        "argsFixedHint": "Các đối số này chứa ký tự đặc biệt hoặc ngắt dòng và không thể chỉnh sửa trực tiếp.",
+        "name": "Tên",
+        "argsInvalid": "Kiểm tra dấu ngoặc chưa đóng hoặc toán tử shell không được hỗ trợ."
       },
       "loading": "Đang đọc máy chủ MCP…",
       "move": {
@@ -27977,20 +27995,28 @@
         "allTitle": "Di chuyển {{count}} máy chủ sang Orca?",
         "confirm": "Di chuyển",
         "line": "Orca dùng một mục mới hoặc hiện có trong danh sách máy chủ MCP của máy này. Orca cố xóa các bản sao đủ điều kiện khỏi cài đặt của {{agents}}. Trước khi xóa mục khỏi tệp cài đặt, Orca sẽ sao lưu tệp đó.",
-        "title": "Di chuyển {{name}} sang Orca?"
+        "title": "Di chuyển {{name}} sang Orca?",
+        "allTitle_one": "Di chuyển {{count}} máy chủ sang Orca?",
+        "allTitle_other": "Di chuyển {{count}} máy chủ sang Orca?"
       },
       "pasteRefused": "Địa chỉ đó không thuộc phiên đăng nhập này.",
       "remove": {
         "button": "Xóa máy chủ",
         "confirm": "Gỡ bỏ",
         "line": "Các phiên mới trên {{host}} sẽ không có máy chủ này. Các giá trị đã lưu và thông tin đăng nhập của máy chủ sẽ bị xóa.",
-        "title": "Xóa {{name}}?"
+        "title": "Xóa {{name}}?",
+        "removing": "Đang xóa…"
       },
       "repo": {
         "add": "Thêm máy chủ cho kho mã này",
         "files": "Từ các tệp của kho mã này",
         "on": "Bật trong kho mã này",
-        "open": "Mở {{file}}"
+        "open": "Mở {{file}}",
+        "inheritedDescription": "Kế thừa các máy chủ MCP toàn cục được bật cho tất cả không gian làm việc trên {{host}}. Bật/tắt một máy chủ dưới đây để ghi đè tại đây.",
+        "manageGlobal": "Quản lý toàn cục",
+        "scopeInherited": "Đã kế thừa",
+        "scopeOffHere": "Tắt ở đây",
+        "scopeOnlyHere": "Ghi đè dự án"
       },
       "shared": {
         "line": "Dùng ít bộ nhớ hơn. Máy chủ chạy ngoài thư mục không gian làm việc.",
@@ -28012,14 +28038,36 @@
         "sharedOff": "{{name}} chạy một lần mỗi phiên",
         "sharedOn": "{{name}} dùng chung một tiến trình",
         "signedOut": "Đã đăng xuất khỏi {{name}}",
-        "workspaces": "{{name}}: {{workspaces}}"
+        "workspaces": "{{name}}: {{workspaces}}",
+        "addedMany_one": "{{count}} máy chủ đã thêm",
+        "addedMany_other": "{{count}} máy chủ đã thêm"
       },
       "unsupported": "Máy chủ MCP không khả dụng trên {{host}}.",
       "workspaces": {
         "later": "Không gian làm việc được thêm sau",
         "title": "Các không gian làm việc"
       },
-      "yours": "Của bạn"
+      "yours": "Của bạn",
+      "status": {
+        "ready": "Kết nối đã xác thực",
+        "notChecked": "Chưa kiểm tra"
+      },
+      "refresh": "Làm mới",
+      "retry": "Thử lại",
+      "unreadableOnHost": "Lần đăng nhập hoặc khóa đã lưu không thể mở trên {{host}}",
+      "checkingConnection": "Đang kiểm tra kết nối…",
+      "checkConnection": "Kiểm tra kết nối",
+      "serverFallbackTitle": "Máy chủ MCP",
+      "backToList": "Quay lại danh sách máy chủ MCP",
+      "openServer": "Mở {{name}}",
+      "signInStarting": "Đang bắt đầu đăng nhập…",
+      "signInChecking": "Đang kiểm tra {{app}}…",
+      "unreachable": "Không thể kết nối đến {{host}}. Kiểm tra xem nó có đang trực tuyến và đã kết nối, sau đó thử lại.",
+      "folder": {
+        "on": "Bật trong thư mục này",
+        "add": "Thêm một máy chủ cho thư mục này",
+        "files": "Từ các tệp của thư mục này"
+      }
     },
     "mobile": {
       "teamDisabledRelay": "Nhóm của bạn đã tắt Orca Relay. Hãy dùng LAN."
