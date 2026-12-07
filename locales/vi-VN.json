@@ -25771,7 +25771,9 @@
       "agents": "Agent",
       "orca": "Cá kình",
       "otherTerminals": "Các terminal khác",
-      "privateBytes": "Bộ nhớ được Orca, trình duyệt, agent và terminal sử dụng"
+      "privateBytes": "Bộ nhớ được Orca, trình duyệt, agent và terminal sử dụng",
+      "browser": "Trình duyệt",
+      "teammates": "Đồng đội"
     },
     "pty": {
       "agentOwnership": "Bằng chứng về quyền sở hữu của agent",
@@ -25807,11 +25809,45 @@
       "unavailable": "Không có sẵn",
       "unbound": "Không có tab",
       "unverifiableEnd": "Không thể xác minh: chủ nhà không thể xác nhận kết quả. terminal có thể vẫn đang chạy.",
-      "workspace": "Không gian làm việc"
+      "workspace": "Không gian làm việc",
+      "agentRunning": "Agent đang chạy",
+      "workStarted": "Đã bắt đầu công việc. Sử dụng Kết thúc tất cả lại để xem lại.",
+      "project": "Dự án",
+      "process": "Quá trình được nhìn thấy gần nhất",
+      "notInTab": "Không trong tab",
+      "count_one": "{{count}} PTY",
+      "count_other": "{{count}} PTY",
+      "endAllNamed": "Kết thúc tất cả PTY trong {{group}}",
+      "checkingProcesses": "Đang kiểm tra quá trình…",
+      "refreshFailed": "Không thể làm mới. Hiển thị các PTY quan sát gần nhất.",
+      "selected": "Đã chọn",
+      "selectedCount": "{{count}} đã chọn",
+      "clearSelection": "Xóa",
+      "endCount": "Kết thúc {{count}}",
+      "notEnded": "Chưa kết thúc",
+      "endRefusedCount_one": "Không thể kết thúc {{count}} terminal.",
+      "endRefusedCount_other": "Không thể kết thúc {{count}} terminal."
     },
     "refresh": "Làm mới",
     "sharedAgentProcesses": "Tiến trình agent dùng chung",
-    "trackedMemoryOfCapacity": "Đang theo dõi {{tracked}} trên tổng {{capacity}} RAM vật lý"
+    "trackedMemoryOfCapacity": "Đang theo dõi {{tracked}} trên tổng {{capacity}} RAM vật lý",
+    "browserProcesses": "Tab trình duyệt",
+    "homeFolder": "Thư mục chính",
+    "moreActions": "Thao tác khác",
+    "stale": "Cũ",
+    "restartLocalMenu": "Khởi động lại daemon cục bộ…",
+    "noWorkspacesRunning": "Không có không gian làm việc hoặc agent nào đang chạy",
+    "terminalsWithNoTab_one": "{{count}} terminal không có tab",
+    "terminalsWithNoTab_other": "{{count}} terminal không có tab",
+    "endTerminalsWithNoTab_one": "Kết thúc {{count}} terminal không có tab",
+    "endTerminalsWithNoTab_other": "Kết thúc {{count}} terminal không có tab",
+    "killAllSessionsMenu": "Kết thúc tất cả phiên…",
+    "memoryUnavailable": "Bộ nhớ không khả dụng",
+    "terminalsNotMeasured_one": "{{count}} terminal chưa được đo",
+    "terminalsNotMeasured_other": "{{count}} terminal chưa được đo",
+    "unmeasuredTerminals": "Terminal chưa được đo",
+    "sharedWithTeammates": "Chia sẻ với đồng đội",
+    "teammateTerminal": "Terminal"
   },
   "runtime": {
     "compat": {
