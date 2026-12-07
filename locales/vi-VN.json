@@ -643,7 +643,9 @@
       },
       "ComposerParentWorktreePicker": {
         "noMatches": "Không có kết quả phù hợp.",
-        "searchPlaceholder": "Tìm kiếm không gian làm việc..."
+        "searchPlaceholder": "Tìm kiếm không gian làm việc...",
+        "nestUnder": "Gom vào",
+        "none": "Không"
       },
       "FirstLaunchBanner": {
         "94cc673726": "Hiểu rồi",
@@ -1039,7 +1041,8 @@
         "openOnLinear": "Mở trên Linear",
         "openWorkspace": "Không gian làm việc mở",
         "startNewWorkspace": "Bắt đầu không gian làm việc mới",
-        "workspaceSection": "Không gian làm việc"
+        "workspaceSection": "Không gian làm việc",
+        "issueUpdated": "Cập nhật vào {{time}}"
       },
       "LinearItemDrawer": {
         "0190b760c1": "Mở ở dạng Linear",
@@ -1097,7 +1100,15 @@
         "ownershipUnknownShort": "Chưa sẵn sàng để tiếp tục.",
         "supersededShort": "Có công việc mới sau khi khởi động lại.",
         "unconfirmedShort": "Không thể xác nhận đã tiếp tục.",
-        "unsupportedShort": "Orca không thể tiếp tục agent này."
+        "unsupportedShort": "Orca không thể tiếp tục agent này.",
+        "mayStillRunShort": "Agent của nó có thể vẫn đang chạy.",
+        "notSignedInShort": "Chưa đăng nhập.",
+        "notInstalledShort": "Agent chưa được cài đặt.",
+        "conversationGoneShort": "Cuộc trò chuyện đã lưu của nó đã mất.",
+        "otherAccountShort": "Cuộc trò chuyện của nó đang ở tài khoản khác.",
+        "folderGoneShort": "Thư mục của nó đã mất.",
+        "startFailedShort": "Agent không bắt đầu.",
+        "commandNotRunnableShort": "Lệnh trong Cài đặt của nó không khởi động agent."
       },
       "NativeChatResumeOnRestartModal": {
         "activityApproval": "Đang chờ phê duyệt của bạn: {{value0}}",
@@ -1220,7 +1231,19 @@
         "sshAuthenticationFailed": "Xác thực SSH không thành công",
         "sshNotConnected": "SSH không được kết nối",
         "sshReconnectionFailed": "Kết nối lại SSH không thành công",
-        "waitForSetupBeforeAgent": "Đợi quá trình thiết lập hoàn tất trước khi khởi động agent"
+        "waitForSetupBeforeAgent": "Đợi quá trình thiết lập hoàn tất trước khi khởi động agent",
+        "manageHosts": "Quản lý máy chủ",
+        "branch": "Nhánh",
+        "branchAuto": "Tự động",
+        "addNote": "Thêm ghi chú",
+        "checkout": "Kiểm tra",
+        "moreOptions": "Thêm tùy chọn",
+        "fewerOptions": "Ít tùy chọn hơn",
+        "localOnly": "Chỉ cục bộ",
+        "needsGitRepo": "Cần một kho Git",
+        "editingPreset": "Đang chỉnh sửa cài đặt trước",
+        "unsavedChanges": "Có thay đổi chưa lưu",
+        "unsavedPresetCreateHint": "Có thay đổi cài đặt trước chưa lưu. Lưu hoặc hủy trong Nâng cao để tạo."
       },
       "NewWorkspaceComposerFooter": {
         "create": "Tạo"
@@ -1820,7 +1843,8 @@
         "ea2a41adbe": "Bạn đang dùng phiên bản mới nhất.",
         "ec8fe71cfc": "Cập nhật",
         "f58b5c57a6": "Mới:",
-        "moreSinceLastUpdate": "+{{count}} thêm kể từ lần cập nhật gần đây nhất của bạn"
+        "moreSinceLastUpdate": "+{{count}} thêm kể từ lần cập nhật gần đây nhất của bạn",
+        "2d6c3703a9": "Các phiên bản terminal và hầu hết các cuộc trò chuyện sẽ không bị gián đoạn trong quá trình cập nhật."
       },
       "WorktreeBaseFallbackDialog": {
         "description": "Tham chiếu theo dõi từ xa \"{{value0}}\" không khả dụng, vì vậy Orca đã sử dụng \"{{value1}}\" cục bộ thay thế. Không gian làm việc này có thể không bao gồm những thay đổi từ xa mới nhất.",
@@ -2054,7 +2078,8 @@
           "sharing": "Chia sẻ…",
           "signIn": "Đăng nhập",
           "signInAgain": "Đăng nhập lại",
-          "tryAgain": "Thử lại"
+          "tryAgain": "Thử lại",
+          "shareAnyway": "Vẫn chia sẻ"
         },
         "ArtifactPublishedLinkPanel": {
           "copyLink": "Sao chép liên kết",
@@ -2495,7 +2520,8 @@
           "runStatusSkippedMissed": "Đã bỏ qua",
           "runStatusSkippedNeedsInteractiveAuth": "Cần thông tin đăng nhập",
           "runStatusSkippedPrecheck": "Kiểm tra trước bị bỏ qua",
-          "runStatusSkippedUnavailable": "Không có sẵn"
+          "runStatusSkippedUnavailable": "Không có sẵn",
+          "nextRunDue": "Đến hạn"
         },
         "automationTargetAvailability": {
           "hostMismatch": "Máy chủ chạy đã lưu không còn khớp với thiết lập dự án này nữa."
@@ -3310,7 +3336,8 @@
           "doneAgo": "xong {{time}}",
           "justNow": "vừa rồi",
           "startedAgo": "đã bắt đầu {{time}}",
-          "timeAgo": "{{duration}} trước"
+          "timeAgo": "{{duration}} trước",
+          "noUpdateIn": "Không có cập nhật trong {{duration}}"
         },
         "DashboardAgentRowMessage": {
           "0a01046763": "bị gián đoạn",
@@ -3553,7 +3580,9 @@
           "f5cf81cec2": "Đang tải diff..."
         },
         "DiffSectionHeader": {
-          "8915726e93": "Sao chép đường dẫn"
+          "8915726e93": "Sao chép đường dẫn",
+          "expandSection": "Mở rộng {{name}}",
+          "collapseSection": "Thu gọn {{name}}"
         },
         "DiffViewer": {
           "593f2193f6": "Bản nháp này đã vượt quá giới hạn hiển thị an toàn nhưng vẫn có thể được lưu.",
@@ -3729,7 +3758,8 @@
           "e4683f70c4": "Hủy",
           "ec77985138": "Tìm trong bản xem trước đánh dấu",
           "f37b98999e": "Ghi chú này",
-          "f961e94057": "Sao chép ghi chú cho agent"
+          "f961e94057": "Sao chép ghi chú cho agent",
+          "sshChannelUnavailable": "Thiết bị này không thể mở tệp trên máy chủ SSH này nếu chưa kết nối máy chủ Orca."
         },
         "MarkdownTableOfContentsPanel": {
           "06357eea60": "Mục lục",
@@ -4194,6 +4224,11 @@
         },
         "useRichMarkdownReviewData": {
           "f9d2acd6b0": "Tất cả ghi chú chưa gửi"
+        },
+        "MarkdownImageCarousel": {
+          "label": "Hình ảnh xoay",
+          "roledescription": "xoay ảnh",
+          "unavailable": "Hình ảnh không có sẵn"
         }
       },
       "emulator": {
@@ -4235,7 +4270,9 @@
                 "6bd8dff42a": "Xoay",
                 "81b3571a07": "Kết nối",
                 "868c0f2938": "Đang làm việc…",
-                "e7a0d1897e": "Trang chủ"
+                "e7a0d1897e": "Trang chủ",
+                "statusConnected": "Đã kết nối",
+                "statusNotConnected": "Chưa kết nối"
               }
             },
             "screen": {
@@ -5481,7 +5518,8 @@
             "label": "Dự án",
             "listLabel": "Dự án",
             "noProjects": "Chưa có dự án nào.",
-            "projectDetail": "Dự án"
+            "projectDetail": "Dự án",
+            "manageProjects": "Quản lý dự án"
           },
           "RunTargetCombobox": {
             "browse": "Duyệt mục tiêu chạy",
@@ -5572,6 +5610,12 @@
                 }
               }
             }
+          },
+          "manageSettings": {
+            "discardTitle": "Bỏ các thay đổi chưa lưu?",
+            "discardForProjectsDescription": "Mở cài đặt dự án sẽ đóng biểu mẫu này và hủy các thay đổi chưa lưu của bạn.",
+            "discardForHostsDescription": "Mở cài đặt máy chủ sẽ đóng biểu mẫu này và hủy các thay đổi chưa lưu của bạn.",
+            "discardGenericDescription": "Rời khỏi biểu mẫu này sẽ hủy các thay đổi chưa lưu của bạn."
           }
         }
       },
@@ -6144,7 +6188,8 @@
             "selectedCount_one": "{{count}} đã chọn",
             "selectedCount_other": "{{count}} đã chọn",
             "stageCount": "Giai đoạn ({{count}})",
-            "unstageCount": "Bỏ khỏi vùng chờ ({{count}})"
+            "unstageCount": "Bỏ khỏi vùng chờ ({{count}})",
+            "clearSelection": "Xóa lựa chọn"
           },
           "ChecksPanel": {
             "058039787c": "Hủy",
@@ -6203,7 +6248,8 @@
             "da4d57c9c2": "Để trống để sử dụng {{value0}}."
           },
           "CreateHostedReviewComposer": {
-            "741ff8a0d2": "Push và tạo {{value0}}"
+            "741ff8a0d2": "Push và tạo {{value0}}",
+            "stopGeneratingDetails": "Dừng"
           },
           "CreateHostedReviewComposerFields": {
             "29732f2fb0": "PR mới",
@@ -16081,7 +16127,9 @@
           "TabGroupPanel": {
             "814fb04c43": "Đang tải trình chỉnh sửa...",
             "9acaf92093": "Hành động trong ngăn",
-            "closePaneColumn": "Đóng ngăn chia"
+            "closePaneColumn": "Đóng ngăn chia",
+            "addCommand": "Thêm lệnh…",
+            "addCommandOnHost": "Thêm lệnh trên {{value0}}…"
           },
           "useTabGroupCreationCommands": {
             "duplicateBrowserTabFailed": "Runtime được ghép nối không thể trùng lặp tab trình duyệt được quản lý."
@@ -16279,7 +16327,8 @@
             "sessionUnavailable": "Orca không thể gắn lại vào phiên terminal của khung này trên máy chủ. Mở một terminal mới để tiếp tục.",
             "sourceRestoring": "Đang kết nối lại terminal này — đầu ra của nó đang được thiết lập lại. Phiên vẫn đang chạy.",
             "terminalProcessLimit": "Hệ thống của bạn không thể bắt đầu một quá trình terminal khác. Đóng các terminal không sử dụng hoặc thoát khỏi các tiến trình không sử dụng, sau đó thử lại.",
-            "title": "Sự cố terminal"
+            "title": "Sự cố terminal",
+            "connectHost": "Kết nối"
           },
           "TerminalLinkActionPopover": {
             "copied": "Đã sao chép",
@@ -16307,7 +16356,8 @@
             "switchTerminal": "Terminal chuyển đổi",
             "switchWorkspace": "Chuyển đổi không gian làm việc",
             "systemBrowser": "Trình duyệt hệ thống",
-            "terminalLinkSettings": "Cài đặt liên kết terminal"
+            "terminalLinkSettings": "Cài đặt liên kết terminal",
+            "openFailed": "Không thể mở '{{value0}}'."
           },
           "TerminalPane": {
             "7dbbfcbecc": "Tiêu đề ngăn",
@@ -16594,6 +16644,9 @@
           },
           "cursorAccounts": {
             "hostOnly": "Chi tiết đăng nhập Cursor chỉ có thể đọc được trên máy tính chạy Orca."
+          },
+          "copilotAccounts": {
+            "hostOnly": "Chi tiết đăng nhập Copilot CLI chỉ có thể đọc được trên máy tính chạy Orca."
           }
         }
       },
@@ -16952,7 +17005,10 @@
           "opencode2_label": "Mã mở 2",
           "qoder_cn_label": "Qoder CLI Trung Quốc",
           "qoder_label": "Qoder CLI",
-          "zcode_label": "Mã Z"
+          "zcode_label": "Mã Z",
+          "12e6baa4f7": "Gemini",
+          "reasonix_label": "Reasonix",
+          "minimax_code_label": "MiniMax Code"
         },
         "skill": {
           "cli": {
@@ -17152,7 +17208,9 @@
             "tooLarge": "{{fileName}} lớn hơn {{maxSize}}.",
             "tooMany": "Bạn có thể đính kèm tối đa {{maxCount}} hình ảnh.",
             "totalTooLarge": "{{fileName}} sẽ mang tổng cộng các tệp đính kèm qua {{maxSize}}.",
-            "unsupportedType": "{{fileName}} không phải là loại hình ảnh được hỗ trợ."
+            "unsupportedType": "{{fileName}} không phải là loại hình ảnh được hỗ trợ.",
+            "additionalErrors_one": "{{count}} hình ảnh bổ sung không thể đính kèm.",
+            "additionalErrors_other": "{{count}} hình ảnh bổ sung không thể đính kèm."
           }
         }
       },
@@ -17460,7 +17518,18 @@
           "workspacesFetchFailed": "Không thể truy xuất các không gian làm việc ({{status}})",
           "wslClaudeConfigUnavailable": "Cấu hình Claude trên WSL không khả dụng cho {{distro}}",
           "wslCodexHomeUnavailable": "Thư mục chính Codex trên WSL không khả dụng cho {{distro}}",
-          "wslKimiHomeUnavailable": "Thư mục chính Kimi trên WSL không khả dụng cho {{distro}}"
+          "wslKimiHomeUnavailable": "Thư mục chính Kimi trên WSL không khả dụng cho {{distro}}",
+          "geminiCredentialsNotFound": "Thông tin đăng nhập Gemini CLI không tìm thấy",
+          "geminiOauthDisabled": "OAuth Gemini CLI đã bị tắt trong Cài đặt",
+          "geminiProjectIdLoadFailed": "Không thể tải ID dự án Gemini (HTTP {{status}})",
+          "geminiProjectIdMissingInResponse": "Không tìm thấy ID dự án Gemini trong phản hồi API",
+          "geminiProjectIdNotFound": "Không tìm thấy ID dự án Gemini",
+          "grokBuild2UsageUnsupported": "Sử dụng Grok chưa có sẵn cho lần đăng nhập Grok Build 2.0",
+          "kimiSessionExpiredLocal": "Phiên Kimi đã hết hạn — hãy chạy kimi trên máy tính chạy Orca, sau đó thử lại việc sử dụng.",
+          "kimiSessionExpiredWsl": "Phiên Kimi đã hết hạn — hãy chạy kimi bên trong WSL ({{distro}}), sau đó thử lại việc sử dụng.",
+          "kimiSessionExpiredWslDefault": "Phiên Kimi đã hết hạn — hãy chạy kimi trong WSL distro mặc định, sau đó thử lại việc sử dụng.",
+          "quotaFetchFailed": "Lấy hạn mức thất bại ({{status}})",
+          "tokenRefreshFailed": "Làm mới mã thông báo thất bại"
         }
       },
       "remotePairingCopy": {
@@ -17700,7 +17769,9 @@
         "reconnectTimeout": "Máy chủ không kết nối lại trên phiên bản cập nhật.",
         "requestedVersionUnavailable": "Trình cập nhật máy chủ không cung cấp phiên bản Orca được yêu cầu.",
         "updateUnavailable": "Máy chủ không báo cáo có bản cập nhật sẵn có.",
-        "updaterTimeout": "Đã hết thời gian chờ cập nhật máy chủ."
+        "updaterTimeout": "Đã hết thời gian chờ cập nhật máy chủ.",
+        "policyBlocked": "Cập nhật máy chủ này không được phép bởi chính sách cập nhật hiện tại của bạn.",
+        "versionMismatch": "Bản cập nhật máy chủ đã tải về đã thay đổi trước khi cài đặt. Hãy kiểm tra lại trước khi thử lại."
       },
       "remoteTerminal": {
         "connectionClosed": "Kết nối môi trường chạy từ xa đã đóng.",
