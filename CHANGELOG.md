@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.2 — 2026-12-07
+
+- Rename the plugin to "Vietnamese for Orca" so its listing no longer collides with other Vietnamese packs.
+- Rewrite the listing description.
+- Add a Vietnamese README (`README.vi.md`) and a full release guide.
+- Add a daily workflow that opens an issue when a new Orca release has untranslated strings.
+- Translations are unchanged from 1.1.1.
+
 ## 1.1.1 — 2026-12-07
 
 - Keep provider and product names in English (Freebuff, Autohand Code, Claude Code, OpenCode, Qwen Code, MiMo Code, Antigravity, ZCode, Orca Relay, and others).
