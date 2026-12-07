@@ -22300,7 +22300,12 @@
         "usageLimitWindowSession": "phiên",
         "usageLimitWindowWeekly": "hàng tuần",
         "usageLimitWindowWeeklyModel": "model hàng tuần",
-        "writeFailed": "Orca không thể chuyển tin nhắn này cho agent nên tin nhắn chưa được gửi."
+        "writeFailed": "Orca không thể chuyển tin nhắn này cho agent nên tin nhắn chưa được gửi.",
+        "claudeBackgroundSessionOwned": "Claude đang chạy cuộc trò chuyện này trong một phiên chạy nền; để tiếp tục ở đây, hãy tìm nó với `claude agents` và dừng nó, điều này sẽ gián đoạn công việc của nó.",
+        "codexSystemHomeMissing": "Thư mục Mặc định của Hệ thống Codex bị thiếu khi cuộc trò chuyện này cố gắng bắt đầu. Trên máy tính đang chạy cuộc trò chuyện này, hãy sử dụng một terminal với cùng HOME như cuộc trò chuyện này và chạy `cd \"$HOME\" && env -u CODEX_HOME -u CODEX_SQLITE_HOME codex app-server` với cùng một cài đặt Codex được hỗ trợ. Sau khi Codex đã tạo ~/.codex, hãy dừng lệnh đó và thử lại cuộc trò chuyện.",
+        "autoPermissionUnavailable": "{{agent}} không cung cấp Tự động phê duyệt cho tôi trên máy tính hoặc tài khoản này. Hãy chọn một quyền khác, sau đó thử lại tin nhắn của bạn.",
+        "sessionBackendChanged": "Antigravity hiện đã đăng nhập khác, nên cuộc trò chuyện này tiếp tục trong một cuộc trò chuyện mới bao gồm các tin nhắn trước đó của nó.",
+        "sessionRestoredWithHistory": "{{agent}} không thể mở lại phiên trước đó, nên cuộc trò chuyện này tiếp tục trong một cuộc trò chuyện mới bao gồm các tin nhắn trước đó của nó."
       },
       "fileLinks": {
         "folderUnavailable": "Máy tính này không thể mở thư mục {{value0}}",
@@ -23135,7 +23140,9 @@
         "hidden": "Orca sẽ không hiển thị các điểm diff nữa",
         "hide": "Trốn",
         "partial": "Diff một phần",
-        "showMoreFiles": "Hiển thị {{count}} thêm"
+        "showMoreFiles": "Hiển thị {{count}} thêm",
+        "showDiff": "Hiển thị diff: {{path}}",
+        "deleted": "Đã xóa"
       },
       "typedBy": {
         "anotherComputer": "máy tính khác",
@@ -23364,7 +23371,9 @@
         "waitForCommand": "Đợi quá trình /compact hoặc /clear hoàn tất.",
         "waitForStart": "Đợi agent khởi động xong.",
         "waitForTurn": "Đợi agent phản hồi xong hoặc dừng lại.",
-        "waitMoment": "Đợi một chút."
+        "waitMoment": "Đợi một chút.",
+        "pickDropsApprovals": "Agent đó không thể hỏi trước khi hành động, và cuộc trò chuyện này yêu cầu phê duyệt, nên cuộc trò chuyện vẫn ở agent của nó.",
+        "goalsDisabled": "Mục tiêu đã tắt trong cấu hình của agent này, nên mục tiêu không được thay đổi."
       }
     },
     "newWorkspace": {
