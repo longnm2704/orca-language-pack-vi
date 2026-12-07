@@ -41,7 +41,7 @@ make sync       # update reference from Orca main (REF=<git-ref> for another ref
 make todo       # count untranslated and changed keys
 make package    # validate, then build dist/orca-language-pack-vi-<version>.zip
 make topic      # one-time: add the orca-plugin GitHub topic
-make release    # validate, tag vX.Y.Z and push (triggers CI release)
+make release    # validate, tag vX.Y.Z and push (see Releasing)
 make clean      # remove dist/
 ```
 
@@ -64,8 +64,85 @@ Key coverage, interpolation and template variables, inline code, URLs, markup ta
 
 1. `make sync` refreshes `reference/orca.json`, drops translations for removed keys, bumps `engines.orca` and writes `reference/todo.json`.
 2. Translate the keys listed in `reference/todo.json` into `locales/vi-VN.json`.
-3. Bump `version` in `orca-plugin.json` and add an entry to [CHANGELOG.md](CHANGELOG.md).
-4. Commit, then run `make release`. This pushes the tag `vX.Y.Z`; CI attaches the ZIP to a GitHub release, and [orca.dev](https://orca.dev/plugins/add) lists the new tag within about an hour.
+3. `make validate` must report 0 errors, then follow [Releasing](#releasing).
+
+## Releasing
+
+A release is a `vX.Y.Z` git tag. Pushing the tag starts [`.github/workflows/release.yml`](.github/workflows/release.yml), which builds the ZIP and creates the GitHub release; [orca.dev](https://orca.dev/plugins/add) then lists the newest tag by itself. There is no form and no review queue.
+
+### One-time setup
+
+- The repository must be public, with an MIT `LICENSE` and `orca-plugin.json` at the root. Do not add a `publisher` field; `make validate` rejects it.
+- Add the GitHub topic so orca.dev finds the repository:
+
+  ```sh
+  make topic   # same as: gh repo edit --add-topic orca-plugin
+  ```
+
+  `gh` must be signed in to the account that owns the repository. Check with `gh auth status`; switch with `gh auth switch`.
+
+### Every release
+
+1. Make sure `main` is up to date and `make check` passes. It runs `make validate` and `orca plugin validate . --json`.
+2. Choose the version ([semver](https://semver.org)): patch for translation fixes, minor for a new Orca baseline or a large batch of new translations.
+3. Set `version` in `orca-plugin.json` and add a dated entry at the top of [CHANGELOG.md](CHANGELOG.md):
+
+   ```md
+   ## 1.1.2 — 2026-12-08
+
+   - Short English bullet describing the change.
+   ```
+
+4. Commit everything:
+
+   ```sh
+   git add -A
+   git commit -m "chore(release): bump version to 1.1.2"
+   ```
+
+5. Release:
+
+   ```sh
+   make release
+   ```
+
+   It runs `make check`, stops if the working tree is dirty or the tag `vX.Y.Z` already exists, pushes `main`, then creates the annotated tag and pushes it. The version comes from `orca-plugin.json`.
+
+6. Wait for the **Release** workflow in the repository's *Actions* tab. It checks that the tag equals `v<version>` from `orca-plugin.json`, runs `make validate zip` and publishes `orca-language-pack-vi-<version>.zip` on the GitHub release. Or watch it from the terminal:
+
+   ```sh
+   gh run watch
+   gh release view vX.Y.Z
+   ```
+
+7. Check the listing at <https://orca.dev/plugins/longnm2704/orca-language-pack-vi>. It usually updates within an hour and names the problem if the plugin is not listed.
+
+### Creating the tag by hand
+
+`make release` is the same as:
+
+```sh
+make check
+git push origin main
+git tag -a v1.1.2 -m v1.1.2
+git push origin v1.1.2
+```
+
+The tag must match `version` in `orca-plugin.json`, otherwise the workflow fails.
+
+### Fixing a failed release
+
+- **Never move or reuse a published tag.** orca.dev pins each tag to its commit. Fix the problem, bump to the next patch version and release again.
+- **Workflow failed and orca.dev has not listed the tag yet:** delete the tag and retry with the same version.
+
+  ```sh
+  git tag -d vX.Y.Z
+  git push origin :refs/tags/vX.Y.Z
+  gh release delete vX.Y.Z --yes   # only if a release was created
+  ```
+
+- **Build the ZIP locally** to inspect it: `make package` writes `dist/orca-language-pack-vi-<version>.zip`.
+- **Installed copies** update from **Settings → Plugins**. Orca checks at startup and every 6 hours, and installs a new release about 12 hours after it is listed.
 
 The Orca marketplace listing may lag behind GitHub releases; the version shown on the installed plugin's detail page is authoritative.
 
