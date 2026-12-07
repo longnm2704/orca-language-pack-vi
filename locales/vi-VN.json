@@ -7782,7 +7782,13 @@
           "remoteScopeLocalAccountsKeptHostPicker": "Các tài khoản được quản lý trên máy tính để bàn này không thay đổi. Chọn máy tính này trong menu Máy chủ ở đầu Cài đặt để xem chúng.",
           "remoteServerFallback": "máy chủ từ xa",
           "selectedEndpointStorage": "Được lưu trữ cục bộ và gửi đến endpoint MiniMax đã chọn để làm mới mức sử dụng.",
-          "usageTracking": "Định cấu hình theo dõi mức sử dụng MiniMax cho tài khoản của bạn."
+          "usageTracking": "Định cấu hình theo dõi mức sử dụng MiniMax cho tài khoản của bạn.",
+          "c2aee76420": "Trích xuất thông tin đăng nhập OAuth từ cài đặt Gemini CLI cục bộ của bạn để xác thực với Google cho {{value0}}. Điều này dùng thông tin đăng nhập được cấp cho ứng dụng Gemini CLI, không phải Orca. Có thể hỏng nếu Google cập nhật CLI. Dùng trên rủi ro của bạn.",
+          "96f3649526": "Dùng thông tin đăng nhập Gemini CLI (thử nghiệm)",
+          "d676c41fc6": "Trích xuất thông tin đăng nhập OAuth từ cài đặt Gemini CLI cục bộ của bạn để xác thực với Google. Điều này dùng thông tin đăng nhập được cấp cho ứng dụng Gemini CLI, không phải Orca. Có thể hỏng nếu Google cập nhật CLI. Dùng trên rủi ro của bạn.",
+          "0c7f915b01": "Dùng thông tin đăng nhập Gemini CLI",
+          "973741a871": "Giữ các phiên Gemini CLI hiện có sẵn. Thông tin đăng nhập Gemini CLI không đăng nhập bạn vào Antigravity.",
+          "0c64dc2a64": "Gemini CLI (cũ)"
         },
         "AdvancedNetworkSettingsSection": {
           "0adfce9fa7": "Hỗ trợ các URL http, https, vớ, vớ4 và vớ5.",
@@ -8067,7 +8073,9 @@
           "b4e9d3f2a1c5": "Đã nhập {{value0}} cookie từ {{value1}} vào {{value2}}.",
           "bd7d68f138": "Từ tệp…",
           "c29648fe5b": "Đang hoạt động",
-          "c5a273a809": "Từ {{value0}}"
+          "c5a273a809": "Từ {{value0}}",
+          "removeProfile": "Xóa hồ sơ",
+          "removeFailed": "Không thể xóa hồ sơ \"{{value0}}\"."
         },
         "BrowserTerminalLinkActionsSetting": {
           "actionsLabel": "Hành động",
@@ -9010,7 +9018,8 @@
           "workerAutoReleaseDescription": "Đóng terminal của worker hoặc trò chuyện 2 phút sau khi kết thúc, trừ khi bạn chọn Giữ mở. Nếu nó bắt đầu hoạt động trở lại, 2 phút sẽ bắt đầu lại khi nó kết thúc.",
           "workerAutoReleaseKeywordClose": "đóng",
           "workerAutoReleaseKeywordRelease": "phát hành",
-          "workerAutoReleaseTitle": "Tự động đóng công nhân đã hoàn thành"
+          "workerAutoReleaseTitle": "Tự động đóng công nhân đã hoàn thành",
+          "coordinatorApprovalsDescriptionOnHost": "Một agent điều phối có thể cho phép yêu cầu quyền của một worker, kèm theo lý do. Bạn vẫn thấy Cho phép và Từ chối, và câu trả lời đầu tiên thắng. Áp dụng cho các worker đang chạy trên {{host}}."
         },
         "OrchestrationSetupCard": {
           "2777ff0fdc": "Skill điều phối",
@@ -9544,7 +9553,9 @@
           "serverWorkspaceWindowClosed": "Cửa sổ vùng làm việc đã đóng",
           "sshTunnelRequired": "Yêu cầu đường hầm SSH",
           "updateServer": "Cập nhật",
-          "updatingServers": "Đang cập nhật…"
+          "updatingServers": "Đang cập nhật…",
+          "connectedNewProjectsRowMenuHint": "Đã kết nối với {{value0}}. Để tạo các dự án mới tại đó theo mặc định, hãy chọn Mở các dự án mới ở đây trong menu ⋯ của nó.",
+          "removeDefaultServerRowMenuBlocked": "Máy chủ này là máy chủ mặc định cho các dự án mới. Hãy thay đổi mặc định từ menu ⋯ của một máy chủ trước khi xóa nó."
         },
         "RuntimeHostAccessForm": {
           "accessLink": "Liên kết truy cập",
@@ -10276,7 +10287,8 @@
           "target_aria": "Chế độ chủ đề terminal",
           "target_dark": "Tối",
           "target_light": "Sáng",
-          "undo": "Hoàn tác"
+          "undo": "Hoàn tác",
+          "match_dark_mode_theme_description": "Chia sẻ giao diện terminal tối trong chế độ sáng."
         },
         "TerminalWindowSection": {
           "1705318506": "Màu đỏ tươi ANSI",
@@ -10601,6 +10613,32 @@
                 "zai": "zai",
                 "zhipu": "zhipu"
               }
+            },
+            "b7c2cee442": "thử nghiệm",
+            "7118d2f908": "thông tin đăng nhập",
+            "933deaf732": "oauth",
+            "8630464352": "CLI",
+            "e8e1ff3887": "Gemini",
+            "bada4a3218": "Trích xuất thông tin đăng nhập OAuth từ cài đặt Gemini CLI cục bộ của bạn để xác thực với Google.",
+            "d819755b02": "Dùng thông tin đăng nhập Gemini CLI",
+            "deepseek": {
+              "title": "DeepSeek API",
+              "description": "Theo dõi số dư tiền trước trả của DeepSeek API trong thanh trạng thái và trên thiết bị di động.",
+              "kw": {
+                "deepseek": "deepseek",
+                "dsh": "dsh",
+                "balance": "số dư"
+              }
+            },
+            "copilot": {
+              "title": "Sử dụng GitHub Copilot",
+              "description": "Credits AI đọc từ lần đăng nhập Copilot CLI của bạn trên máy tính này.",
+              "kw": {
+                "copilot": "copilot",
+                "github": "github",
+                "aic": "aic",
+                "credits": "credits AI"
+              }
             }
           }
         },
@@ -10892,7 +10930,27 @@
             },
             "zai": "zai",
             "zcode": "mã zcode",
-            "zcodeUsageDescription": "Hiển thị mức sử dụng hạn ngạch của Gói mã hóa ZCode trên thanh trạng thái."
+            "zcodeUsageDescription": "Hiển thị mức sử dụng hạn ngạch của Gói mã hóa ZCode trên thanh trạng thái.",
+            "585be839e9": "Sử dụng Gemini",
+            "ba1f9d39a6": "Sử dụng Antigravity",
+            "antigravityUsageDescription": "Hiển thị sử dụng đăng ký Antigravity trong thanh trạng thái.",
+            "antigravityKeyword": "antigravity",
+            "51b0ccd6a2": "google",
+            "2804a920ad": "gemini",
+            "9660c5b2f1": "Hiển thị sử dụng token và chi phí Gemini trong thanh trạng thái.",
+            "deepseekTitle": "Số dư DeepSeek",
+            "deepseekDescription": "Hiển thị số dư tiền trước trả của DeepSeek API của bạn trong thanh trạng thái.",
+            "deepseek": "deepseek",
+            "balance": "số dư",
+            "copilot": {
+              "title": "Sử dụng GitHub Copilot",
+              "description": "Hiển thị credits AI của Copilot CLI trong thanh trạng thái.",
+              "kw": {
+                "copilot": "copilot",
+                "github": "github",
+                "aic": "aic"
+              }
+            }
           }
         },
         "artifacts": {
@@ -11469,6 +11527,15 @@
             "worktreeCardStyle": {
               "description": "Chọn giao diện của thẻ không gian làm việc trên thanh bên.",
               "title": "Kiểu thẻ"
+            },
+            "rustTerminalHost": {
+              "title": "Máy chủ terminal Rust",
+              "description": "Chạy các terminal mới thông qua máy chủ PTY Rust gốc thay vì node-pty. Áp dụng cho các terminal bắt đầu sau khi bạn thay đổi; các terminal hiện có vẫn tiếp tục chạy.",
+              "rust": "rust",
+              "terminal": "terminal",
+              "pty": "pty",
+              "host": "host",
+              "shell": "shell"
             }
           }
         },
