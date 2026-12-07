@@ -1,6 +1,6 @@
 {
-  "version": "1.4.294",
-  "source": "stablyai/orca@main src/renderer/src/i18n/locales/en.json",
+  "version": "1.4.295",
+  "source": "stablyai/orca@v1.4.295 src/renderer/src/i18n/locales/en.json",
   "entries": {
     "queueBatch.changed": {
       "text": "The queue changed. Check the latest messages and try again."

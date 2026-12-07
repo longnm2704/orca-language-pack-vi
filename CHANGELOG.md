@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.3 — 2026-12-07
+
+- Update the translation baseline and minimum supported Orca version to 1.4.295.
+- Orca 1.4.295 adds no new or changed strings, so translations are unchanged.
+
 ## 1.1.2 — 2026-12-07
 
 - Rename the plugin to "Vietnamese for Orca" so its listing no longer collides with other Vietnamese packs.
