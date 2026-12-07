@@ -28561,5 +28561,19 @@
       "many": "{{n}} tự động hóa được chuyển đến máy chủ {{distro}} vẫn tắt. Orca liên tục yêu cầu máy chủ bật lại.",
       "one": "Một tính năng tự động hóa được chuyển sang máy chủ {{distro}} vẫn tắt. Orca liên tục yêu cầu máy chủ bật lại."
     }
+  },
+  "queueBatch": {
+    "changed": "Hàng đợi đã thay đổi. Xem tin nhắn mới nhất rồi thử lại.",
+    "stopping": "Chờ agent dừng trước khi gửi hàng đợi.",
+    "working": "Chờ agent hoàn thành trước khi gửi hàng đợi.",
+    "unavailable": "Chờ cuộc trò chuyện sẵn sàng trước khi gửi hàng đợi.",
+    "prompt": "Trả lời yêu cầu đang chờ trước khi gửi hàng đợi.",
+    "editing": "Hoàn chỉnh chỉnh sửa tin nhắn trong hàng đợi trước khi gửi.",
+    "held": "Tin nhắn trong hàng đợi đang bị giữ và phải gửi riêng.",
+    "command": "Lệnh slash trong hàng đợi phải gửi riêng.",
+    "separate": "Tin nhắn trong hàng đợi phải được gửi riêng.",
+    "settings": "Tin nhắn trong hàng đợi dùng cài đặt khác nhau.",
+    "limits": "Tin nhắn trong hàng đợi vượt quá giới hạn cho một tin nhắn.",
+    "incomplete": "Phải tải toàn bộ hàng đợi để gửi tất cả tin nhắn."
   }
 }
