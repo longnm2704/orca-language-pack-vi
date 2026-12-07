@@ -573,7 +573,7 @@
       "1b3024bcd6": "Không gian làm việc nổi đã gặp lỗi.",
       "221a95ba38": "Thử lại hoặc đóng nó và tiếp tục trong ứng dụng.",
       "2e8ff36f94": "Thanh trạng thái gặp lỗi.",
-      "5096cbbc86": "Cá kình",
+      "5096cbbc86": "Orca",
       "5a9519aef0": "Bàn làm việc của không gian làm việc đã gặp lỗi.",
       "66f0a552e5": "Khôi phục",
       "722d03aa62": "Hộp thoại báo cáo sự cố đã xảy ra lỗi.",
@@ -3284,7 +3284,7 @@
         "report": {
           "CrashReportDialog": {
             "765591798d": "Đang kiểm tra báo cáo sự cố...",
-            "835037edc9": "Cá kình",
+            "835037edc9": "Orca",
             "8b8473c544": "Đã sao chép báo cáo sự cố.",
             "8e24fe4f75": "Đã gửi báo cáo sự cố.",
             "ead6fc0510": "Không có báo cáo sự cố tự động nào được ghi lại. Bạn vẫn có thể gửi thông tin chi tiết và bao gồm nhật ký chẩn đoán gần đây nếu có."
@@ -5461,7 +5461,7 @@
             "0c14dac908": "2m",
             "19c212e25e": "MacBook Pro",
             "2f1a1d10c4": "Máy tính để bàn",
-            "5d94e8ddcc": "Cá kình",
+            "5d94e8ddcc": "Orca",
             "609517273b": "Đang làm việc",
             "a4c3f7b7aa": "Nhiệm vụ",
             "aa44b4a6b2": "Duyệt qua các vấn đề và bài đánh giá của bạn",
@@ -5729,7 +5729,7 @@
           "1b5e182e9f": "Chào mừng đến với Orca",
           "277ba45540": "Giới thiệu Orca",
           "97c42cda00": "Cài đặt GitHub CLI vào:",
-          "a249f81538": "Cá kình",
+          "a249f81538": "Orca",
           "adaa0aa627": "Chuyển đến bước giới thiệu {{value0}}: {{value1}}",
           "ae3b00ca82": "Thiết lập tác vụ GitHub",
           "b054332836": "Thiết lập thông báo",
@@ -10774,7 +10774,7 @@
             "18b4c4c30b": "Hiển thị Orca trên thanh tiêu đề.",
             "19aa904233": "Biểu tượng ứng dụng",
             "1b404ee6ad": "Hiện nút Orca Mobile",
-            "1f2880a9d5": "cá kình",
+            "1f2880a9d5": "Orca",
             "20b33a61c8": "Máy chủ từ xa",
             "20e7d30150": "Mức sử dụng OpenCode Go",
             "24094af355": "phông chữ",
@@ -15641,7 +15641,7 @@
             "16bc3c998a": "Xóa không gian làm việc {{value0}}",
             "1ea066b73f": "Cập nhật {{value0}} để xem tài nguyên của nó.",
             "21cacb16d1": "· từ xa",
-            "288a4dd177": "Cá kình",
+            "288a4dd177": "Orca",
             "298f4be7f2": "CPU",
             "2aa2de6cb9": "Tên",
             "53dd5560ae": "Thu gọn Orca",
@@ -26755,7 +26755,7 @@
     "openToObserve": "Tài nguyên mở để quan sát các phiên terminal.",
     "owner": {
       "agents": "Agent",
-      "orca": "Cá kình",
+      "orca": "Orca",
       "otherTerminals": "Các terminal khác",
       "privateBytes": "Bộ nhớ được Orca, trình duyệt, agent và terminal sử dụng",
       "browser": "Trình duyệt",
@@ -27773,7 +27773,7 @@
     },
     "general": {
       "about": {
-        "title": "Giới thiệu",
+        "title": "Cập nhật Orca",
         "version": "Orca {{version}}"
       },
       "autoSave": {
