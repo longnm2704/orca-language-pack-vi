@@ -18539,7 +18539,18 @@
       "unread": "Chưa đọc",
       "untitled": "Cuộc trò chuyện mới",
       "waiting": "Đang chờ bạn",
-      "workers": "Các worker"
+      "workers": "Các worker",
+      "personHome": "Trang chủ của {{name}}",
+      "noMessages": "Chưa có tin nhắn nào",
+      "searchPerson": "Tìm các cuộc trò chuyện của {{name}}",
+      "searchOwn": "Tìm các cuộc trò chuyện của bạn",
+      "noneFromPerson": "Không có cuộc trò chuyện nào từ {{name}}.",
+      "noneFromYou": "Không có cuộc trò chuyện nào từ bạn.",
+      "filter": {
+        "label": "Lọc theo người",
+        "you": "Bạn",
+        "everyone": "Mọi người"
+      }
     },
     "cloudSignIn": {
       "accessRequests": "Yêu cầu truy cập cần đăng nhập Orca.",
@@ -18732,7 +18743,9 @@
       "missing": "Cuộc trò chuyện đó không mở trên máy tính này.",
       "pick": "Có nhiều máy tính chứa bot cho liên kết này: {{hosts}}. Hãy mở bot từ thanh bên.",
       "unreachable": "Không thể kết nối với {{hosts}}. Bot có thể ở đó; hãy mở lại liên kết khi máy kết nối trở lại.",
-      "updateNeeded": "Cập nhật Orca trên {{hosts}} để mở bot này tại đây."
+      "updateNeeded": "Cập nhật Orca trên {{hosts}} để mở bot này tại đây.",
+      "itemMissing": "Mục này không có trên máy tính này.",
+      "itemNotOwner": "Công việc này được theo dõi trong Orca của chủ sở hữu. Chỉ chủ sở hữu của agent mới có thể mở nó."
     },
     "errors": {
       "avatarHomeUnreadable": "Không thể đọc ảnh đã lưu. Hãy chọn lại.",
@@ -18740,7 +18753,8 @@
       "folderNotOwned": "Không thể xác minh thư mục của bot này.",
       "nameTaken": "Một bot khác đã dùng tên này.",
       "purposeTooLongForHost": "Orca trên {{host}} chỉ chấp nhận tối đa 200 ký tự cho mục đích của bot. Hãy rút ngắn hoặc cập nhật Orca trên {{host}}.",
-      "unsavedDrafts": "Thư mục của bot có các thay đổi chưa lưu trong trình chỉnh sửa. Hãy lưu hoặc đóng chúng rồi xóa lại."
+      "unsavedDrafts": "Thư mục của bot có các thay đổi chưa lưu trong trình chỉnh sửa. Hãy lưu hoặc đóng chúng rồi xóa lại.",
+      "avatarTooBusy": "Ảnh này có quá nhiều chi tiết để gửi. Hãy thử một ảnh đơn giản hơn."
     },
     "failures": {
       "attachmentExpired": "{{names}}: tệp đính kèm này đã hết hạn. Hãy đính kèm lại.",
@@ -18835,7 +18849,8 @@
       "toolSignInManaged": "Orca quản lý việc đăng nhập vào công cụ này. Hãy đăng nhập hoặc đăng xuất công cụ.",
       "toolSourceManaged": "Orca quản lý công cụ này. Hãy thay đổi tại nơi bạn đã thiết lập công cụ.",
       "toolValueMissing": "Nhập giá trị cho từng hàng hoặc xóa hàng.",
-      "toolValuesUnmoved": "Một công cụ vẫn giữ các giá trị đã lưu. Hãy mở lại phần công cụ của bot để di chuyển chúng."
+      "toolValuesUnmoved": "Một công cụ vẫn giữ các giá trị đã lưu. Hãy mở lại phần công cụ của bot để di chuyển chúng.",
+      "itemsReadOnly": "Orca này cũ hơn Orca lần cuối đã thay đổi các mục của bạn. Hãy cập nhật Orca để chỉnh sửa chúng."
     },
     "files": {
       "tab": "Tệp"
@@ -18873,7 +18888,11 @@
       "workspacesMany": "Không gian làm việc: {{count}} nơi đang mở agent",
       "workspacesNone": "Không có không gian làm việc nào đang mở agent",
       "workspacesOne": "Không gian làm việc: 1 nơi đang mở agent",
-      "workspacesReading": "Không gian làm việc: đang xem các agent của bạn làm gì…"
+      "workspacesReading": "Không gian làm việc: đang xem các agent của bạn làm gì…",
+      "notSignedInOnHost": "{{agent}} chưa đăng nhập trên {{host}}.",
+      "notSignedInOnBotComputer": "{{agent}} chưa đăng nhập trên máy tính đang chạy bot này.",
+      "notSignedInOnWindows": "{{agent}} chưa đăng nhập trên Windows. Đã đăng nhập trong WSL? Hãy tạo bot trên máy chủ WSL của bạn.",
+      "notSignedInHere": "{{agent}} chưa đăng nhập trên máy tính này."
     },
     "github": {
       "account": {
@@ -19257,7 +19276,8 @@
         "updateFirst": "Cập nhật Orca trên {{host}}, rồi kết nối máy từ đây.",
         "waiting": "Phê duyệt trong trình duyệt Orca dành cho {{host}}. Đảm bảo trang hiển thị {{code}}.",
         "waitingFirst": "Trong trình duyệt Orca dành cho {{host}}, hãy đăng nhập bằng tài khoản Orca mà {{host}} cần dùng. Đảm bảo trang hiển thị {{code}}."
-      }
+      },
+      "createBotToConnect": "Tạo một bot trên {{host}} để kết nối điều này."
     },
     "hover": {
       "access": "Đã yêu cầu quyền truy cập",
@@ -19334,7 +19354,19 @@
         "workerFailed": "Tiến trình làm việc đã dừng:",
         "workerFinished": "Tiến trình làm việc đã hoàn tất:",
         "workerStarted": "Tiến trình làm việc đã bắt đầu:",
-        "you": "Bạn"
+        "you": "Bạn",
+        "reopenedTo": "đã mở lại điều này cho",
+        "startedAfterActor": "bắt đầu:",
+        "setWait": "đặt chờ {{name}}",
+        "waitWokeOn": "Chờ {{name}} thức dậy khi {{event}}",
+        "waitWoke": "Chờ {{name}} thức dậy",
+        "waitWokeAtDeadline": "Chờ {{name}} thức dậy tại thời hạn của nó",
+        "waitExpired": "Chờ {{name}} đã hết hạn mà không thức dậy",
+        "waitCancelled": "Chờ {{name}} đã bị hủy",
+        "openChat": "Mở cuộc trò chuyện",
+        "onPr": "trên PR #{{number}}",
+        "reassignedFrom": "đã chuyển điều này từ {{from}} sang",
+        "reassignedTo": "đã chuyển điều này sang"
       },
       "ask": {
         "answered": "Đã trả lời",
@@ -19355,7 +19387,8 @@
         "sending": "Đang gửi…",
         "skipped": "Đã bỏ qua",
         "suggested": "Được đề xuất",
-        "yourAnswer": "Câu trả lời của bạn…"
+        "yourAnswer": "Câu trả lời của bạn…",
+        "heldTextLimit": "Câu trả lời của bạn được gửi dưới dạng một bình luận, tối đa {{max}} ký tự. Hãy rút gọn câu trả lời và thử lại."
       },
       "cancel": {
         "confirmMany": "Hủy {{count}} mục",
@@ -19399,7 +19432,11 @@
         "youMarked": "Bạn đã đánh dấu {{items}} là hoàn tất",
         "youMarkedManyDone": "Bạn đã đánh dấu {{count}} mục là hoàn tất: {{items}}",
         "youMoved": "Bạn đã chuyển {{items}} sang {{status}}",
-        "youMovedMany": "Bạn đã chuyển {{count}} mục sang {{status}}: {{items}}"
+        "youMovedMany": "Bạn đã chuyển {{count}} mục sang {{status}}: {{items}}",
+        "forBotLead": "Dành cho",
+        "forBot": "Dành cho {{name}}",
+        "itemUpdate": "Cập nhật mục",
+        "itemUpdateForBot": "Cập nhật mục, dành cho {{name}}"
       },
       "chatFallback": "Trò chuyện",
       "comment": {
@@ -19423,20 +19460,23 @@
         "filtered": "Không có mục phù hợp.",
         "needsYou": "Không có việc gì cần bạn xử lý.",
         "short": "Chưa có mục nào. Khi {{bot}} nhận một việc, mục đó sẽ xuất hiện tại đây.",
-        "title": "Chưa có mục nào"
+        "title": "Chưa có mục nào",
+        "person": "Không có mục nào từ {{name}}."
       },
       "field": {
         "chat": "Trò chuyện",
         "description": "mô tả",
         "doneMeans": "Điều kiện hoàn tất",
         "doneMeansLower": "điều kiện hoàn tất",
-        "title": "tiêu đề"
+        "title": "tiêu đề",
+        "assignee": "Người phụ trách"
       },
       "filter": {
         "clearAll": "Xóa bộ lọc",
         "label": "Lọc mục",
         "needsYou": "Chỉ mục cần bạn xử lý",
-        "remove": "Xóa bộ lọc {{name}}"
+        "remove": "Xóa bộ lọc {{name}}",
+        "owner": "Chủ sở hữu"
       },
       "group": {
         "closed": "Đã đóng",
@@ -19454,7 +19494,8 @@
         "issue": "Vấn đề #{{number}}",
         "notRead": "Chưa đọc",
         "pr": "PR #{{number}}",
-        "serverPr": "PR cho công việc trên máy chủ chưa được hiển thị"
+        "serverPr": "PR cho công việc trên máy chủ chưa được hiển thị",
+        "watchingPr": "Đang theo dõi PR #{{number}}"
       },
       "loading": "Đang tải các mục…",
       "menu": {
@@ -19539,7 +19580,14 @@
         "placeholder": "Đang chờ",
         "titleMany": "{{count}} mục đang chờ điều gì?",
         "titleOne": "{{title}} đang chờ điều gì?"
-      }
+      },
+      "chatDeletedFallback": "Cuộc trò chuyện gốc đã bị xóa. Mở Trang chủ Chat.",
+      "assignee": {
+        "you": "Bạn",
+        "pick": "Người phụ trách: {{name}}",
+        "paused": "Đã tạm dừng"
+      },
+      "commentTextLimit": "Một bình luận tối đa {{max}} ký tự. Hãy rút gọn và thử lại."
     },
     "linear": {
       "account": {
@@ -19603,7 +19651,9 @@
       "signInAgain": "{{name}} cần bạn đăng nhập lại.",
       "waiting": "Đang chờ bạn",
       "whereItRuns": "{{need}} · mở tại nơi đang chạy",
-      "worker": "Worker: {{name}}"
+      "worker": "Worker: {{name}}",
+      "pairedAskThisServer": "máy chủ này",
+      "pairedServerAccess": "Cho phép các agent trên {{server}} gửi tin nhắn cho bot ở đây?"
     },
     "new": {
       "agent": "Agent",
@@ -19718,7 +19768,14 @@
         "waiting": "Đang chờ {{distro}}…"
       },
       "wslSetupFailedShort": "Thiết lập chưa hoàn tất",
-      "wslWaking": "Đang đánh thức {{distro}}…"
+      "wslWaking": "Đang đánh thức {{distro}}…",
+      "defaultHostAsleep": "Máy chủ mặc định {{host}} của bạn đang ngủ. Hãy chọn nó để đánh thức và tạo bot ở đó.",
+      "defaultHostNoBots": "Orca trên máy chủ mặc định {{host}} của bạn chưa thể chạy bot.",
+      "defaultHostNotConnected": "Máy chủ mặc định {{host}} của bạn chưa được kết nối. Hãy kết nối nó để tạo bot ở đó.",
+      "agentAsked": "{{bot}} yêu cầu {{agent}}.",
+      "agentAskedUnavailable": "{{bot}} yêu cầu {{agent}}, mà máy tính này không thể chạy.",
+      "offerUnavailable": "Không thể chấp nhận lời mời trên {{host}}. Hãy kiểm tra tên, agent và tài khoản ở đó.",
+      "staysBehind": "Giữ lại trên máy chủ đề xuất"
     },
     "newAgentChat": "Cuộc trò chuyện {{agent}} mới",
     "newChatWithAgent": "Cuộc trò chuyện mới với {{name}} · {{agent}}",
@@ -19752,7 +19809,11 @@
       "sortRecent": "Gần đây",
       "sortSmart": "Hoạt động của agent",
       "sortSmartDescription": "Bot cần bạn trước, sau đó đến hoạt động gần đây nhất.",
-      "title": "Tùy chọn bot"
+      "title": "Tùy chọn bot",
+      "hideShared": "Ẩn agent chia sẻ",
+      "hideSleepingBots": "Ẩn bot đang ngủ",
+      "hideSleepingBotsAria": "Ẩn bot không có gì đang chạy, đang chờ bạn hoặc chưa đọc",
+      "noneMatch": "Không có bot nào khớp với các bộ lọc này."
     },
     "page": {
       "serverDownBody": "Kiểm tra xem Orca có đang chạy trên {{host}} không, rồi kết nối lại.",
@@ -19828,7 +19889,10 @@
       "settings": "Cài đặt bot…",
       "waitingCount": "Đang chờ {{count}} sự kiện",
       "waitingFor": "Đang chờ {{label}}",
-      "waitingForUntil": "Đang chờ {{label}} · đến {{time}}"
+      "waitingForUntil": "Đang chờ {{label}} · đến {{time}}",
+      "share": "Chia sẻ…",
+      "connecting": "Đang kết nối…",
+      "permissionNeeded": "Cần quyền"
     },
     "search": {
       "announcement": "{{matches}}. {{paused}}",
@@ -19855,7 +19919,8 @@
       "scrollRight": "Cuộn sang phải · ẩn {{amount}} mục",
       "startFromScratch": "Bắt đầu từ đầu",
       "summary": "{{action}}, {{total}} bot, {{attention}} bot cần bạn, {{unread}} chưa đọc, {{working}} đang làm việc",
-      "title": "Bot"
+      "title": "Bot",
+      "emptySkip": "Bỏ qua"
     },
     "settingsPage": {
       "active": "Đang hoạt động",
@@ -19924,7 +19989,12 @@
       "unreadOffline": "{{file}} sẽ mở khi {{host}} hoạt động trở lại.",
       "whoCanAsk": "Ai có thể hỏi",
       "youAndOthers_one": "Bạn và {{count}} người khác",
-      "youAndOthers_other": "Bạn và {{count}} người khác"
+      "youAndOthers_other": "Bạn và {{count}} người khác",
+      "project": "Dự án",
+      "boundProject": "Dự án được gán",
+      "boundProjectDetail": "Tùy chọn. Để trống để giữ bot này như một bot thư mục độc lập.",
+      "standaloneBot": "Không (độc lập)",
+      "secretGrantDetail": "Cho phép bot này sử dụng bí mật của dự án này trong các lần chạy được chủ sở hữu phê duyệt."
     },
     "setup": {
       "for": "cho {{name}}",
@@ -19940,7 +20010,8 @@
       "copy": {
         "originalGone": "Không còn khả dụng",
         "sharedBy": "Do {{who}} chia sẻ",
-        "viewOriginal": "Xem bản gốc"
+        "viewOriginal": "Xem bản gốc",
+        "copiedFrom": "Sao chép từ {{who}}"
       },
       "copyLink": "Sao chép liên kết",
       "countOf": "{{picked}}/{{all}}",
@@ -20003,7 +20074,23 @@
       "updatedAt": "Đã cập nhật {{date}}",
       "updatedJustNow": "Vừa cập nhật",
       "updating": "Đang cập nhật…",
-      "webhookNotShared": "Webhook · chưa chia sẻ"
+      "webhookNotShared": "Webhook · chưa chia sẻ",
+      "shareCopy": "Gửi một bản sao…",
+      "sharedBy": "Đã chia sẻ bởi {{name}}",
+      "sharedWith": "Đã chia sẻ với {{names}}",
+      "ownersComputer": "Máy tính của {{name}}",
+      "requestFailed": "Không thể trả lời yêu cầu. Hãy thử lại.",
+      "accept": "Chấp nhận",
+      "decline": "Từ chối",
+      "invite": {
+        "invitedYou": "{{owner}} đã mời bạn",
+        "view": "Xem lời mời",
+        "sharedWithYou": "{{owner}} đã chia sẻ nó với bạn",
+        "uses": "Dùng",
+        "ownWorkspace": "Bạn có các cuộc trò chuyện, terminal và tab trình duyệt của riêng bạn trên máy tính của {{owner}}, sử dụng các tài khoản của {{owner}}.",
+        "everyoneSeesChats": "Mọi người có quyền truy cập đều xem tất cả các cuộc trò chuyện của {{name}}.",
+        "pausesThere": "Nó bị tạm dừng khi máy tính đó tắt."
+      }
     },
     "sideChatsWith": "Các cuộc trò chuyện phụ với {{name}}",
     "slack": {
@@ -20020,13 +20107,22 @@
         "updatePermissions": "Cập nhật quyền Slack…",
         "waiting": "Đang chờ cài đặt trên Slack."
       },
-      "mentionLine": "Nhắc đến <code>@{{name}}</code> Trong một kênh hoặc tin nhắn trực tiếp."
+      "mentionLine": "Nhắc đến <code>@{{name}}</code> Trong một kênh hoặc tin nhắn trực tiếp.",
+      "errors": {
+        "tripExpired": "Slack chưa hoàn tất. Một lần đăng nhập mới có thể đã thay thế nó. Hãy bắt đầu lại.",
+        "wrongAccount": "Lần đăng nhập này được bắt đầu từ một tài khoản Orca khác. Hãy đăng nhập lại Slack từ tài khoản này."
+      },
+      "connect": {
+        "linked": "Slack đã liên kết."
+      }
     },
     "tabs": {
       "homeBanner": "Mở trang của {{name}}",
       "homeDetail": "Trang chính: cuộc trò chuyện chính của bot. Bộ nhớ, tác vụ tự động và yêu cầu từ người khác sẽ xuất hiện tại đây.",
       "homeTitle": "Trang chủ",
-      "sideDetail": "Trò chuyện phụ: một chủ đề riêng với bot này."
+      "sideDetail": "Trò chuyện phụ: một chủ đề riêng với bot này.",
+      "teammateHomeDetail": "Trang chủ: cuộc trò chuyện chính của bạn với agent này. Các yêu cầu và câu trả lời của nó đến bạn sẽ đến đây.",
+      "personHomeDetail": "Trang chủ của {{name}}: cuộc trò chuyện chính của họ với agent này."
     },
     "templateSkills": {
       "bugReproduction": "Quy trình tái hiện lỗi",
@@ -20517,7 +20613,9 @@
       "updateServer": "Cập nhật Orca trên máy chủ để đăng nhập vào các ứng dụng",
       "updateServerShort": "Cập nhật Orca trên máy chủ",
       "uses": "Sử dụng",
-      "wontStart": "Không khởi động được"
+      "wontStart": "Không khởi động được",
+      "keyMissing": "Khóa đã lưu bị thiếu",
+      "enterKey": "Nhập khóa"
     },
     "tools": {
       "input": {
@@ -20541,7 +20639,8 @@
         "noTool": "Bot này không còn công cụ đó.",
         "unavailable": "Không thể kết nối với ứng dụng này. Hãy kiểm tra địa chỉ rồi thử lại.",
         "unsupported": "Ứng dụng này chưa được hỗ trợ."
-      }
+      },
+      "lostLogin": "Thông tin đăng nhập hoặc khóa đã lưu bị thiếu"
     },
     "upNext": {
       "dismiss": "Miễn nhiệm",
@@ -20774,7 +20873,8 @@
         "missing": "bị thiếu",
         "subject": "liên quan đến {{subject}}",
         "text": "nội dung chứa “{{text}}”"
-      }
+      },
+      "startsAutomation": "“{{automation}}” · {{results}}"
     },
     "whoCanAsk": {
       "add": "Thêm",
@@ -20820,7 +20920,45 @@
       "moveToProject": "Chuyển vào dự án",
       "showFewer": "Hiển thị ít hơn",
       "showMore": "Hiển thị {{count}} thêm"
-    }
+    },
+    "teamShare": {
+      "thisComputer": "máy tính này",
+      "discardOne": "{{name}} sẽ không nhận quyền truy cập.",
+      "discardMany": "Các người này sẽ không nhận quyền truy cập.",
+      "discard": "Bỏ qua",
+      "keepEditing": "Tiếp tục chỉnh sửa",
+      "discardTitleOne": "Bỏ qua lời mời?",
+      "discardTitleMany": "Bỏ qua {{count}} lời mời?",
+      "shareWithTeammates": "Chia sẻ với đồng đội…",
+      "teammate": "Đồng đội"
+    },
+    "sharingPage": {
+      "teammates": "Đồng đội",
+      "add": "Thêm",
+      "copyLink": "Sao chép liên kết",
+      "createCopyLink": "Tạo liên kết sao chép",
+      "anyoneCanCopy": "Bất kỳ ai có liên kết đều có thể tạo một bản sao",
+      "linkActions": "Hành động liên kết",
+      "changeIncluded": "Thay đổi những gì được bao gồm…",
+      "stopSharing": "Ngừng chia sẻ…",
+      "allYourLinks": "Tất cả liên kết của bạn",
+      "alreadyUpToDate": "Liên kết đã được cập nhật"
+    },
+    "people": {
+      "tab": "Con người",
+      "search": "Tìm người",
+      "youOwner": "Bạn · chủ sở hữu",
+      "viewTabs": "Xem tab",
+      "removeAccess": "Gỡ quyền truy cập…",
+      "noMatch": "Không ai khớp.",
+      "newSinceLooked": "Mới kể từ khi bạn xem",
+      "emptyNote": "Đồng đội có không gian làm việc riêng với {{name}}, chạy trên máy tính của bạn. Công việc của họ vẫn hiển thị với bạn.",
+      "shareButton": "Chia sẻ",
+      "viewing": "Đang xem không gian làm việc của {{name}}",
+      "back": "Quay lại",
+      "backTip": "Quay lại (Esc)"
+    },
+    "offline": "Ngoại tuyến"
   },
   "browser": {
     "annotatePalette": {
