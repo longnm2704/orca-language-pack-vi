@@ -156,4 +156,4 @@ Thấy bản dịch sai hoặc chưa tự nhiên? Hãy mở issue kèm ảnh ch�
 
 ## Giấy phép
 
-[MIT](LICENSE) © 2026 Nguyễn Minh Long
+[MIT](LICENSE) © 2026 NGUYEN MINH LONG

@@ -156,4 +156,4 @@ Found a wrong or awkward translation? Open an issue with a screenshot (or the pa
 
 ## License
 
-[MIT](LICENSE) © 2026 Nguyễn Minh Long
+[MIT](LICENSE) © 2026 NGUYEN MINH LONG
