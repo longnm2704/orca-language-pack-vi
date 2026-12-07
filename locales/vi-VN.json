@@ -18158,7 +18158,8 @@
             "f03ae7f27b": "Chuyển dự án không thành công",
             "f0c9e11a6d": "Không tạo được hồ sơ đám mây",
             "f518e89aa5": "Dự án đã tồn tại trong hồ sơ đó",
-            "signInTimedOut": "Hết thời gian đăng nhập"
+            "signInTimedOut": "Hết thời gian đăng nhập",
+            "authStatusFailed": "Không thể xác thực trạng thái đăng nhập của tổ chức bạn."
           }
         },
         "repos": {
@@ -18182,7 +18183,8 @@
           "removeProjectHostUnreachable": "Không thể truy cập được máy chủ của nó. Hãy xóa nó khỏi màn hình này ngay bây giờ và Orca sẽ xóa nó khỏi máy chủ khi nó kết nối lại.",
           "removeProjectLocallyNow": "Xóa khỏi màn hình này ngay bây giờ",
           "wslFilesystemBoundaryDescription": "Git cho dự án này chạy trong {{distro}}, truy cập các ổ đĩa Windows qua cầu nối hệ thống tệp WSL. Dự kiến ​​git sẽ chậm hơn khoảng 20 lần so với bản sao được lưu trữ bên trong {{distro}}.",
-          "wslFilesystemBoundaryTitle": "Dự án này được lưu trữ trên ổ đĩa Windows"
+          "wslFilesystemBoundaryTitle": "Dự án này được lưu trữ trên ổ đĩa Windows",
+          "moveProjectFailed": "Không thể di chuyển dự án"
         },
         "runtime": {
           "status": {
@@ -18289,7 +18291,40 @@
           },
           "preservedBranchCleanupHostAmbiguous": "Nhiều hoạt động dọn dẹp nhánh được bảo tồn đang chờ xử lý cho \"{{value0}}\"; chỉ định máy chủ.",
           "runtimeScopeForbiddenDescription": "Không gian làm việc không khả dụng khi ghép nối phạm vi di động. Kết nối lại bằng liên kết truy cập trình duyệt từ Cài đặt → Môi trường runtime → Chia sẻ máy chủ Orca này.",
-          "runtimeScopeForbiddenTitle": "Kết nối này có quyền truy cập hạn chế (di động)"
+          "runtimeScopeForbiddenTitle": "Kết nối này có quyền truy cập hạn chế (di động)",
+          "localBaseRefLocalOnlyCommits_one": "{{count}} commit chỉ có trên local {{value0}}.",
+          "localBaseRefLocalOnlyCommits_other": "{{count}} commit chỉ có trên local {{value0}}.",
+          "localBaseRefSync": "Đồng bộ",
+          "localBaseRefSyncing": "Đang đồng bộ…",
+          "localBaseRefSyncTooltip_one": "Di chuyển {{count}} commit sang một nhánh mới, sau đó khớp với {{value0}}",
+          "localBaseRefSyncTooltip_other": "Di chuyển {{count}} commit sang một nhánh mới, sau đó khớp với {{value0}}",
+          "localBaseRefStopChecking": "Dừng kiểm tra {{value0}}",
+          "localBaseRefSynced": "{{value0}} đã đồng bộ",
+          "localBaseRefSyncedMoved_one": "Nhánh mới {{value0}} có {{count}} commit của bạn",
+          "localBaseRefSyncedMoved_other": "Nhánh mới {{value0}} có {{count}} commit của bạn",
+          "localBaseRefSyncedDetail": "{{value0}} bây giờ khớp với {{value1}}.",
+          "localBaseRefUndo": "Hoàn tác",
+          "localBaseRefUndoing": "Đang hoàn tác…",
+          "localBaseRefSyncFailed": "{{value0}} không đồng bộ",
+          "localBaseRefSyncChanged": "Local {{value0}} đã thay đổi kể từ lần kiểm tra này.",
+          "localBaseRefSyncCheckedOut": "{{value0}} đang được kiểm tra ngay bây giờ.",
+          "localBaseRefUndoFailed": "{{value0}} không khôi phục",
+          "localBaseRefUndoUncertainTitle": "Khôi phục {{value0}} chưa xác nhận",
+          "localBaseRefUndoChanged": "{{value0}} đã di chuyển kể từ lần đồng bộ.",
+          "localBaseRefUndoFailedKept": "Các commit của bạn vẫn còn trên {{value0}}.",
+          "localBaseRefSyncedCheckedOutAfter": "Các tệp trong bản sao kiểm tra đang mở {{value0}} không được thay đổi.",
+          "localBaseRefRestored": "{{value0}} đã khôi phục",
+          "localBaseRefRestoredKept": "Các commit của bạn vẫn ở trên {{value0}}",
+          "localBaseRefSyncUncertainTitle": "Đồng bộ {{value0}} chưa xác nhận",
+          "localBaseRefSyncUncertainNamed": "{{value0}} có thể có các commit của bạn",
+          "localBaseRefSyncUncertain": "Các commit của bạn có thể trên một nhánh mới bắt đầu bằng {{value0}}-backup",
+          "localBaseRefChecking": "Đang kiểm tra…",
+          "localBaseRefCheckAgain": "Kiểm tra lại",
+          "localBaseRefSyncBusy": "Orca vẫn đang hoàn tất các đồng bộ khác. Hãy thử lại.",
+          "localBaseRefUndoUncertain": "{{value0}} vẫn có các commit của bạn",
+          "localBaseRefSyncUnverifiable": "Orca không thể xác nhận {{value0}} là trống.",
+          "localBaseRefSyncNotEligible": "Local {{value0}} không còn đủ điều kiện để Đồng bộ.",
+          "localBaseRefUndoUnavailable": "Hoàn tác không còn có sẵn."
         }
       }
     },
