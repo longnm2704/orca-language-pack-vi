@@ -1,0 +1,29 @@
+# On a vX.Y.Z tag push: check the tag matches orca-plugin.json, validate,
+# then attach the ZIP to a GitHub release. orca.dev lists the tag on its own
+# (repo topic `orca-plugin`); see https://orca.dev/plugins/add.
+name: Release
+
+on:
+  push:
+    tags: ['v*.*.*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          package-manager-cache: false
+      - name: Tag matches manifest version
+        run: test "v$(node -p "require('./orca-plugin.json').version")" = "$GITHUB_REF_NAME"
+      # ponytail: orca CLI isn't installable on CI; `make release` runs it locally before tagging.
+      - run: make validate zip
+      - name: Create GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" dist/*.zip --title "$GITHUB_REF_NAME" --generate-notes

@@ -63,7 +63,18 @@ Style:
 1. Run `make validate`; it must report 0 errors.
 2. Bump `version` in `orca-plugin.json` using semver: patch for fixes, minor for a new Orca baseline or a large batch of translations.
 3. Add a dated entry at the top of `CHANGELOG.md` (`## x.y.z — YYYY-MM-DD`) with short English bullets.
-4. Run `make package`, then attach `dist/*.zip` to a GitHub release tagged `vX.Y.Z`.
+4. Commit these changes (`chore(release): bump version to x.y.z`).
+5. Run `make release`. It runs `make check`, refuses a dirty tree or an existing tag, pushes `main`, then creates and pushes the tag `vX.Y.Z`.
+6. The tag triggers `.github/workflows/release.yml`. It checks that the tag matches `orca-plugin.json`, runs `make validate zip` and creates a GitHub release with the ZIP.
+7. orca.dev indexes the new tag on its own, usually within an hour. Check `https://orca.dev/plugins/longnm2704/orca-language-pack-vi`. Installed copies update automatically about 12 hours after the listing changes.
+
+Publishing rules from <https://orca.dev/plugins/add>:
+
+- The repo stays public and keeps the GitHub topic `orca-plugin`. Run `make topic` once to add it.
+- orca.dev lists the newest `vX.Y.Z` tag. A push without a new tag changes nothing, and a tag is never re-pointed: bump the version instead.
+- `orca-plugin.json` uses manifest format 2 and `license`. Leave out `publisher`: it is deprecated for `engines.orca >= 1.4.246`, and `validate.mjs` rejects it.
+- Never add binaries: no executables, archives, symlinks or TTF/OTF fonts. Images and WOFF/WOFF2 are fine.
+- `cover` must be 16:10 and at least 800×500. Up to 6 `screenshots`, each at least 1280×800.
 
 ## Git
 

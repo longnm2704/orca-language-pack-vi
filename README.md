@@ -40,6 +40,8 @@ make check      # validate + Orca's plugin validator
 make sync       # update reference from Orca main (REF=<git-ref> for another ref)
 make todo       # count untranslated and changed keys
 make package    # validate, then build dist/orca-language-pack-vi-<version>.zip
+make topic      # one-time: add the orca-plugin GitHub topic
+make release    # validate, tag vX.Y.Z and push (triggers CI release)
 make clean      # remove dist/
 ```
 
@@ -63,7 +65,7 @@ Key coverage, interpolation and template variables, inline code, URLs, markup ta
 1. `make sync` refreshes `reference/orca.json`, drops translations for removed keys, bumps `engines.orca` and writes `reference/todo.json`.
 2. Translate the keys listed in `reference/todo.json` into `locales/vi-VN.json`.
 3. Bump `version` in `orca-plugin.json` and add an entry to [CHANGELOG.md](CHANGELOG.md).
-4. `make package` and attach the ZIP to a GitHub release.
+4. Commit, then run `make release`. This pushes the tag `vX.Y.Z`; CI attaches the ZIP to a GitHub release, and [orca.dev](https://orca.dev/plugins/add) lists the new tag within about an hour.
 
 The Orca marketplace listing may lag behind GitHub releases; the version shown on the installed plugin's detail page is authoritative.
 
