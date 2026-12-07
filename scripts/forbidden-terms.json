@@ -26,6 +26,22 @@
     "thời gian chạy": "runtime",
     "người mẫu": "model",
     "mã VS": "VS Code",
-    "cam kết": "commit"
+    "cam kết": "commit",
+    "công nhân": "worker",
+    "dàn dựng": "stage",
+    "bản sao kiểm tra": "checkout",
+    "kiểm xuất": "checkout",
+    "số phát hành": "số issue",
+    "khóa phát hành": "khóa issue",
+    "push mạnh": "force push",
+    "người được chuyển nhượng": "người được giao",
+    "đồng bộ nhánh": "đồng bộ fork",
+    "mã Claude": "Claude Code",
+    "mã mở": "OpenCode",
+    "phản trọng lực": "Antigravity",
+    "phản lực hấp dẫn": "Antigravity",
+    "tiếp sức Orca": "Orca Relay",
+    "rơle Orca": "Orca Relay",
+    "buổi học": "phiên"
   }
 }
