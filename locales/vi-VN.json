@@ -21749,7 +21749,11 @@
         "senderReplaced": "{{name}} không còn chạy trong terminal của nó nữa; một agent khác đang chạy ở đó. Mở terminal đó từ thanh bên nếu bạn cần.",
         "unnamedRecipient": "một agent",
         "unnamedSender": "một agent",
-        "unnamedSenderSubject": "Một agent"
+        "unnamedSenderSubject": "Một agent",
+        "foldedCount": "{{count}} tin nhắn",
+        "foldedCount_one": "{{count}} tin nhắn",
+        "foldedCount_other": "{{count}} tin nhắn",
+        "foldedSinglePreview": "{{subject}}, và {{more}} tin nhắn khác"
       },
       "antigravityAuth": {
         "apiKeyEnvironment": "Từ môi trường của bạn",
@@ -21789,7 +21793,12 @@
         "useApiKey": "Dùng khóa Gemini API của bạn",
         "useGcloudLogin": "Dùng thông tin đăng nhập gcloud của bạn",
         "useGoogle": "Dùng thông tin đăng nhập Google của bạn",
-        "yourAgyVersion": "Agy của bạn · v{{version}}"
+        "yourAgyVersion": "Agy của bạn · v{{version}}",
+        "verifyGoogleAccount": "Xác thực tài khoản Google",
+        "googleVerificationHelp": "Trợ giúp xác thực Google",
+        "useGateway": "Dùng cổng đã cấu hình",
+        "gatewayFound": "Đã cấu hình cho Antigravity trên máy chủ này",
+        "askGateway": "Dùng cổng Antigravity đã cấu hình thay vào không?"
       },
       "approval": {
         "record": {
@@ -22058,7 +22067,14 @@
         "tookOverOne": "Đã tiếp quản 1 không gian làm việc",
         "tookOverSome": "Đã tiếp quản {{taken}}/{{count}} không gian làm việc",
         "watches": "Theo dõi",
-        "willPropose": "Sẽ đề xuất"
+        "willPropose": "Sẽ đề xuất",
+        "runsOn": "Chạy trên {{agent}}",
+        "runsOnLike": "Chạy trên {{agent}}, như {{bot}}",
+        "asksFor": "Yêu cầu {{agent}}",
+        "agentUnavailable": "Yêu cầu {{agent}} · {{reason}}. Chỉnh sửa để chọn một agent.",
+        "agentOff": "Tắt trong Cài đặt agent",
+        "pairedComputer": "Máy tính đã ghép",
+        "recover": "Kiểm tra tạo"
       },
       "botCreated": {
         "again": "{{name}} đã bắt đầu thiết lập lại",
@@ -22304,7 +22320,8 @@
         "deferredNote": "Được tải khi cần. Không tính vào tổng mức sử dụng.",
         "estimated": "Ước tính từ phản hồi cuối cùng.",
         "label": "Bối cảnh {{used}} của {{window}} token, {{percent}}% đã sử dụng",
-        "title": "Bối cảnh"
+        "title": "Bối cảnh",
+        "percentLabel": "Bối cảnh {{percent}}% đã dùng"
       },
       "copyMessage": {
         "copied": "Đã sao chép",
@@ -22477,7 +22494,8 @@
         "folderUnavailable": "Máy tính này không thể mở thư mục {{value0}}",
         "notFound": "Không tìm thấy tệp: {{value0}}",
         "unresolved": "Không thể giải quyết {{value0}} trong không gian làm việc này",
-        "unverifiable": "Không thể kiểm tra {{value0}}: {{value1}}"
+        "unverifiable": "Không thể kiểm tra {{value0}}: {{value1}}",
+        "orcaBrowserFailed": "Không thể mở {{value0}} trong Trình duyệt Orca"
       },
       "find": {
         "close": "Đóng",
@@ -22576,7 +22594,8 @@
         "loadFailed": "Không thể tải {{name}}",
         "loading": "Đang tải hình ảnh…",
         "scopeHelp": "Các hình ảnh gần phần này của cuộc trò chuyện tại thời điểm bạn mở bản xem trước. Hình ảnh ở xa hơn phía trên hoặc dưới không được đưa vào. Đóng rồi mở lại để cập nhật.",
-        "stepAnnouncement": "Hình ảnh {{position}}/{{count}} trong chế độ xem này: {{title}}."
+        "stepAnnouncement": "Hình ảnh {{position}}/{{count}} trong chế độ xem này: {{title}}.",
+        "annotateUnavailable": "Ảnh này không còn trên màn hình. Đóng bản xem trước và mở lại để chú thích."
       },
       "imagePreview": {
         "fileActions": "Hành động với tệp",
@@ -22678,7 +22697,9 @@
         },
         "title": "Máy chủ MCP",
         "toggle": "Dùng {{name}}",
-        "unreported": "{{agent}} không báo cáo trạng thái kết nối"
+        "unreported": "{{agent}} không báo cáo trạng thái kết nối",
+        "checking": "Đang kiểm tra…",
+        "notAvailable": "Không có sẵn cho cuộc trò chuyện này"
       },
       "memoryUpdated": {
         "added": "Đã thêm",
@@ -22752,7 +22773,8 @@
       "offerCard": {
         "dismiss": "Miễn nhiệm",
         "notNow": "Không phải bây giờ",
-        "notSent": "Không thể gửi nội dung đó đến bot. Hãy thử lại."
+        "notSent": "Không thể gửi nội dung đó đến bot. Hãy thử lại.",
+        "maybeSent": "Không thể xác nhận bot đã nhận điều này, nhưng nó có thể đã có."
       },
       "openedPullRequests": {
         "hidden": "Orca sẽ không hiển thị các pull request đã mở nữa",
@@ -22766,7 +22788,11 @@
         "deny": "Từ chối",
         "once": "Cho phép một lần",
         "thisServer": "máy chủ này",
-        "title": "{{from}} muốn nhắn cho {{to}} trên máy tính này"
+        "title": "{{from}} muốn nhắn cho {{to}} trên máy tính này",
+        "allow": "Cho phép",
+        "notNow": "Không bây giờ",
+        "serverTitle": "Cho phép các agent trên {{server}} gửi tin nhắn cho bot ở đây?",
+        "serverTitlePills": "Cho phép các agent trên <server>{{server}}</server> gửi tin nhắn cho bot ở đây?"
       },
       "providerFrame": {
         "byteCount_one": "{{count}} byte",
@@ -22832,7 +22858,12 @@
         "showLessRows": "Hiển thị ít hơn",
         "steer": "Lái",
         "steerHint": "Gửi ngay trong khi agent tiếp tục làm việc",
-        "withdrawnHold": "Đã dừng trước khi nó được gửi"
+        "withdrawnHold": "Đã dừng trước khi nó được gửi",
+        "sendAll": "Gửi tất cả",
+        "interrupt": "Gián đoạn & gửi",
+        "interruptHint": "Dừng lượt hiện tại của agent và gửi tin nhắn này ngay",
+        "tooLongToSave": "Quá dài để lưu. Hãy rút gọn.",
+        "tooLongToSaveQuoted": "Quá dài để lưu. Hãy rút gọn hoặc xóa trích dẫn."
       },
       "railEmptyMessage": "Tin nhắn",
       "railFilterPlaceholder": "Lọc tin nhắn của bạn",
@@ -22955,7 +22986,8 @@
         "signedIn": "Đã đăng nhập. Hãy gửi lại.",
         "signsInAgy": "Đăng nhập agy bằng Google trong trình duyệt của bạn",
         "signsInClaudeAccount": "Đăng nhập tài khoản Claude này",
-        "thenSlashCommand": "Đăng nhập, rồi nhập {{slashCommand}}."
+        "thenSlashCommand": "Đăng nhập, rồi nhập {{slashCommand}}.",
+        "signsInCodexAccount": "Đăng nhập vào tài khoản Codex này"
       },
       "slackMirror": {
         "channel": "Cũng đăng vào luồng {{channel}}",
@@ -23223,7 +23255,12 @@
         "openFailed": "Không thể mở tệp đính kèm. Hãy thử lại.",
         "readFailed": "Không thể đọc tệp đính kèm này trên máy chủ của nó. Hãy kết nối lại và thử lại. Tệp có thể đã bị xóa hoặc thay đổi.",
         "saveFile": "Lưu tập tin",
-        "unreadableReply": "Trả lời tệp đính kèm không thể đọc được. Hãy thử lại."
+        "unreadableReply": "Trả lời tệp đính kèm không thể đọc được. Hãy thử lại.",
+        "tooLargeToCopy": "Quá lớn để sao chép",
+        "moreActions": "Thao tác khác",
+        "openInOrcaBrowser": "Mở trong Trình duyệt Orca",
+        "openInSystemBrowser": "Mở trong trình duyệt hệ thống",
+        "openInEditor": "Mở trong trình chỉnh sửa"
       },
       "thought": "Suy nghĩ",
       "thoughtForDuration": "Suy nghĩ cho {{duration}}",
@@ -23232,7 +23269,9 @@
         "changes_other": "{{count}} thay đổi",
         "reviewChanges_one": "Xem lại {{count}} thay đổi",
         "reviewChanges_other": "Xem lại {{count}} thay đổi",
-        "tidiedMemory": "Đã dọn dẹp bộ nhớ"
+        "tidiedMemory": "Đã dọn dẹp bộ nhớ",
+        "turnedOff_one": "Dọn dẹp đã tắt: lần dọn dẹp cuối cùng của {{count}} đã thất bại. {{error}}",
+        "turnedOff_other": "Dọn dẹp đã tắt: {{count}} lần dọn dẹp cuối cùng đã thất bại. {{error}}"
       },
       "toggle": {
         "showTerminal": "Hiển thị terminal"
@@ -23408,7 +23447,22 @@
         "titleCanContinueNow": "{{agent}} có thể tiếp tục ngay",
         "turnOnAutoContinue": "Tự động tiếp tục khi đặt lại",
         "unnamedAccountOutOfQuota": "Tài khoản đó đã hết hạn mức đến {{time}}",
-        "wontContinue": "Sẽ không tự động tiếp tục"
+        "wontContinue": "Sẽ không tự động tiếp tục",
+        "titleLimitHit": "{{agent}} đã đạt giới hạn",
+        "titleIsBack": "{{agent}} đã quay lại",
+        "backAt": "Quay lại vào {{time}}",
+        "backOn": "Quay lại {{time}}",
+        "autoAt": "Tự động vào {{time}}",
+        "autoOn": "Tự động {{time}}",
+        "handOffPreparing": "Đang chuẩn bị chuyển nhượng…",
+        "dontAutoContinue": "Không tự động tiếp tục",
+        "accountOutOfQuotaAuto": "{{account}} đã hết lượt dùng cho đến {{time}} · Tự động vào {{autoTime}}",
+        "unnamedAccountOutOfQuotaAuto": "Tài khoản đó đã hết lượt dùng cho đến {{time}} · Tự động vào {{autoTime}}",
+        "statusUnknownAuto": "Thời gian đặt lại chưa xác định. Orca sẽ tiếp tục cuộc trò chuyện này vào {{time}}.",
+        "statusHasUsageAutoScheduled": "{{agent}} có lượt dùng lại. Việc tiếp tục tự động đã được lên lịch; mở Thao tác khác để hủy nó.",
+        "statusCanContinueNowAutoScheduled": "{{agent}} có thể tiếp tục ngay. Việc tiếp tục tự động đã được lên lịch; mở Thao tác khác để hủy nó.",
+        "statusAccountOutOfQuotaAuto": "{{account}} đã hết lượt dùng cho đến {{time}}. Orca sẽ tiếp tục cuộc trò chuyện này vào {{autoTime}}.",
+        "statusUnnamedAccountOutOfQuotaAuto": "Tài khoản đó đã hết lượt dùng cho đến {{time}}. Orca sẽ tiếp tục cuộc trò chuyện này vào {{autoTime}}."
       },
       "usageLimitAutoContinue": {
         "cancelFailed": "Không thể hủy việc tiếp tục tự động. Hãy thử lại.",
@@ -23587,6 +23641,18 @@
         "waitMoment": "Đợi một chút.",
         "pickDropsApprovals": "Agent đó không thể hỏi trước khi hành động, và cuộc trò chuyện này yêu cầu phê duyệt, nên cuộc trò chuyện vẫn ở agent của nó.",
         "goalsDisabled": "Mục tiêu đã tắt trong cấu hình của agent này, nên mục tiêu không được thay đổi."
+      },
+      "visualImageNotFound": "Không tìm thấy ảnh",
+      "visualImageNotAnImage": "Không phải là tệp ảnh",
+      "visualImageTooLarge": "Ảnh quá lớn",
+      "visualImageUnavailable": "Ảnh không có sẵn",
+      "visualShareImagesLeftOut": "Một số ảnh không thể vào bản sao được chia sẻ và sẽ hiển thị dưới dạng dấu hiệu giữ chỗ: {{names}}",
+      "promptSuggestion": {
+        "accept": "Chấp nhận gợi ý"
+      },
+      "lookAround": {
+        "turnedOff_one": "Xem xung quanh đã tắt: lần xem cuối cùng của {{count}} đã thất bại. Bật lại trong Cài đặt.",
+        "turnedOff_other": "Xem xung quanh đã tắt: {{count}} lần xem cuối cùng đã thất bại. Bật lại trong Cài đặt."
       }
     },
     "newWorkspace": {
