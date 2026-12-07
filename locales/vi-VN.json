@@ -27053,7 +27053,18 @@
       "savedEnvironment": "Giá trị đã lưu · nhập để thay thế",
       "showAgentDetails": "Hiện chi tiết {{agent}}",
       "undetectedCommandHint": "Nếu {{agent}} CLI được cài đặt bên ngoài PATH, hãy nhập đường dẫn đầy đủ đến tệp thực thi của nó trên máy chủ này.",
-      "updateHost": "Cập nhật máy chủ này để chỉnh sửa cài đặt khởi chạy agent của nó."
+      "updateHost": "Cập nhật máy chủ này để chỉnh sửa cài đặt khởi chạy agent của nó.",
+      "cliUpdateCheck": {
+        "title": "Kiểm tra cập nhật agent CLI",
+        "description": "Kiểm tra định kỳ xem các agent CLI đã cài đặt có bản phát hành mới hơn không.",
+        "keywordCli": "cli",
+        "keywordUpdate": "cập nhật",
+        "keywordUpdates": "cập nhật",
+        "keywordCheck": "kiểm tra",
+        "keywordVersion": "phiên bản"
+      },
+      "defaultAgentTitle": "Mặc định agent",
+      "defaultAgentAuto": "Tự động"
     },
     "appearance": {
       "appIcon": {
@@ -27104,7 +27115,13 @@
         "title": "Giao diện chat",
         "wide": "Rộng",
         "width": "Độ rộng",
-        "widthDescription": "Độ rộng tối đa của tin nhắn và ô nhập trong khung chat rộng."
+        "widthDescription": "Độ rộng tối đa của tin nhắn và ô nhập trong khung chat rộng.",
+        "fontPreviewLineSpacing": "Câu trả lời dài xuống dòng sạch sẽ tại chiều cao dòng bạn chọn.",
+        "lineHeight": "Chiều cao dòng",
+        "lineHeightDescription": "Khoảng cách dòng cho đoạn văn và danh sách tin nhắn.",
+        "lineHeightKeywordLineHeight": "chiều cao dòng",
+        "lineHeightKeywordLineSpacing": "khoảng cách dòng",
+        "lineHeightKeywordLeading": "leading"
       },
       "editorTheme": {
         "dark": "Chủ đề trình soạn thảo tối",
@@ -27175,7 +27192,11 @@
         "portsToggleDescription": "Hiển thị các cổng không gian làm việc trực tiếp. Nhấp vào nó để biết các cổng trong phạm vi không gian làm việc và các trình nghe bên ngoài.",
         "resourceUsageToggleDescription": "Hiển thị Trình quản lý tài nguyên. Nhấp vào nó để xem CPU, bộ nhớ, phiên, điều khiển daemon và quét đĩa không gian làm việc.",
         "sshToggleDescription": "Hiển thị các máy chủ SSH và Orca từ xa đã được định cấu hình khi có sẵn.",
-        "zcodeToggleDescription": "Hiển thị mức sử dụng hạn ngạch của Gói mã hóa ZCode."
+        "zcodeToggleDescription": "Hiển thị mức sử dụng hạn ngạch của Gói mã hóa ZCode.",
+        "geminiToggleDescription": "Hiển thị sử dụng token và chi phí Gemini cho không gian làm việc đang hoạt động.",
+        "antigravityToggleDescription": "Hiển thị sử dụng đăng ký Antigravity cho không gian làm việc đang hoạt động.",
+        "deepseekToggleDescription": "Hiển thị số dư tiền trước trả của DeepSeek API.",
+        "copilotToggleDescription": "Hiển thị credits AI còn lại cho tài khoản Copilot CLI GitHub của bạn."
       },
       "tilingWindowMode": {
         "description": "Ẩn các nút thu nhỏ và phóng to, đồng thời đưa các tab không gian làm việc lên sát mép trên. Di chuyển và đổi kích thước cửa sổ bằng trình quản lý cửa sổ của bạn.",
@@ -27184,15 +27205,29 @@
       "uiZoom": {
         "zoomIn": "Phóng to",
         "zoomOut": "Thu nhỏ"
+      },
+      "worktreeCardStyle": {
+        "prFocused": "Tập trung PR",
+        "minimal": "Minimal"
       }
     },
     "artifacts": {
-      "teamDisabled": "Nhóm của bạn đã tắt tính năng chia sẻ artifact."
+      "teamDisabled": "Nhóm của bạn đã tắt tính năng chia sẻ artifact.",
+      "hostReadFailed": "Không thể tải cài đặt xuất bản artifact từ {{host}}.",
+      "hostUnsupported": "Xuất bản artifact không khả dụng trên {{host}}."
     },
     "automaticUpdates": {
       "description": "Trên các bản cài đặt máy tính được hỗ trợ, Orca tải xuống các bản cập nhật đủ điều kiện theo lịch kiểm tra định kỳ và tự động khởi động lại để cài đặt.",
       "saveFailed": "Không thể lưu cài đặt cập nhật tự động.",
-      "title": "Cập nhật tự động"
+      "title": "Cập nhật tự động",
+      "modeOff": "Tắt",
+      "modeNotify": "Kiểm tra",
+      "modeAuto": "Cài đặt",
+      "modeOffDescription": "Không kiểm tra nền. Kiểm tra thủ công bất cứ lúc nào.",
+      "modeNotifyDescription": "Kiểm tra trong nền và thông báo cho bạn khi có bản cập nhật sẵn sàng.",
+      "modeAutoDescription": "Tải xuống các bản cập nhật đủ điều kiện và khởi động lại để cài đặt tự động.",
+      "teamDisabled": "Đã tắt bởi nhóm của bạn",
+      "teamRequired": "Bắt buộc bởi nhóm của bạn"
     },
     "bots": {
       "active": "Đang hoạt động",
@@ -27268,7 +27303,9 @@
         "title": "Xem xét",
         "took": "mất {{value}} phút",
         "weekdaysOnly": "Chỉ ngày trong tuần",
-        "whileRunning": "Orca phải đang chạy trên máy tính này."
+        "whileRunning": "Orca phải đang chạy trên máy tính này.",
+        "suggestions_one": "{{count}} gợi ý",
+        "suggestions_other": "{{count}} gợi ý"
       },
       "memory": "Bộ nhớ",
       "memoryAlreadySaved": "Thông tin đó đã có trong bộ nhớ.",
@@ -27296,7 +27333,9 @@
         "today": "Hôm nay",
         "undo": "Hoàn tác",
         "undoAction": "Hoàn tác",
-        "yesterday": "Hôm qua"
+        "yesterday": "Hôm qua",
+        "tidied_one": "Đã gom gọn {{count}} dòng",
+        "tidied_other": "Đã gom gọn {{count}} dòng"
       },
       "memoryLines": "{{count}} / {{cap}} dòng",
       "memoryNoFact": "Hãy nhập nội dung trước.",
@@ -27402,7 +27441,17 @@
         "undoStale": "Một lần dọn dẹp mới hơn đã chạy. Hãy xem lại trước khi hoàn tác.",
         "undoSuperseded": "Bộ nhớ đã thay đổi kể từ lần dọn dẹp này nên được giữ nguyên.",
         "undone": "Đã hoàn tác: MEMORY.md đã trở về trạng thái trước lần dọn dẹp này.",
-        "whileRunning": "Orca phải đang chạy trên máy tính này."
+        "whileRunning": "Orca phải đang chạy trên máy tính này.",
+        "readChats_one": "đã đọc {{count}} cuộc trò chuyện",
+        "readChats_other": "đã đọc {{count}} cuộc trò chuyện",
+        "merged_one": "Đã hợp nhất {{count}} dòng lặp lại",
+        "merged_other": "Đã hợp nhất {{count}} dòng lặp lại",
+        "filed_one": "Đã lưu {{count}} dòng vào memory/{{topic}}.md",
+        "filed_other": "Đã lưu {{count}} dòng vào memory/{{topic}}.md",
+        "moved_one": "Đã di chuyển {{count}} dòng cũ vào memory/archive.md",
+        "moved_other": "Đã di chuyển {{count}} dòng cũ vào memory/archive.md",
+        "changes_one": "{{count}} thay đổi",
+        "changes_other": "{{count}} thay đổi"
       },
       "title": "Bot",
       "tools": {
@@ -27438,7 +27487,9 @@
           "urlPlaceholder": "https://example.com/mcp",
           "valuePlaceholder": "Giá trị",
           "variableName": "tên biến {{index}}",
-          "variableValue": "giá trị biến {{index}}"
+          "variableValue": "giá trị biến {{index}}",
+          "hideValue": "Ẩn giá trị",
+          "showValue": "Hiển thị giá trị"
         },
         "fromYours": "Thêm {{count}} mục từ {{agent}} của bạn",
         "fromYoursOpen": "{{count}} mục từ {{agent}} của bạn",
@@ -27449,16 +27500,22 @@
         "readOnly": "Chỉ đọc tại đây. Hãy thay đổi trong {{agent}}.",
         "remove": "Gỡ bỏ",
         "title": "Công cụ",
-        "wontStart": "Không khởi động được"
+        "wontStart": "Không khởi động được",
+        "hostMcpOffForAgent": "Tất cả máy chủ chủ đều tắt cho {{agent}}",
+        "hostMcpWorkspaceOnly": "Máy chủ chủ bị giới hạn ở các không gian làm việc cụ thể",
+        "hostMcpManage": "Quản lý"
       },
       "unsaved": "Chưa lưu",
       "useTheirs": "Dùng bản của họ",
-      "whoCanAsk": "Ai có thể hỏi {{bot}}"
+      "whoCanAsk": "Ai có thể hỏi {{bot}}",
+      "askRemoveAccess": "Hỏi trước khi xóa quyền truy cập",
+      "askRemoveAccessDescription": "Xác nhận trước khi người bạn đã chia sẻ bot cùng bị mất quyền truy cập."
     },
     "breadcrumb": {
       "close": "Đóng cài đặt",
       "label": "Đường dẫn cài đặt",
-      "settings": "Cài đặt"
+      "settings": "Cài đặt",
+      "projectSettings": "Cài đặt dự án"
     },
     "browser": {
       "clientHostedRemote": {
@@ -27538,7 +27595,14 @@
         },
         "searchLabel": "Tìm kiếm mật khẩu",
         "title": "Mật khẩu",
-        "unavailableTitle": "Mật khẩu đã lưu bị tắt trên máy tính này"
+        "unavailableTitle": "Mật khẩu đã lưu bị tắt trên máy tính này",
+        "neverHeading_one": "Chưa từng lưu mật khẩu cho {{count}} trang web",
+        "neverHeading_other": "Chưa từng lưu mật khẩu cho {{count}} trang web",
+        "importInvalid_one": "{{count}} dòng không đọc được",
+        "importInvalid_other": "{{count}} dòng không đọc được",
+        "imported_one": "Đã nhập {{count}} mật khẩu",
+        "imported_other": "Đã nhập {{count}} mật khẩu",
+        "deleteAllFailed": "Không thể xóa dữ liệu mật khẩu"
       },
       "profileScope": {
         "description": "Chia sẻ một Hồ sơ mặc định ở mọi nơi hoặc cấp cho mỗi kho lưu trữ hoặc không gian làm việc cookie và bộ lưu trữ riêng để các máy chủ nhà phát triển cục bộ ngừng chia sẻ thông tin đăng nhập.",
@@ -27622,7 +27686,8 @@
         "searchAgent": "agent",
         "searchTemplate": "quyền",
         "title": "Tên trò chuyện",
-        "useChatAgent": "Sử dụng agent trò chuyện"
+        "useChatAgent": "Sử dụng agent trò chuyện",
+        "followsThisComputer": "{{host}} tuân theo cài đặt của máy tính này. Hãy chọn máy tính này trong menu Máy chủ ở đầu Cài đặt để thay đổi."
       },
       "permissionsAgentList": "Quyền cho cuộc trò chuyện mới, theo agent",
       "permissionsAgentsLink": "Cài đặt → Agent",
@@ -27792,7 +27857,8 @@
           "version": "phiên bản",
           "whitespace": "khoảng trắng",
           "word_wrap": "ngắt dòng theo từ",
-          "wrap": "ngắt dòng"
+          "wrap": "ngắt dòng",
+          "aboutTitle": "Giới thiệu"
         }
       },
       "tabs": {
@@ -27808,7 +27874,17 @@
         "description": "Claude Code, GSD và các vị trí khác",
         "hidden": "Ẩn tất cả",
         "shown": "Hiển thị mặc định"
-      }
+      },
+      "diffFileEncoding": "Mã hóa tệp",
+      "diffFileEncodingDescription": "Chọn cách các diff Git hiển thị các tệp được lưu trong một mã hóa cũ như GBK.",
+      "diffGuessFileEncoding": "Đoán mã hóa tệp",
+      "diffGuessFileEncodingDescription": "Thử phát hiện mã hóa của các tệp không phải UTF-8 khi mở các diff Git.",
+      "diffEncodingKeywordDiff": "diff",
+      "diffEncodingKeywordEncoding": "mã hóa",
+      "diffEncodingKeywordCharset": "charset",
+      "diffEncodingKeywordGbk": "GBK",
+      "diffEncodingKeywordGb18030": "GB18030",
+      "searchFileEncodings": "Tìm mã hóa"
     },
     "groupHooks": {
       "description": "Các script chạy trong thư mục này khi tạo không gian làm việc. Mọi không gian làm việc đều dùng chung thư mục này. Script cục bộ được lưu trên máy này; script `orca.yaml` được chia sẻ với nhóm của bạn.",
@@ -27836,7 +27912,10 @@
       "serverCount_other": "{{count}}",
       "stdioServer": "máy chủ stdio",
       "unreadable": "Không thể đọc được",
-      "workspace": "Không gian làm việc"
+      "workspace": "Không gian làm việc",
+      "connectSshToInspect": "Kết nối kho SSH này để kiểm tra hoặc thêm cấu hình MCP.",
+      "workspacePathUnavailable": "Đường dẫn không gian làm việc này không khả dụng từ máy chủ này.",
+      "workspacePathMissing": "Đường dẫn không gian làm việc này không khả dụng trên ổ đĩa."
     },
     "mcpServers": {
       "add": {
@@ -27974,6 +28053,15 @@
           "tabs": "tab",
           "warning": "cảnh báo"
         }
+      },
+      "dockUnreadBadge": {
+        "label": "Số lượng chưa đọc trên biểu tượng Dock",
+        "description": "Hiển thị số lượng không gian làm việc có hoạt động chưa đọc trên biểu tượng Dock. Mặc định tắt.",
+        "search": {
+          "dock": "dock",
+          "badge": "badge",
+          "unread": "chưa đọc"
+        }
       }
     },
     "openInApp": {
@@ -28066,7 +28154,8 @@
         "needModifier": "Bao gồm ít nhất một phím bổ trợ.",
         "needNonModifier": "Nhấn một phím, không chỉ nhấn phím bổ trợ.",
         "stringArrayRequired": "Sử dụng một mảng chuỗi."
-      }
+      },
+      "dashboardOff": "Bảng điều khiển đã tắt"
     },
     "sourceControl": {
       "actionModel": {
@@ -28251,6 +28340,87 @@
       "restartDescription": "Khởi động lại Orca để áp dụng thay đổi vật liệu cửa sổ.",
       "translucent": "Trong mờ",
       "windowsUnsupported": "Yêu cầu Windows 11 phiên bản 22H2 trở lên."
+    },
+    "about": {
+      "star": {
+        "starred": "Đã đánh dấu sao"
+      },
+      "servers": {
+        "readyCount": "{{value0}} sẵn sàng",
+        "updateAll": "Cập nhật tất cả",
+        "title": "Máy chủ",
+        "otherCount": "{{value0}} khác",
+        "confirmOne": "Khởi động lại {{name}}?",
+        "confirmMany": "Khởi động lại {{count}} máy chủ?",
+        "liveMayDrop": "Các phiên trực tiếp có thể bị ngắt.",
+        "sessionsMayDrop": "Phiên có thể bị ngắt",
+        "restartCount": "Khởi động lại {{count}}?",
+        "restartOne": "Khởi động lại?",
+        "updateOne": "Cập nhật {{name}}",
+        "retryOne": "Thử lại {{name}}",
+        "retryAll": "Thử lại tất cả",
+        "updateAllNarrow": "Cập nhật tất cả",
+        "retryAllNarrow": "Thử lại tất cả",
+        "manualHelp": "Cập nhật thủ công cho {{name}}",
+        "updatingCount": "{{value0}} đang cập nhật",
+        "failedCount": "{{value0}} thất bại",
+        "failed": "Thất bại"
+      },
+      "action": {
+        "update": "Cập nhật",
+        "check": "Kiểm tra",
+        "retry": "Thử lại",
+        "skipDelay": "Bỏ qua chờ trễ",
+        "checkHeldNow": "Kiểm tra {{version}} ngay bây giờ. Cài đặt chờ trễ của bạn vẫn giữ nguyên.",
+        "restart": "Khởi động lại",
+        "checkForUpdates": "Kiểm tra cập nhật"
+      },
+      "channel": {
+        "unknownVersion": "Orca {{version}} không phải là bản dựng phát hành, vì vậy kênh của nó không thể thay đổi ở đây.",
+        "running": "Đang chạy",
+        "title": "Kênh",
+        "switch": "Chuyển đổi",
+        "unvetted": "Các bản dựng chưa kiểm duyệt có thể gây hỏng. Cho phép hạ cấp."
+      },
+      "status": {
+        "checking": "Đang kiểm tra…",
+        "upToDate": "Đã cập nhật",
+        "heldUntil": "{{version}} đang giữ cho đến {{date}}",
+        "heldNarrow": "{{version}} đang giữ · {{date}}",
+        "available": "{{version}} có sẵn",
+        "latestForMac": "Mới nhất cho Mac này",
+        "ready": "{{version}} sẵn sàng",
+        "installing": "Đang cài đặt {{version}}…",
+        "installOnQuit": "Thoát để cài đặt",
+        "installBlocked": "Cài đặt bị chặn",
+        "blocked": "Đã chặn",
+        "updateFailed": "Cập nhật thất bại",
+        "checkFailed": "Kiểm tra thất bại",
+        "failed": "Thất bại",
+        "notes": "Ghi chú",
+        "hideDetails": "Ẩn chi tiết",
+        "showDetails": "Hiển thị chi tiết",
+        "hide": "Ẩn",
+        "details": "Chi tiết",
+        "copyDetails": "Sao chép chi tiết",
+        "copied": "Đã sao chép",
+        "copyFailed": "Không thể sao chép chi tiết.",
+        "downloadingPercent": "Đang tải xuống {{percent}}",
+        "browserBlockGuidance": "Kết thúc tiến trình trình duyệt (PID {{pids}}), sau đó thử lại. Máy chủ của nó vẫn tiếp tục chạy.",
+        "browserBlockGuidanceMany": "Kết thúc các tiến trình trình duyệt (PIDs {{pids}}), sau đó thử lại. Các máy chủ của chúng vẫn tiếp tục chạy."
+      }
+    },
+    "shareSkills": {
+      "hostReadFailed": "Không thể tải cài đặt xuất bản skill từ {{host}}.",
+      "hostUnsupported": "Xuất bản skill không khả dụng trên {{host}}."
+    },
+    "pairedServerAccess": {
+      "thisServer": "máy chủ này",
+      "sectionTitle": "Tin nhắn từ các máy tính khác",
+      "tooltip": "Agent trên các máy tính được phép có thể gửi tin nhắn và yêu cầu đến các bot ở đây.",
+      "switchLabel": "Cho phép agent trên {{server}} gửi tin nhắn cho các bot ở đây",
+      "updateServer": "Cập nhật Orca trên {{server}}",
+      "sharedAgent": "{{agent}} (đã chia sẻ)"
     }
   },
   "setupScriptPrompt": {
