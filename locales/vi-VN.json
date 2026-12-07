@@ -20756,7 +20756,11 @@
       "showNotes": "Hiện ghi chú",
       "tools": "Dụng cụ",
       "undo": "Hoàn tác",
-      "waitingForPage": "Đang chờ trang…"
+      "waitingForPage": "Đang chờ trang…",
+      "annotateHint": "Nhấp vào một phần tử · Shift+nhấp cho nhiều · ↑↓ điều hướng DOM",
+      "annotateHintNoNav": "Nhấp vào một phần tử · Shift+nhấp cho nhiều",
+      "grabHint": "Nhấp hoặc rê chuột · Shift+nhấp cho nhiều · ↑↓ điều hướng · C sao chép · S chụp ảnh",
+      "grabHintNoNav": "Nhấp hoặc rê chuột · Shift+nhấp cho nhiều · C sao chép · S chụp ảnh"
     },
     "claimedDownload": {
       "saved": "Đã lưu vào {{place}}"
@@ -20784,7 +20788,9 @@
       "noBrowserTitle": "Không thể mở thẻ này tại đây",
       "preparationFailed": "Không thể khởi động trình duyệt từ xa trên máy tính này. Hãy kiểm tra kết nối đã ghép đôi rồi thử lại.",
       "runsOnServerBody": "Mở thẻ ở đó để tiếp tục.",
-      "runsOnServerTitle": "Thẻ này chạy trên máy chủ của bạn"
+      "runsOnServerTitle": "Thẻ này chạy trên máy chủ của bạn",
+      "teammatePaneTitle": "Mở trên máy của {{name}}",
+      "teammatePaneDescription": "Tab trình duyệt của {{name}} hiển thị trên máy của chính họ."
     },
     "cookieImport": {
       "errors": {
@@ -20872,7 +20878,15 @@
       "copyFailed": "Không thể sao chép",
       "hoverReadFailed": "Không thể đọc phần tử đang được trỏ tới",
       "noHover": "Không trỏ tới phần tử nào",
-      "noScreenshot": "Không có ảnh chụp màn hình"
+      "noScreenshot": "Không có ảnh chụp màn hình",
+      "copiedElements_one": "Đã sao chép",
+      "copiedElements_other": "Đã sao chép {{count}} phần tử",
+      "cutElements_one": "Cắt",
+      "cutElements_other": "Cắt {{count}} phần tử",
+      "selectedElements_one": "1 phần tử đã chọn",
+      "selectedElements_other": "{{count}} phần tử đã chọn",
+      "removedElement": "Đã loại khỏi lựa chọn",
+      "selectionLimit": "Tối đa {{max}} phần tử mỗi lần chọn"
     },
     "guestRecovery": {
       "failed": "Trang trình duyệt dừng đột ngột. Hãy thử lại để khôi phục nó."
@@ -20978,7 +20992,9 @@
       "clientHostedDetail": "Trang hiển thị trên thiết bị này. Lưu lượng mạng và DNS đi qua máy chủ từ xa.",
       "clientHostedTooltip": "Đang duyệt qua {{value0}}",
       "streamedDetail": "Trang chạy trên máy chủ từ xa và truyền tới thiết bị này.",
-      "streamedTooltip": "Đang duyệt trên {{value0}}"
+      "streamedTooltip": "Đang duyệt trên {{value0}}",
+      "teammateTooltip": "Duyệt localhost qua {{value0}}",
+      "teammateDetail": "Trang hiển thị trên thiết bị này. Trang localhost đi qua máy chủ dùng chung; các trang khác tải từ mạng của bạn."
     },
     "reopenOnServer": {
       "action": "Mở trên máy chủ",
@@ -20987,7 +21003,8 @@
       "pending": "Khai trương…"
     },
     "request": {
-      "pairedServerWorkspace": "Không gian làm việc này chạy trên một máy chủ được ghép nối. Sử dụng các tab trình duyệt của máy chủ đó."
+      "pairedServerWorkspace": "Không gian làm việc này chạy trên một máy chủ được ghép nối. Sử dụng các tab trình duyệt của máy chủ đó.",
+      "floatingWorkspaceDisabled": "Floating Workspace bị tắt trên máy tính này."
     },
     "serverPage": {
       "download": {
@@ -21049,6 +21066,35 @@
       "mobile-m": "Di động M — 375 × 667",
       "mobile-s": "Di động S — 320 × 568",
       "tablet": "Máy tính bảng — 768 × 1024"
+    },
+    "passkey": {
+      "notice": {
+        "titleWithHost": "{{host}} đang chờ passkey",
+        "title": "Trang này đang chờ passkey",
+        "macosDetail": "Touch ID và iCloud Keychain không có sẵn trong trình duyệt của Orca.",
+        "systemDetail": "Passkey hệ thống không có sẵn trong trình duyệt của Orca.",
+        "cancel": "Hủy passkey",
+        "openInBrowser": "Mở trong trình duyệt"
+      }
+    },
+    "annotateNav": {
+      "parent": "Chọn phần tử cha",
+      "child": "Chọn phần tử con"
+    },
+    "annotateSelection": {
+      "label": "Các phần tử đã chọn",
+      "remove": "Loại phần tử {{index}}",
+      "addMore": "Thêm phần tử khác",
+      "annotateCount": "Ghi chú ({{count}})",
+      "copy": "Sao chép các phần tử đã chọn",
+      "copyTooltip": "Sao chép các phần tử đã chọn ({{mod}}C)",
+      "cut": "Cắt các phần tử đã chọn",
+      "cutTooltip": "Cắt các phần tử đã chọn ({{mod}}X)",
+      "clear": "Xóa lựa chọn",
+      "multiPlaceholder": "Mô tả agent nên thay đổi gì trên các {{count}} phần tử này..."
+    },
+    "annotateTray": {
+      "elementCount": "{{count}} phần tử"
     }
   },
   "browserTab": {
