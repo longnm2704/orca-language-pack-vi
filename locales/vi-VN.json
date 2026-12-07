@@ -9222,7 +9222,11 @@
           "retry": "Thử lại",
           "update": "Cập nhật máy chủ",
           "updateAll": "Cập nhật tất cả ({{value0}})",
-          "versionUnavailable": "Phiên bản không có sẵn"
+          "versionUnavailable": "Phiên bản không có sẵn",
+          "offlineHelp": "Orca không thể kết nối với máy chủ này.",
+          "showDetails": "Hiển thị chi tiết",
+          "hideDetails": "Ẩn chi tiết",
+          "refreshFailed": "Không thể kiểm tra các máy chủ đã ghép nối."
         },
         "RemoteServerUpdateStatus": {
           "available": "Đã có bản cập nhật",
@@ -9241,7 +9245,10 @@
           "restarting": "Đang khởi động lại…",
           "systemPackageHelp": "Đã tắt cập nhật từ xa: Orca trên máy chủ này được cài bằng gói hệ thống hoặc trình cài đặt khác và phải được cập nhật theo cách đó. Hãy cập nhật theo cách đã cài đặt, chẳng hạn bằng apt hoặc dnf cho tệp .deb hoặc .rpm.",
           "updated": "Đã cập nhật",
-          "updaterNotStartedHelp": "Đã tắt cập nhật từ xa: Orca trên máy chủ này chưa khởi động trình cập nhật. Hãy khởi động lại Orca tại đó rồi kiểm tra lại, hoặc cập nhật trực tiếp trên máy chủ."
+          "updaterNotStartedHelp": "Đã tắt cập nhật từ xa: Orca trên máy chủ này chưa khởi động trình cập nhật. Hãy khởi động lại Orca tại đó rồi kiểm tra lại, hoặc cập nhật trực tiếp trên máy chủ.",
+          "pinnedUpdateUnsupportedHelp": "Cập nhật từ xa đã tắt: máy chủ này quá cũ để thi hành chính sách cập nhật của nhóm của bạn. Cập nhật Orca trên máy chủ thủ công một lần để bật các cập nhật tự động.",
+          "updatesDisabledByPolicyHelp": "Cập nhật từ xa đã tắt: nhóm của bạn đã tắt các cập nhật Orca.",
+          "managedOverSshRowMenuHelp": "Máy tính để bàn này cập nhật máy chủ này qua SSH. Trong Máy chủ Orca từ xa, hãy chọn Cập nhật Orca trên máy chủ này trong menu ⋯ của nó."
         },
         "RepositoryForkSyncSection": {
           "1b00dcc746": "Luôn cập nhật fork",
@@ -9922,7 +9929,9 @@
           "selectMatching": "Chọn tất cả {{count}} phù hợp",
           "selected": "{{count}} đã chọn",
           "sync": "Đồng bộ hóa ~/.ssh/config",
-          "testSelected": "Kiểm tra"
+          "testSelected": "Kiểm tra",
+          "hostCount_one": "{{count}} máy chủ",
+          "hostCount_other": "{{count}} máy chủ"
         },
         "SshPassphraseDialog": {
           "106bd57f4a": "Mật khẩu SSH",
@@ -10645,7 +10654,8 @@
         "accountsPaneActionErrors": {
           "claudeSignInFailed": "Đăng nhập Claude không thành công. Vui lòng thử lại.",
           "codexSignInTimedOut": "Đăng nhập Codex mất quá nhiều thời gian. Vui lòng thử lại.",
-          "codexSignInUnavailable": "Tính năng đăng nhập Codex tạm thời không khả dụng. Vui lòng thử lại sau một phút."
+          "codexSignInUnavailable": "Tính năng đăng nhập Codex tạm thời không khả dụng. Vui lòng thử lại sau một phút.",
+          "claudeCliNotFound": "Không tìm thấy CLI Claude Code. Hãy cài đặt Claude Code và đảm bảo `{{command}}` nằm trên {{pathVariable}} của bạn (khởi động lại Orca nếu bạn vừa cài đặt), sau đó thử lại."
         },
         "advanced": {
           "search": {
@@ -11266,7 +11276,8 @@
                   "statusConnected": "Đã kết nối",
                   "statusNotAuthenticated": "Chưa được xác thực",
                   "statusNotInstalled": "Chưa được cài đặt",
-                  "statusUnavailable": "Không có sẵn"
+                  "statusUnavailable": "Không có sẵn",
+                  "scopeFollowsWorkspace": "Đã kiểm tra với CLI trên máy chủ chạy không gian làm việc đang mở."
                 }
               }
             }
@@ -11971,7 +11982,10 @@
             "snapshotSpace": "Chưa hoàn tất: máy này không đủ chỗ cho bản sao Orca tạo trước khi cập nhật. Hãy giải phóng dung lượng trên máy rồi thử lại.",
             "stopIncomplete": "Chưa hoàn tất: Orca không thể xác nhận máy chủ hiện tại đã thoát nên không bắt đầu cập nhật. Hãy kiểm tra orcad.log trong thư mục cài đặt của máy chủ tại ~/.orca-remote trên máy trước khi thử lại.",
             "unverifiable": "Chưa xong: Orca không thể xác nhận những gì đang chạy trên máy chủ này. Hãy thử lại khi máy chủ có thể truy cập được.",
-            "wslMoveRunning": "Chưa xong: một dự án đang chuyển sang máy chủ này. Orca cập nhật nó sau khi quá trình di chuyển kết thúc."
+            "wslMoveRunning": "Chưa xong: một dự án đang chuyển sang máy chủ này. Orca cập nhật nó sau khi quá trình di chuyển kết thúc.",
+            "chatsRunning": "Chưa hoàn tất: các cuộc trò chuyện đang chạy trên máy chủ này. Cập nhật khi chúng kết thúc.",
+            "chatsUncounted": "Chưa hoàn tất: máy chủ của máy chủ này không thể nói có cuộc trò chuyện nào đang chạy hay không, và cập nhật sẽ kết thúc chúng. Cập nhật khi máy chủ nhàn rỗi.",
+            "defaultServerRowMenu": "Chưa hoàn tất: máy chủ này là máy chủ mặc định cho các dự án mới. Thay đổi mặc định từ menu ⋯ của một máy chủ trước khi dừng nó."
           },
           "pending": {
             "resume": "Tiếp tục"
@@ -12249,7 +12263,8 @@
           "skillsDescription": "Chia sẻ một skill hoặc toàn bộ bộ skill đằng sau một liên kết không công khai và cài đặt chúng trên bất kỳ máy nào bạn sử dụng.",
           "skillsTitle": "Chia sẻ skill",
           "title": "Tài khoản Orca",
-          "unavailable": "Đăng nhập Orca không khả dụng trong bản dựng này."
+          "unavailable": "Đăng nhập Orca không khả dụng trong bản dựng này.",
+          "mdmManaged": "Đăng nhập là bắt buộc trên thiết bị này bởi tổ chức của bạn."
         },
         "orchestration": {
           "search": {
@@ -12317,7 +12332,11 @@
         "providerAccountScope": {
           "localRateLimit": "{{value0}} Ngân sách API được lấy từ CLI trên máy khách để bàn này. Chọn một máy chủ trong menu Máy chủ ở đầu Cài đặt để xem ngân sách của máy chủ đó.",
           "remoteServer": "Máy chủ từ xa: {{value0}}",
-          "remoteServerRateLimit": "{{value0}} Ngân sách API được lấy từ CLI trên máy chủ từ xa này. Chọn một máy chủ khác trong menu Máy chủ ở đầu Cài đặt để xem ngân sách của máy chủ đó."
+          "remoteServerRateLimit": "{{value0}} Ngân sách API được lấy từ CLI trên máy chủ từ xa này. Chọn một máy chủ khác trong menu Máy chủ ở đầu Cài đặt để xem ngân sách của máy chủ đó.",
+          "remoteServerCredentialsDefaultHost": "Thông tin đăng nhập và kiểm tra tài khoản cho nhà cung cấp này được sở hữu bởi máy chủ từ xa này. Để dùng máy chủ khác, hãy thay đổi máy chủ mặc định trong Cài đặt > Máy chủ Orca từ xa.",
+          "localCredentialsDefaultHost": "Thông tin đăng nhập và kiểm tra tài khoản cho nhà cung cấp này được sở hữu bởi máy khách máy tính để bàn này. Để dùng một máy chủ, hãy thay đổi máy chủ mặc định trong Cài đặt > Máy chủ Orca từ xa.",
+          "remoteServerIntegration": "Tài khoản này được lưu trên máy chủ từ xa này, và các thay đổi ở đây được thực hiện ở đó. Chọn một máy chủ khác trong menu Máy chủ ở đầu Cài đặt.",
+          "localIntegration": "Tài khoản này được lưu trên máy khách máy tính để bàn này. Chọn một máy chủ trong menu Máy chủ ở đầu Cài đặt để xem tài khoản của nó."
         },
         "quick": {
           "commands": {
@@ -12489,7 +12508,10 @@
           "confirm": "Khởi động lại",
           "description": "Orca khởi động lại máy chủ của nó trên máy chủ này từ kết nối hiện tại của bạn. Nó chỉ khởi động lại khi không có terminal nào đang chạy trên máy chủ, vì các terminal vẫn đang mở sẽ bị cắt. Đóng chúng trước.",
           "terminalsUnknown": "Orca không thể xác nhận liệu terminal có đang chạy trên máy chủ này hay không nên nó không khởi động lại máy chủ của Orca.",
-          "title": "Khởi động lại máy chủ của Orca"
+          "title": "Khởi động lại máy chủ của Orca",
+          "terminalsRunning_one": "{{count}} terminal vẫn đang chạy trên máy chủ này. Đóng nó, sau đó khởi động lại máy chủ Orca.",
+          "terminalsRunning_other": "{{count}} terminal vẫn đang chạy trên máy chủ này. Đóng chúng, sau đó khởi động lại máy chủ Orca.",
+          "keptChatsRunning": "Máy chủ này vẫn có các cuộc trò chuyện đã giữ. Đóng chúng và bất kỳ terminal nào đang chạy, sau đó khởi động lại máy chủ Orca."
         },
         "runtime": {
           "environments": {
@@ -12591,7 +12613,16 @@
           "updateMenu": "Cập nhật…",
           "updatesCount_one": "{{count}} bản cập nhật",
           "updatesCount_other": "{{count}} bản cập nhật",
-          "version": "v{{version}}"
+          "version": "v{{version}}",
+          "defaultHostFallback": "Các dự án mới mở trên {{name}}",
+          "useThisComputer": "Dùng máy tính này",
+          "notShared": "Chưa chia sẻ",
+          "sharedLinks_one": "Đã chia sẻ · {{count}} liên kết",
+          "sharedLinks_other": "Đã chia sẻ · {{count}} liên kết",
+          "add": "Thêm",
+          "noServers": "Không có máy chủ",
+          "makeLocalDefault": "Mở các dự án mới trên máy tính này",
+          "updateArrow": "→ {{version}}"
         },
         "settingOwnership": {
           "agentLaunchDefaults": "Agent mặc định, ghi đè lệnh, đối số CLI và môi trường khởi chạy được lưu trên máy chủ đã chọn.",
@@ -13228,7 +13259,16 @@
           "restartAsWslHost": {
             "button": "Khởi động lại dưới dạng máy WSL"
           },
-          "title": "Máy chủ WSL"
+          "title": "Máy chủ WSL",
+          "updateKeepingTerminals": "Cập nhật ngay (các terminal vẫn tiếp tục chạy)",
+          "stoppedServer": "Máy chủ của Orca trên máy chủ này đã dừng và không thể khởi động lại. Cập nhật để sửa chữa; các terminal đang mở vẫn tiếp tục chạy.",
+          "stoppedServerTerminalsRunning": "Máy chủ của Orca trên máy chủ này đã dừng và không thể được cập nhật khi các terminal của nó đang chạy. Đóng chúng, sau đó cập nhật.",
+          "stoppedServerRetry": "Máy chủ của Orca trên máy chủ này đã dừng và không thể khởi động lại. Hãy thử cập nhật lại.",
+          "stoppedServerConfirm": "Máy chủ của Orca trên máy chủ này không đang chạy, vì vậy không có gì chạy bên trong nó. Cập nhật khởi động máy chủ mới, và các terminal trong trình quản lý terminal đã giữ vẫn tiếp tục chạy.",
+          "connectOnLaunch": "Kết nối khi khởi động",
+          "connectOnLaunchHelp": "Khi bật, Orca kết nối máy chủ này khi khởi động nếu distro của nó đã đang chạy. Orca không bao giờ bắt đầu một distro đã dừng cho điều này.",
+          "connectOnLaunchSaveFailed": "Không thể lưu Kết nối khi khởi động.",
+          "settingDescription": "Orca chạy máy chủ của nó bên trong mỗi distro WSL 2 bạn thêm, vì vậy git, tệp và terminal ở đó chạy bản địa trong Linux. Tắt để dừng thêm máy chủ và di chuyển dự án; các máy chủ đã lưu vẫn tiếp tục phục vụ các dự án của chúng."
         },
         "wslHostsExperimental": {
           "keywordDistro": "bản phân phối",
