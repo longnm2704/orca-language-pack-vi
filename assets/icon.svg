@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F0563B"/>
+      <stop offset="1" stop-color="#C22E22"/>
+    </linearGradient>
+    <clipPath id="tile"><rect width="512" height="512" rx="112"/></clipPath>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <path d="M112.0 90.0 L120.2 112.7 L144.3 113.5 L125.3 128.3 L132.0 151.5 L112.0 138.0 L92.0 151.5 L98.7 128.3 L79.7 113.5 L103.8 112.7 Z" fill="#F7C548"/>
+  <g clip-path="url(#tile)" fill="none" stroke="#F6EBD9" stroke-linecap="round" stroke-width="12">
+    <path d="M-20 420 Q44 396 108 420 T236 420 T364 420 T492 420 T620 420" opacity="0.35"/>
+    <path d="M-84 462 Q-20 438 44 462 T172 462 T300 462 T428 462 T556 462" opacity="0.2"/>
+  </g>
+  <g transform="rotate(-16 256 256) translate(6 20)">
+    <path d="M238 196 C246 150 258 116 280 88 C286 128 294 164 312 194 Z" fill="#10181C"/>
+    <path d="M118 252 C96 236 66 224 30 226 C52 240 66 250 72 260 C64 270 54 280 40 292 C74 290 100 278 122 266 Z" fill="#10181C"/>
+    <path d="M428 258 C426 210 356 186 286 188 C226 190 172 212 134 242 C124 250 114 256 104 258 L106 270 C132 280 178 302 246 308 C328 314 412 300 428 258 Z" fill="#10181C"/>
+    <path d="M428 260 C412 294 360 310 292 308 C336 298 380 286 406 264 Z" fill="#F6EBD9"/>
+    <path d="M250 306 C224 302 196 292 176 276 C204 280 236 280 262 270 C258 286 254 298 250 306 Z" fill="#F6EBD9"/>
+    <path d="M318 302 C314 330 300 350 280 362 C308 356 332 336 342 304 Z" fill="#10181C"/>
+    <ellipse cx="350" cy="226" rx="28" ry="11" transform="rotate(-10 350 226)" fill="#F6EBD9"/>
+  </g>
+</svg>

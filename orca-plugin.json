@@ -1,0 +1,30 @@
+{
+  "manifestVersion": 2,
+  "execution": "data",
+  "id": "vietnamese",
+  "name": "Tiếng Việt cho Orca",
+  "version": "1.1.0",
+  "license": "MIT",
+  "repository": "https://github.com/longnm2704/orca-language-pack-vi",
+  "description": "Dùng Orca bằng tiếng Việt: trò chuyện AI, cài đặt, Git, SSH và các công cụ làm việc. Gói ngôn ngữ cộng đồng, không chạy mã và không yêu cầu quyền truy cập.",
+  "icon": "assets/icon.png",
+  "cover": {
+    "path": "assets/cover.png",
+    "alt": "Orca chuẩn giọng Việt: làm việc bằng tiếng Việt, code vẫn chuẩn tiếng Anh. Một chú cá voi orca nhảy lên khỏi mặt biển. Gói ngôn ngữ cộng đồng vi-VN."
+  },
+  "author": {
+    "name": "Nguyễn Minh Long"
+  },
+  "engines": {
+    "orca": ">=1.4.294"
+  },
+  "contributes": {
+    "languagePacks": [
+      {
+        "locale": "vi-VN",
+        "path": "locales/vi-VN.json",
+        "displayName": "Tiếng Việt"
+      }
+    ]
+  }
+}

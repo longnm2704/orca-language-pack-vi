@@ -1,0 +1,51 @@
+{
+  "$rule": "Thuật ngữ giữ nguyên tiếng Anh. Nếu câu gốc tiếng Anh chứa thuật ngữ (kể cả dạng số nhiều/chia động từ như agents, committed), bản dịch cũng phải chứa thuật ngữ đó. Không phân biệt hoa thường. Mục dạng object có \"except\": danh sách regex; câu gốc khớp một regex thì bỏ qua (dùng khi từ mang nghĩa khác, ví dụ động từ \"prompted\").",
+  "terms": [
+    "agent",
+    "subagent",
+    "worktree",
+    {
+      "term": "commit",
+      "except": [
+        "^Committed by"
+      ]
+    },
+    "pull request",
+    "merge request",
+    "rebase",
+    "cherry-pick",
+    {
+      "term": "prompt",
+      "except": [
+        "\\bprompted\\b",
+        "\\bit prompts\\b",
+        "\\bprompts for\\b",
+        "^Prompt before",
+        "permission prompts?\\b",
+        "Command Prompt",
+        "CMD Prompt",
+        "Persistent prompt",
+        "update prompt",
+        "stopped at a prompt",
+        "prompt commands"
+      ]
+    },
+    "skill",
+    "hook",
+    "webhook",
+    "daemon",
+    "sandbox",
+    "payload",
+    "endpoint",
+    {
+      "term": "artifact",
+      "except": [
+        "recovery artifact"
+      ]
+    },
+    "plugin",
+    "terminal",
+    "token",
+    "emoji"
+  ]
+}

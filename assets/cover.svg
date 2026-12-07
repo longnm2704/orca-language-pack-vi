@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBF3E6"/>
+      <stop offset="1" stop-color="#F3DFC4"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#12505A"/>
+      <stop offset="1" stop-color="#071E24"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+
+  <!-- brand pill -->
+  <rect x="596" y="64" width="408" height="52" rx="26" fill="#C22E22"/>
+  <path d="M112.0 90.0 L120.2 112.7 L144.3 113.5 L125.3 128.3 L132.0 151.5 L112.0 138.0 L92.0 151.5 L98.7 128.3 L79.7 113.5 L103.8 112.7 Z" transform="translate(602 50) scale(0.34)" fill="#F7C548"/>
+  <text x="830" y="99" text-anchor="middle" font-family="Avenir Next" font-weight="600" font-size="21" letter-spacing="3" fill="#FBF3E6">ORCA CHUẨN GIỌNG VIỆT</text>
+
+  <!-- headline -->
+  <text text-anchor="middle" font-family="Baskerville" font-weight="bold" font-size="86" fill="#10181C">
+    <tspan x="800" y="232">Làm việc bằng <tspan fill="#C22E22">tiếng Việt</tspan>,</tspan>
+    <tspan x="800" y="332">code vẫn chuẩn tiếng Anh.</tspan>
+  </text>
+
+  <!-- sun star -->
+  <path d="M112.0 90.0 L120.2 112.7 L144.3 113.5 L125.3 128.3 L132.0 151.5 L112.0 138.0 L92.0 151.5 L98.7 128.3 L79.7 113.5 L103.8 112.7 Z" transform="translate(1180 330) scale(1.1)" fill="#F7C548"/>
+
+  <!-- orca leaping -->
+  <g transform="translate(504 262) scale(1.25) rotate(-16 256 256)">
+    <path d="M238 196 C246 150 258 116 280 88 C286 128 294 164 312 194 Z" fill="#10181C"/>
+    <path d="M118 252 C96 236 66 224 30 226 C52 240 66 250 72 260 C64 270 54 280 40 292 C74 290 100 278 122 266 Z" fill="#10181C"/>
+    <path d="M428 258 C426 210 356 186 286 188 C226 190 172 212 134 242 C124 250 114 256 104 258 L106 270 C132 280 178 302 246 308 C328 314 412 300 428 258 Z" fill="#10181C"/>
+    <path d="M428 260 C412 294 360 310 292 308 C336 298 380 286 406 264 Z" fill="#FFFFFF" stroke="#10181C" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M250 306 C224 302 196 292 176 276 C204 280 236 280 262 270 C258 286 254 298 250 306 Z" fill="#FFFFFF" stroke="#10181C" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M318 302 C314 330 300 350 280 362 C308 356 332 336 342 304 Z" fill="#10181C"/>
+    <ellipse cx="350" cy="226" rx="28" ry="11" transform="rotate(-10 350 226)" fill="#FFFFFF" stroke="#10181C" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+
+  <!-- sea -->
+  <path d="M0 690 Q100 660 200 690 T400 690 T600 690 T800 690 T1000 690 T1200 690 T1400 690 T1600 690 V1000 H0 Z" fill="url(#sea)"/>
+  <g fill="none" stroke="#F6EBD9" stroke-linecap="round" stroke-width="4">
+    <path d="M-100 740 Q0 712 100 740 T300 740 T500 740 T700 740 T900 740 T1100 740 T1300 740 T1500 740 T1700 740" opacity="0.18"/>
+    <path d="M0 790 Q100 762 200 790 T400 790 T600 790 T800 790 T1000 790 T1200 790 T1400 790 T1600 790" opacity="0.10"/>
+  </g>
+  <!-- splash -->
+  <g fill="#FFFFFF" stroke="#10181C" stroke-opacity="0.25" stroke-width="2">
+    <circle cx="560" cy="676" r="10" opacity="0.9"/>
+    <circle cx="530" cy="650" r="7" opacity="0.8"/>
+    <circle cx="588" cy="644" r="6" opacity="0.7"/>
+    <circle cx="1030" cy="672" r="8" opacity="0.8"/>
+    <circle cx="1056" cy="650" r="5" opacity="0.7"/>
+  </g>
+
+  <!-- kept-in-English chips -->
+  <g font-family="Menlo" font-size="24" fill="#F7C548" text-anchor="middle">
+    <rect x="526" y="842" width="130" height="50" rx="25" fill="none" stroke="#F7C548" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="591" y="875">commit</text>
+    <rect x="672" y="842" width="116" height="50" rx="25" fill="none" stroke="#F7C548" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="730" y="875">agent</text>
+    <rect x="804" y="842" width="130" height="50" rx="25" fill="none" stroke="#F7C548" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="869" y="875">prompt</text>
+    <rect x="950" y="842" width="144" height="50" rx="25" fill="none" stroke="#F7C548" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="1022" y="875">worktree</text>
+  </g>
+  <text x="800" y="952" text-anchor="middle" font-family="Avenir Next" font-weight="500" font-size="20" letter-spacing="3" fill="#8FB3B5">GÓI NGÔN NGỮ CỘNG ĐỒNG  ·  vi-VN</text>
+</svg>
