@@ -27328,7 +27328,35 @@
       "dismiss": "Không phải bây giờ",
       "laterToast": "Dùng thử thẻ mới bất cứ lúc nào trong Tùy chọn không gian làm việc › Kiểu thẻ",
       "saveFailedToast": "Không thể lưu kiểu thẻ. Hãy thử lại.",
-      "switchLabel": "Kiểu thẻ"
+      "switchLabel": "Kiểu thẻ",
+      "classicTitle": "Thử thẻ Minimal",
+      "v1Title": "Hãy làm quen với thẻ Minimal",
+      "minimalTitle": "Tùy chỉnh thẻ của bạn",
+      "classicBody": "Xem trước trực tiếp trên thanh bên. So sánh với Classic, hoặc chọn mỗi thẻ hiển thị gì.",
+      "v1Body": "Bản nhẹ hơn của PR focused, xem trước trực tiếp. So sánh kiểu dáng hoặc chi tiết thẻ.",
+      "minimalBodyGit": "Chọn chi tiết hiển thị trên thẻ không gian làm việc — như trạng thái agent, PR, hoặc tên nhánh.",
+      "minimalBodyFolder": "Chọn chi tiết hiển thị trên thẻ không gian làm việc — như trạng thái agent, đường dẫn thư mục, cổng, hoặc ghi chú.",
+      "minimalBodyMixed": "Chọn chi tiết hiển thị trên thẻ không gian làm việc — như trạng thái agent, PR, hoặc đường dẫn.",
+      "showOnCards": "Hiển thị trên thẻ",
+      "elements": {
+        "agents": "Trạng thái agent",
+        "pr": "PR / MR",
+        "branch": "Nhánh",
+        "folderPath": "Đường dẫn thư mục",
+        "branchOrPath": "Nhánh / đường dẫn",
+        "issues": "Vấn đề",
+        "ports": "Cổng",
+        "notes": "Ghi chú"
+      },
+      "keepMinimal": "Giữ Minimal",
+      "keepClassic": "Giữ Classic",
+      "keepPrFocused": "Giữ tập trung PR",
+      "gotIt": "Đã hiểu",
+      "minimalLaterToast": "Tùy chỉnh thẻ bất cứ lúc nào từ Tùy chọn không gian làm việc › Hiển thị thẻ",
+      "keptTitleMinimal": "Thẻ Minimal đang bật",
+      "keptTitleDisplay": "Tùy chỉnh thẻ bất cứ lúc nào",
+      "keptBodyWithStyle": "Thay đổi Kiểu thẻ hoặc Hiển thị thẻ tại đây bất cứ lúc nào.",
+      "keptBodyDisplayOnly": "Chọn những gì xuất hiện dưới Hiển thị thẻ tại đây."
     },
     "wslHostOffer": {
       "accept": "Chạy với tư cách máy chủ",
@@ -27395,6 +27423,9 @@
       "useHereTitle": "Dùng lại {{name}} trên máy tính này?",
       "useHereUnsavedDescription": "Đưa {{name}} trở về sẽ tải lại cửa sổ này. Hãy lưu hoặc đóng các tệp sau trước: {{files}}",
       "useHereUnsavedTitle": "Hãy lưu các tệp trước"
+    },
+    "agentMarkStack": {
+      "summary": "{{agents}} · {{status}}"
     }
   },
   "sourceControl": {
