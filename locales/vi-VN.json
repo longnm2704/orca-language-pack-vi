@@ -28627,5 +28627,42 @@
       "label": "{{distro}} trên {{machine}}",
       "needsUpdate": "Cập nhật Orca trên {{distro}} để mở các dự án của nó ở đây."
     }
+  },
+  "statusBar": {
+    "attention": {
+      "agents": "Agents",
+      "updates": "Cập nhật",
+      "resume": "Tiếp tục",
+      "resumeAll": "Tiếp tục tất cả",
+      "retry": "Thử lại",
+      "open": "Mở",
+      "orca": "Orca",
+      "servers": "Máy chủ",
+      "skills": "Skills",
+      "wslHosts": "Máy chủ WSL",
+      "wslUpdatesDeferred_one": "{{count}} cập nhật đã hoãn",
+      "wslUpdatesDeferred_other": "{{count}} cập nhật đã hoãn",
+      "wslUpdatesDeferredTooltip": "Mở máy chủ WSL để xem lý do và cập nhật",
+      "resumingProgress": "Đang tiếp tục {{done}}/{{total}}",
+      "updatesCount_one": "{{count}} cập nhật",
+      "updatesCount_other": "{{count}} cập nhật",
+      "ariaWithMore": "{{headline}}, thêm đang chờ",
+      "popoverLabel": "Agents và cập nhật",
+      "actionFor": "{{action}}, {{name}}",
+      "toCheck_one": "{{count}} cần kiểm tra",
+      "toCheck_other": "{{count}} cần kiểm tra",
+      "failed_one": "{{count}} thất bại",
+      "failed_other": "{{count}} thất bại",
+      "resumed_one": "{{count}} đã tiếp tục",
+      "resumed_other": "{{count}} đã tiếp tục",
+      "showAgents": "Hiển thị Agents",
+      "updatesNeedAttention_one": "{{count}} cập nhật cần chú ý",
+      "updatesNeedAttention_other": "{{count}} cập nhật cần chú ý",
+      "updatesWithAttention": "{{updates}}, {{attention}}",
+      "needAttention_one": "{{count}} cần chú ý",
+      "needAttention_other": "{{count}} cần chú ý",
+      "busy": "Bận",
+      "busyOn": "Bận: {{names}}"
+    }
   }
 }
