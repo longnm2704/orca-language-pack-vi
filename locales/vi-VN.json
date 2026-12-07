@@ -23725,7 +23725,9 @@
       },
       "hostScope": {
         "updateFailed": "Không thể cập nhật cài đặt trên {{host}}.",
-        "updateHostToChange": "Cập nhật Orca trên {{host}} để thay đổi cài đặt này ở đó."
+        "updateHostToChange": "Cập nhật Orca trên {{host}} để thay đổi cài đặt này ở đó.",
+        "loadFailed": "Không thể tải cài đặt cho máy chủ này.",
+        "thisComputer": "Máy tính này"
       },
       "nativeChat": {
         "behaviorTitle": "Hành vi",
@@ -23785,7 +23787,22 @@
         "usageLimitContinueTitle": "Tự động tiếp tục trò chuyện khi giới hạn sử dụng được đặt lại",
         "usageLimitContinueToggleLabel": "Chuyển đổi tiếp tục trò chuyện khi giới hạn sử dụng được đặt lại",
         "usageLimitContinueUnsupported": "Cập nhật Orca trên {{host}} để thay đổi cài đặt này ở đó.",
-        "usageLimitContinueUpdateFailed": "Không thể cập nhật cài đặt trên {{host}}."
+        "usageLimitContinueUpdateFailed": "Không thể cập nhật cài đặt trên {{host}}.",
+        "idleCompactionTitle": "Gom nhỏ các cuộc trò chuyện Claude nhàn rỗi",
+        "idleCompactionCopy": "Khi một cuộc trò chuyện Claude trên 200k tokens nhàn rỗi trong hầu hết một giờ, Orca gom nhỏ nó trước khi bộ nhớ cache nhắc của Claude hết hạn, vì vậy tin nhắn tiếp theo của bạn tốn ít lượt sử dụng hơn. Claude Code làm tương tự trong terminal.",
+        "idleCompactionSearchCompact": "gom nhỏ",
+        "idleCompactionSearchCache": "cache",
+        "idleCompactionSearchUsage": "sử dụng",
+        "idleCompactionToggleLabel": "Bật/tắt gom nhỏ các cuộc trò chuyện Claude nhàn rỗi",
+        "displayFolderAndBranchDetailsTitle": "Hiển thị chi tiết thư mục và nhánh",
+        "composerDetailsSearchComposer": "trình soạn thảo",
+        "composerDetailsSearchRow": "hàng dưới cùng",
+        "composerDetailsSearchBranch": "nhánh",
+        "composerDetailsSearchFolder": "thư mục",
+        "composerMarkdownTitle": "Định dạng Markdown khi nhập",
+        "composerMarkdownCopy": "Hiển thị chữ đậm, danh sách, tiêu đề và khối mã được định dạng trong hộp tin nhắn. Agent vẫn nhận chính xác Markdown bạn nhập.",
+        "composerMarkdownSearchMarkdown": "markdown",
+        "composerMarkdownSearchRichText": "văn bản định dạng"
       },
       "notifications": {
         "server": {
@@ -23850,7 +23867,10 @@
           "position": "vị trí",
           "scrollback": "cuộn lại",
           "snap": "đính kèm",
-          "typing": "đánh máy"
+          "typing": "đánh máy",
+          "bold": "đậm",
+          "bright": "sáng",
+          "ansi": "ansi"
         }
       },
       "voice": {
@@ -24094,7 +24114,12 @@
           "unpushedCommits": "Các commit chưa được push",
           "unsavedEditorChanges": "Có thay đổi chưa lưu trong trình soạn thảo",
           "waiting": "Đang chờ",
-          "withDetail": "{{cause}} · {{detail}}"
+          "withDetail": "{{cause}} · {{detail}}",
+          "ignoredFiles": "Tệp bị bỏ qua",
+          "botWorkActive": "Công việc của bot vẫn đang hoạt động",
+          "botWorkspaceShared": "Vẫn cần cho một bot",
+          "botStorageUnverified": "Không thể xác thực trạng thái bot",
+          "openPr": "Pull request vẫn đang mở"
         },
         "listSeparator": ", ",
         "manual": {
@@ -24113,7 +24138,8 @@
           "inactive": "Không hoạt động",
           "merged": "Đã merge",
           "orchestrationWorker": "Worker điều phối",
-          "unchanged": "Không thay đổi"
+          "unchanged": "Không thay đổi",
+          "botWorkspace": "Không gian làm việc của bot"
         },
         "retry": "Thử lại",
         "rules": {
@@ -24160,7 +24186,8 @@
           "merged": "Xóa mục đã merge",
           "off": "Tắt",
           "orchestrationWorkers": "Worker điều phối",
-          "unchanged": "Xóa mục không thay đổi"
+          "unchanged": "Xóa mục không thay đổi",
+          "botWorkspaces": "Không gian làm việc bot đã hoàn thành"
         },
         "title": "Dọn dẹp không gian làm việc",
         "trigger": {
@@ -24172,6 +24199,15 @@
         },
         "unsupportedHost": "Máy chủ này đang chạy phiên bản Orca không hỗ trợ dọn dẹp tự động. Hãy cập nhật Orca trên máy chủ để dùng các cài đặt này.",
         "updateFailed": "Không thể lưu quy tắc dọn dẹp."
+      },
+      "TerminalRendering": {
+        "boldBrightTitle": "Văn bản đậm trong màu sáng",
+        "boldBrightDescription": "Vẽ văn bản đậm trong biến thể sáng của tám màu ANSI cơ bản. Tắt để giữ chúng trong màu bình thường."
+      },
+      "terminalThemes": {
+        "serverDescription": "Giao diện terminal được dùng bởi {{host}} cho điện thoại và terminal không đầu.",
+        "serverLoadFailed": "Không thể tải giao diện terminal từ {{host}}.",
+        "retry": "Thử lại"
       }
     },
     "status": {
