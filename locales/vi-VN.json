@@ -28524,6 +28524,22 @@
       "hostUnsupported": "Đã được phê duyệt. Cập nhật Orca trên máy chủ không gian làm việc để chạy thiết lập cho không gian làm việc hiện có.",
       "reviewAction": "Xem lại thiết lập",
       "runFailed": "Không thể bắt đầu thiết lập."
+    },
+    "archiveWarning": {
+      "failedExited": "Tập lệnh lưu trữ thất bại (thoát với mã {{exitCode}}) trước khi xóa.",
+      "failedHowToRun": "Việc xóa vẫn tiếp tục. Hãy chạy tập lệnh lưu trữ thủ công từ kho lưu trữ, hoặc kiểm tra Cài đặt dự án › hook.",
+      "failedToStart": "Tập lệnh lưu trữ không chạy: nó không bắt đầu hoặc hoàn thành trước khi xóa.",
+      "manualHowToRun": "Chạy tập lệnh lưu trữ thủ công từ kho lưu trữ, hoặc kiểm tra Cài đặt dự án › hook.",
+      "checkoutMissing": "Tập lệnh lưu trữ không chạy: bản sao kiểm tra worktree đã thiếu.",
+      "checkoutMissingHowToRun": "Chạy tập lệnh lưu trữ thủ công từ kho lưu trữ nếu việc dọn dẹp vẫn cần thiết.",
+      "hostUnsupported": "Tập lệnh lưu trữ không chạy: máy chủ không gian làm việc cần cập nhật để chạy các tập lệnh lưu trữ.",
+      "hostUnsupportedHowToRun": "Cập nhật Orca trên máy chủ không gian làm việc, hoặc chạy tập lệnh lưu trữ thủ công từ kho lưu trữ.",
+      "unapproved": "Tập lệnh lưu trữ không chạy: orca.yaml chưa được phê duyệt.",
+      "reviewHowToRun": "Xem xét trong Cài đặt dự án › hook, hoặc chạy tập lệnh lưu trữ thủ công từ kho lưu trữ.",
+      "trustCheckFailed": "Tập lệnh lưu trữ không chạy: Orca không thể xác thực sự tin cậy của orca.yaml trước khi xóa.",
+      "undecided": "Tập lệnh lưu trữ không chạy: phê duyệt hook chưa hoàn thành trước khi xóa.",
+      "notAttempted": "Tập lệnh lưu trữ không chạy: nó chưa được thử trong quá trình xóa.",
+      "openSettings": "Cài đặt dự án"
     }
   },
   "worktreeJumpPalette": {
