@@ -23552,7 +23552,15 @@
         "workerCount_other": "{{count}} công nhân",
         "workersKeepRunning": "Worker vẫn tiếp tục chạy",
         "workersRegion": "Các worker",
-        "workflow": "Quy trình làm việc"
+        "workflow": "Quy trình làm việc",
+        "copyCommand": "Sao chép lệnh",
+        "subagentResultUnavailable": "Kết quả subagent không có sẵn",
+        "subagentsRegion": "Subagents",
+        "workersAndSubagentsRegion": "Nhân viên và subagents",
+        "subagentCount_one": "{{count}} subagent",
+        "subagentCount_other": "{{count}} subagents",
+        "subagentsAndCommandsRegion": "Subagents và lệnh chạy nền",
+        "allMixedRegion": "Nhân viên, subagents và lệnh chạy nền"
       },
       "workers": {
         "stopHelperUnconfirmed": "Orca không thể xác nhận một trợ lý của {{agent}} đã dừng.",
@@ -23653,6 +23661,118 @@
       "lookAround": {
         "turnedOff_one": "Xem xung quanh đã tắt: lần xem cuối cùng của {{count}} đã thất bại. Bật lại trong Cài đặt.",
         "turnedOff_other": "Xem xung quanh đã tắt: {{count}} lần xem cuối cùng đã thất bại. Bật lại trong Cài đặt."
+      },
+      "reply": {
+        "showOriginal": "Hiển thị tin nhắn gốc",
+        "originalUnavailable": "Tin nhắn không có sẵn",
+        "cancel": "Hủy trả lời",
+        "replyingToLabel": "Đang trả lời {{name}}",
+        "action": "Trả lời",
+        "repliedTo": "Đã trả lời {{name}}",
+        "repliedToYou": "Đã trả lời tin nhắn của bạn",
+        "agentFallback": "Agent",
+        "cancelled": "Trả lời đã bị hủy",
+        "replyingToName": "Đang trả lời <name>{{name}}</name>",
+        "replyingToYouLabel": "Đang trả lời tin nhắn của bạn",
+        "replyingToYouName": "Đang trả lời <name>tin nhắn của bạn</name>"
+      },
+      "harnessSwitch": {
+        "pendingNextTurn": "Chuyển sang {{agent}} cho tin nhắn tiếp theo của bạn"
+      },
+      "sharedHeld": {
+        "waiting": "Đang chờ máy tính của {{owner}}",
+        "notSent": "Chưa gửi",
+        "sendAgain": "Gửi lại",
+        "notHeld": "Không thể gửi lại"
+      },
+      "attachment": {
+        "preview": "Xem trước tệp đính kèm"
+      },
+      "needsYou": {
+        "tag": "Cần bạn",
+        "open": "Mở"
+      },
+      "botFold": {
+        "count": "{{count}} cập nhật",
+        "memoryUpdated": "Bộ nhớ đã được cập nhật",
+        "toolAdded": "Công cụ đã thêm",
+        "ran": "Đã chạy",
+        "automationCreated": "Tự động hóa đã tạo",
+        "automationUpdated": "Tự động hóa đã cập nhật",
+        "waitOver": "Đã hết thời gian chờ"
+      },
+      "attachmentPreview": {
+        "tooLarge": "Tệp này quá lớn để xem trước.",
+        "loadFailed": "Không thể tải tệp đính kèm này.",
+        "noPreview": "Loại tệp này không thể xem trước ở đây. Lưu để mở trong một ứng dụng khác.",
+        "loadingProgress": "{{loaded}} của {{total}}",
+        "loading": "Đang tải tệp đính kèm…"
+      },
+      "notes": {
+        "add": "Thêm",
+        "addNote": "Thêm ghi chú",
+        "annotate": "Chú thích",
+        "annotateUnavailable": "Ghi chú không thể được vẽ trên hình ảnh này.",
+        "atTime": "lúc {{time}}",
+        "clear": "Xóa",
+        "close": "Đóng",
+        "closeEditor": "Đóng trình chỉnh sửa",
+        "controls": "Điều khiển hình ảnh",
+        "copied": "Đã sao chép dưới dạng PNG",
+        "copy": "Sao chép hình ảnh",
+        "discard": "Bỏ qua",
+        "discardNew": "Bỏ qua ghi chú {{number}}",
+        "done": "Xong",
+        "download": "Tải xuống",
+        "editNote": "Chỉnh sửa ghi chú {{number}}: {{text}}",
+        "emptyBox": "Kéo để box một vùng",
+        "emptyPin": "Nhấp để ghim một vị trí",
+        "fit": "Khớp",
+        "frameLimit": "Tối đa 8 khung video mỗi tin nhắn. Đóng để thêm các ghi chú này trước, hoặc thêm ghi chú này vào một thời điểm đã có ghi chú.",
+        "hide": "Ẩn ghi chú",
+        "hint": "Nhấp để ghim, kéo để box",
+        "imageIndex": "{{index}} / {{total}}",
+        "keepEditing": "Tiếp tục chỉnh sửa",
+        "markLabel": "Ghi chú {{number}}: {{text}}",
+        "markUnadded": "Ghi chú {{number}}, chưa thêm",
+        "mediaLabel": "Media. Nhấp để ghim một vị trí hoặc kéo để box một vùng; Enter ghim trung tâm.",
+        "newNote": "Ghi chú mới",
+        "notAdded": "Ghi chú {{number}} chưa được thêm.",
+        "notSaved": "Thay đổi của bạn đối với ghi chú {{number}} chưa được lưu.",
+        "noteNumber": "Ghi chú {{number}}",
+        "placeholder": "Thêm một ghi chú",
+        "remove": "Xóa",
+        "removeNote": "Xóa ghi chú {{number}}",
+        "removed": "{{count}} đã xóa",
+        "removed_one": "{{count}} đã xóa",
+        "removed_other": "{{count}} đã xóa",
+        "save": "Lưu",
+        "showNotes": "Hiển thị ghi chú ({{count}})",
+        "showNotes_one": "Hiển thị ghi chú ({{count}})",
+        "showNotes_other": "Hiển thị ghi chú ({{count}})",
+        "stepBlocked": "Đóng hoặc xóa ghi chú để chuyển giữa các hình ảnh",
+        "title": "Ghi chú",
+        "undo": "Hoàn tác",
+        "zoomIn": "Phóng to",
+        "zoomToggleLabel": "{{current}} — {{action}}",
+        "annotateTooLarge": "Hình ảnh này quá lớn để vẽ ghi chú (trên 33 megapixel).",
+        "imageNotReady": "Hình ảnh chưa sẵn sàng.",
+        "closeNoMessageBox": "Không có hộp tin nhắn để thêm ghi chú.",
+        "closeNoImages": "Cuộc trò chuyện này không nhận hình ảnh.",
+        "closeEditingQueued": "Hoàn tất chỉnh sửa trong hàng đợi trước.",
+        "closeGoal": "Mục tiêu không thể bao gồm hình ảnh.",
+        "closeCommand": "Hộp tin nhắn có lệnh.",
+        "closeFailed": "Không thể thêm hình ảnh đã đánh dấu.",
+        "closeTooLarge": "Quá lớn để vẽ ghi chú trên.",
+        "goneNotAdded": "Ghi chú trên {{name}} không được thêm.",
+        "closeAdds": "Đã thêm vào tin nhắn của bạn khi bạn đóng",
+        "closeAndAdd": "Đóng và thêm ghi chú vào tin nhắn"
+      },
+      "media": {
+        "remoteImageCopied": "Đã sao chép URL",
+        "copyRemoteImageUrl": "Sao chép URL hình ảnh",
+        "loadRemoteImage": "Tải ảnh",
+        "openRemoteImageInBrowser": "Mở trong trình duyệt"
       }
     },
     "newWorkspace": {
