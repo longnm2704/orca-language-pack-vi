@@ -17995,9 +17995,19 @@
         "people_other": "{{count}} người",
         "slackChannel": "{{count}} kênh Slack",
         "slackChannel_one": "một kênh Slack",
-        "slackChannel_other": "{{count}} kênh Slack"
+        "slackChannel_other": "{{count}} kênh Slack",
+        "linearProject_one": "một dự án Linear",
+        "linearProject_other": "{{count}} dự án Linear",
+        "slackWorkspace_one": "một không gian làm việc Slack",
+        "slackWorkspace_other": "{{count}} không gian làm việc Slack",
+        "githubAccount_one": "một tài khoản GitHub",
+        "githubAccount_other": "{{count}} tài khoản GitHub",
+        "linearWorkspace_one": "một không gian làm việc Linear",
+        "linearWorkspace_other": "{{count}} không gian làm việc Linear"
       },
-      "you": "bạn"
+      "you": "bạn",
+      "except": "trừ {{people}}",
+      "project": "trong dự án {{projects}}"
     },
     "botTarget": {
       "agent": "Agent",
@@ -18107,7 +18117,13 @@
       "workspaceHostAmbiguous": "Không gian làm việc tự động hóa trải rộng trên nhiều máy chủ, vì vậy Orca không thể biết nên chạy nó trên máy chủ nào.",
       "wslDistroStopped": "Bản phân phối WSL {{distro}} đã bị dừng, do đó quá trình chạy theo lịch trình này đã không khởi động nó. Bắt đầu bản phân phối hoặc sử dụng Chạy ngay; các lần chạy sau sẽ tiếp tục trong khi nó chạy.",
       "wslMoveInProgress": "Dự án tự động hóa này đang chuyển sang máy chủ WSL của nó, vì vậy Orca đã bỏ qua quá trình này. Chạy tiếp tục khi di chuyển kết thúc.",
-      "wslMoveOwnedByHost": "Dự án tự động hóa này hiện chạy trên máy chủ WSL của nó, chạy tự động hóa này ở đó. Orca không còn chạy bản sao cục bộ này nữa."
+      "wslMoveOwnedByHost": "Dự án tự động hóa này hiện chạy trên máy chủ WSL của nó, chạy tự động hóa này ở đó. Orca không còn chạy bản sao cục bộ này nữa.",
+      "earlierRunQueued": "Một lần chạy trước đã được lên lịch và đang chờ bắt đầu, vì vậy Orca đã bỏ qua lần này.",
+      "precheckDidNotExit": "Kiểm tra trước không thoát trong vòng {{seconds}} giây.",
+      "newWorkspaceDidNotStart": "Không gian làm việc mới và agent của nó không bắt đầu trong vòng {{seconds}} giây.",
+      "chatDidNotTakeRun": "Cuộc trò chuyện của agent không nhận lần chạy này trong vòng {{seconds}} giây.",
+      "terminalDidNotStart": "Terminal của agent không bắt đầu trong vòng {{seconds}} giây.",
+      "runCancelled": "Đã hủy trước khi Orca thấy nó kết thúc."
     },
     "setupTrust": {
       "approved": "Thiết lập đã được phê duyệt. Các lần chạy tự động hóa sau này sẽ chạy nó.",
