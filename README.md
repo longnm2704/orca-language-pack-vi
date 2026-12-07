@@ -31,7 +31,7 @@ Translations are checked against `reference/orca.json`, a snapshot of Orca's Eng
 
 ## Development
 
-Requirements: Node.js 22+, `make`, `zip`, and the `orca` CLI for packaging.
+Requirements: Node.js 26.3.0 (pinned in `.nvmrc`; run `nvm use`), `make`, `zip`, and the `orca` CLI for packaging.
 
 ```sh
 make help       # list commands

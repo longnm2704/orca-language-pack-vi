@@ -17,7 +17,7 @@ How to work on this repo: Vietnamese language pack (`vi-VN`) for [Orca](https://
 
 ## Commands
 
-Requirements: Node.js 22+, `make`, `zip`, and the `orca` CLI for `orca-validate` and `package`.
+Requirements: Node.js 26.3.0 (pinned in `.nvmrc`; run `nvm use`), `make`, `zip`, and the `orca` CLI for `orca-validate` and `package`.
 
 ```sh
 make validate        # must pass before any commit
