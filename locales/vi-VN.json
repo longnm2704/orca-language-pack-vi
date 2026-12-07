@@ -21804,7 +21804,10 @@
           "youAllowedForSession": "Bạn đã cho phép <tool>{{tool}}</tool> Trong phiên này",
           "youAnswered": "Bạn đã trả lời <tool>{{tool}}</tool>: {{answer}}",
           "youDenied": "Bạn đã từ chối <tool>{{tool}}</tool>"
-        }
+        },
+        "cancelWords": "Hủy",
+        "cancelWordsLabel": "Ghi chú hủy",
+        "escKey": "Esc"
       },
       "ask": {
         "asked": "Yêu cầu:",
@@ -22228,7 +22231,18 @@
         "uploadingFile": "Đang tải lên {{name}}…",
         "viewAttachment": "Xem hình ảnh",
         "workspaceAttachmentMismatch": "Tệp chỉ có thể được đính kèm vào không gian làm việc nguồn của chúng.",
-        "worktreeNotReady": "Worktree chưa sẵn sàng — hãy thử lại sau giây lát."
+        "worktreeNotReady": "Worktree chưa sẵn sàng — hãy thử lại sau giây lát.",
+        "alternateInterruptHint": "{{shortcut}} để gián đoạn & gửi",
+        "noEffortLevels": "Không có mức nỗ lực",
+        "notSet": "Chưa thiết lập",
+        "convertingImage": "Đang chuyển đổi {{name}} sang JPEG…",
+        "imageConversionFailed": "Không thể chuyển đổi {{files}} sang JPEG, nên nó đã được đính kèm dưới dạng tệp. Ảnh có thể đã hỏng.",
+        "conversionHoldsSend": "Gửi đang chờ khi {{name}} chuyển đổi sang JPEG.",
+        "imageConversionPages": "{{files}} có một số trang, nên nó đã được đính kèm dưới dạng tệp thay vì một JPEG duy nhất.",
+        "codeLanguageSearch": "Ngôn ngữ",
+        "codeLanguageNone": "Không tìm thấy ngôn ngữ",
+        "codeLanguagePlain": "Văn bản thuần",
+        "codeLanguagePick": "Ngôn ngữ của khối mã"
       },
       "composerErrors": {
         "commandTakesNoArguments": "Sử dụng /{{name}} không có đối số.",
@@ -22470,7 +22484,8 @@
         "label": "Tìm trong cuộc trò chuyện",
         "nextMatch": "Trận tiếp theo",
         "noResults": "Không có kết quả",
-        "previousMatch": "Trận đấu trước"
+        "previousMatch": "Trận đấu trước",
+        "incomplete": "Tìm kiếm cuộc trò chuyện chưa hoàn tất"
       },
       "fork": {
         "accessibleName": "Tách nhánh: {{name}}",
@@ -22720,7 +22735,19 @@
         "safetyReview": "{{agent}} đã báo cáo cảnh báo đánh giá an toàn. Xem chi tiết.",
         "safetyReviewApproved": "{{agent}} đã phê duyệt hành động này. Xem chi tiết.",
         "stoppedBeforeStart": "Đã dừng thủ công",
-        "truncatedResponse": "Phản hồi của nhà cung cấp đã bị cắt bớt (kích thước ban đầu: {{bytes}} byte)."
+        "truncatedResponse": "Phản hồi của nhà cung cấp đã bị cắt bớt (kích thước ban đầu: {{bytes}} byte).",
+        "idleCompaction": "Bối cảnh đã được gom nhỏ khi nhàn rỗi",
+        "antigravityNativeAccountChanged": "Tài khoản Antigravity gốc đã thay đổi. Hãy chọn lại tài khoản trong Accounts trước khi khởi động agy.",
+        "permissionNextMessage": "{{mode}} có hiệu lực từ tin nhắn tiếp theo của bạn. Dừng lời trả lời này để áp dụng ngay.",
+        "permissionOwnNextMessage": "Cài đặt của {{agent}} có hiệu lực từ tin nhắn tiếp theo của bạn. Dừng lời trả lời này để áp dụng ngay.",
+        "antigravityOutdated": "CLI Antigravity của bạn cũ hơn 1.5.15. Một subagent chạy nền có thể bị dừng khi cuộc trò chuyện này đi vào trạng thái nhàn rỗi, và một lệnh chạy nền đã hoàn thành có thể không hiển thị cho đến tin nhắn tiếp theo của bạn. Chạy \"agy update\", sau đó bắt đầu một cuộc trò chuyện mới.",
+        "antigravityUpdated": "CLI Antigravity đã được cập nhật. Hãy bắt đầu một cuộc trò chuyện mới để dùng phiên bản mới.",
+        "orcaStopReboot": "{{machine}} đã khởi động lại trong khi câu trả lời này đang được xử lý.",
+        "orcaStopRebootUnnamed": "Máy chủ từ xa đã khởi động lại trong khi câu trả lời này đang được xử lý.",
+        "harnessSwitched": "Đã chuyển từ {{from}} sang {{to}}",
+        "compactionTokens": "{{before}} → {{after}} tokens",
+        "compactionTokensBefore": "từ {{before}} tokens",
+        "compactionTokensAfter": "bây giờ {{after}} tokens"
       },
       "offerCard": {
         "dismiss": "Miễn nhiệm",
@@ -22760,7 +22787,11 @@
         "skip": "Bỏ qua",
         "skipAndSubmit": "Bỏ qua và gửi",
         "stepOf": "{{value0}} của {{value1}}",
-        "terminalRequired": "Trả lời câu hỏi OMP này trong terminal."
+        "terminalRequired": "Trả lời câu hỏi OMP này trong terminal.",
+        "attach": "Đính kèm tệp",
+        "tooManyAttachments": "Một câu trả lời nhận tối đa {{count}} tệp.",
+        "noAttachments": "Câu hỏi này chỉ nhận một lựa chọn, nên tệp không thể đi kèm.",
+        "attachFolded": "Mở câu hỏi để đính kèm tệp vào câu trả lời của nó."
       },
       "queuedMessages": {
         "alreadySent": "Tin nhắn này đã được gửi.",
@@ -22858,7 +22889,23 @@
         "timeout": "Cuộc trò chuyện không cập nhật sau khi quay lại tin nhắn này. Mở lại nó để xem mới nhất.",
         "title": "Tua lại về đây?",
         "unavailable": "Đợi cuộc trò chuyện kết nối xong.",
-        "unsupported": "Cuộc trò chuyện này không thể quay lại tin nhắn trước đó."
+        "unsupported": "Cuộc trò chuyện này không thể quay lại tin nhắn trước đó.",
+        "confirmationBase": "Bỏ tin nhắn này và mọi thứ sau nó. Tin nhắn sẽ quay trở lại trình soạn thảo để bạn chỉnh sửa và gửi lại.",
+        "confirmWithFiles": "Lùi lại cuộc trò chuyện & tệp",
+        "restoreFilesLabel": "Cũng lùi lại các tệp không gian làm việc",
+        "restoreFilesDescription": "Hoàn tác cả chỉnh sửa của agent và chỉnh sửa thủ công được thực hiện kể từ lượt này.",
+        "checkingSnapshot": "Đang kiểm tra chụp ảnh tệp...",
+        "checkpointUnavailable": "Chụp ảnh tệp cho tin nhắn này không còn sẵn có. Không có gì được thay đổi.",
+        "workspaceBusy": "Cuộc trò chuyện khác đang hoạt động trong không gian làm việc này. Hãy dừng nó trước để lùi lại các tệp, hoặc giữ các thay đổi tệp.",
+        "gitIndexLocked": "Git đang bận trong không gian làm việc này (.git/index.lock đang bị giữ). Hãy đợi thao tác Git khác hoàn tất rồi thử lại.",
+        "fileRestoreFailed": "Orca không thể khôi phục các tệp không gian làm việc cho tin nhắn này. Không có gì được thay đổi.",
+        "unavailableNonGit": "Thư mục này không phải là một kho Git.",
+        "unavailableWorkspaceBusy": "Cuộc trò chuyện khác đang hoạt động trong không gian làm việc này. Hãy dừng nó trước để lùi lại các tệp.",
+        "unavailableCaptureFailed": "Chụp ảnh tệp cho tin nhắn này không thể được lưu.",
+        "unavailableNoCheckpoint": "Không có chụp ảnh tệp nào được lưu cho tin nhắn này.",
+        "unavailableExpired": "Chụp ảnh tệp cho tin nhắn này không còn sẵn có.",
+        "filesRestoreFailedAfterRewind": "Cuộc trò chuyện đã được lùi lại, nhưng các tệp không gian làm việc không thể được khôi phục. Các thay đổi tệp trên ổ đĩa đã được giữ lại.",
+        "filesRestorePartialAfterRewind": "Cuộc trò chuyện đã được lùi lại, nhưng việc khôi phục và quay lại các tệp không gian làm việc chưa hoàn tất sạch sẽ. Một bản sao lưu của các tệp trước đó của bạn đã được giữ trên ổ đĩa."
       },
       "runtime": {
         "readError": "Không thể đọc cuộc trò chuyện của agent từ runtime từ xa.",
@@ -23074,7 +23121,17 @@
         "toggleDetails": "Chuyển đổi chi tiết lượt",
         "workedFor": "Đã làm việc cho {{value0}}",
         "working": "Đang làm việc…",
-        "workingFor": "Làm việc cho {{value0}}"
+        "workingFor": "Làm việc cho {{value0}}",
+        "waitingFor": "Đang chờ {{agent}}…",
+        "compacting": "Đang gom nhỏ bối cảnh…",
+        "rateLimitedRetryingInAttempts": "Giới hạn tốc độ · đang thử lại trong {{duration}} ({{attempt}}/{{maxAttempts}})",
+        "rateLimitedRetryingIn": "Giới hạn tốc độ · đang thử lại trong {{duration}}",
+        "rateLimitedRetryingAttempts": "Giới hạn tốc độ · đang thử lại ({{attempt}}/{{maxAttempts}})",
+        "rateLimitedRetrying": "Giới hạn tốc độ · đang thử lại",
+        "serverBusyRetryingInAttempts": "Máy chủ bận · đang thử lại trong {{duration}} ({{attempt}}/{{maxAttempts}})",
+        "serverBusyRetryingIn": "Máy chủ bận · đang thử lại trong {{duration}}",
+        "serverBusyRetryingAttempts": "Máy chủ bận · đang thử lại ({{attempt}}/{{maxAttempts}})",
+        "serverBusyRetrying": "Máy chủ bận · đang thử lại"
       },
       "stop": "Dừng agent",
       "structuredSessionHostDeclined": "Đã mở {{value0}} trong một terminal",
@@ -23220,7 +23277,10 @@
           "triedList": "Đã thử liệt kê",
           "triedRead": "Đã thử đọc",
           "triedSearch": "Đã thử tìm kiếm",
-          "triedSearchWeb": "Đã thử tìm kiếm trên web"
+          "triedSearchWeb": "Đã thử tìm kiếm trên web",
+          "task": "Nhiệm vụ",
+          "scheduling": "Lên lịch",
+          "scheduled": "Đã lên lịch"
         },
         "runAgent_one": "Đã chạy {{count}} agent",
         "runAgent_other": "Đã chạy {{count}} agent",
@@ -23275,7 +23335,8 @@
         "runWebSearch_other": "Đã tìm kiếm trên web {{count}} lần",
         "showBrowserPage": "Trình diễn",
         "showBrowserPageLabel": "Hiển thị {{value0}} Lệnh gọi công cụ",
-        "showFullOutput": "Hiển thị đầu ra đầy đủ"
+        "showFullOutput": "Hiển thị đầu ra đầy đủ",
+        "openCurrentFile": "{{action}} (phiên bản hiện tại)"
       },
       "toolAdded": {
         "added": "Đã thêm",
