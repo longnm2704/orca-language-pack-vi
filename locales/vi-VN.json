@@ -27580,7 +27580,9 @@
         "stacksUnavailable": "Pull request xếp chồng GitHub không có sẵn cho kho mã nguồn này."
       },
       "unsupportedProvider": "Việc tạo {{reviewLabel}} yêu cầu phải có remote được lưu trữ trên {{providerName}}.",
-      "withDetail": "Tạo {{shortLabel}} không thành công: {{detail}}"
+      "withDetail": "Tạo {{shortLabel}} không thành công: {{detail}}",
+      "authRequiredGitea": "Gitea chưa được xác thực. Bước tiếp theo: thiết lập ORCA_GITEA_TOKEN và URL máy chủ Gitea của bạn trong Cài đặt > Tích hợp (hoặc ORCA_GITEA_API_BASE_URL) trong môi trường này.",
+      "signInHintGitea": "Thiết lập ORCA_GITEA_TOKEN và URL máy chủ Gitea trong Cài đặt > Tích hợp"
     },
     "model": {
       "auto": "Tự động",
@@ -27786,6 +27788,44 @@
       "patch": "Nhánh khác với nhánh cơ sở được sử dụng để tạo chi tiết PR.",
       "stagedFiles": "Danh sách tệp đã stage, mỗi tệp một dòng, dùng để tạo thông điệp commit.",
       "stagedPatch": "Bản vá Git đã stage được dùng để tạo thông điệp commit."
+    },
+    "multiRepo": {
+      "heading": "Kho lưu trữ không gian làm việc ({{count}})",
+      "clean": "Working tree sạch",
+      "emptyDiff": "Không có diff văn bản nào",
+      "includeRepo": "Bao gồm {{name}} vào lô",
+      "excluded": "Đã loại",
+      "pushPr": "Push & PR",
+      "loadingDiff": "Đang tải diff...",
+      "allRepos": "Tất cả kho",
+      "refresh": "Làm mới kho lưu trữ",
+      "prSummaryTooltip": "Pull request trên các kho lưu trữ",
+      "prCountSummary": "{{open}}/{{total}} PR",
+      "prPopoverTitle": "Pull request",
+      "refreshPrs": "Làm mới pull request",
+      "createPrShort": "Tạo pull request",
+      "noPr": "Không có PR",
+      "prRefreshFailed": "Không thể làm mới trạng thái pull request.",
+      "committed": "Đã commit {{name}} ({{hash}})",
+      "pushed": "Đã đẩy {{name}} đến {{remote}} ({{branch}})",
+      "batchCommitted": "Đã commit {{summary}}",
+      "batchPushed": "Đã đẩy {{repos}}",
+      "batchCommitStaged": "Commit staged ({{count}})",
+      "batchStageAllAndCommit": "Stage all & commit ({{count}})",
+      "commitStaged": "Commit staged",
+      "stageAllAndCommit": "Stage all & commit",
+      "commitPlaceholder": "Commit message...",
+      "batchCommitPlaceholder": "Commit message for {{count}} selected repo(s)...",
+      "batchPushPr": "Push & PR ({{count}})",
+      "includedSummary": "{{included}} của {{total}} kho đã bao gồm",
+      "includeAll": "Bao gồm tất cả"
+    },
+    "projectSecrets": {
+      "checkFailedTitle": "Không thể kiểm tra các bí mật bắt buộc trên máy chủ này",
+      "missingTitle": "{{count}} bí mật bắt buộc chưa liên kết",
+      "failedTitle": "{{count}} bí mật bắt buộc không giải quyết được",
+      "attentionTitle": "{{count}} bí mật bắt buộc cần chú ý",
+      "configure": "Cấu hình"
     }
   },
   "sparsePreset": {
