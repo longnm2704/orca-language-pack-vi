@@ -403,7 +403,17 @@
     "update": "Cập nhật",
     "updateAll": "Cập nhật tất cả",
     "updating": "Đang cập nhật…",
-    "versions": "{{installed}} → {{latest}}"
+    "versions": "{{installed}} → {{latest}}",
+    "dshProduct": "DeepSeek Harness",
+    "sectionHeading": "CLI",
+    "failedStatus": "Thất bại",
+    "cliOnHost": "{{cli}} trên {{host}}",
+    "unreadAfterUpdate": "Orca không thể đọc phiên bản của {{location}} sau khi cập nhật.",
+    "readsVersion": "Orca đọc {{agent}} {{version}} từ {{location}}.",
+    "readsBehindLatest": "Orca đọc {{agent}} {{version}} từ {{location}}; bản phát hành mới nhất là {{latest}}.",
+    "openInstructions": "Mở hướng dẫn cập nhật",
+    "open": "Mở",
+    "updateInstructions": "Hướng dẫn cập nhật:"
   },
   "agentLaunch": {
     "checkSettings": "Kiểm tra cài đặt khởi chạy của agent rồi thử lại.",
