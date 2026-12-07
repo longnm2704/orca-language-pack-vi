@@ -116,7 +116,22 @@
       "terminalTitle": "agy trong terminal",
       "title": "Phản hấp dẫn",
       "unreadDetail": "Hiển thị tài khoản để xem đó là tài khoản nào. macOS có thể yêu cầu bạn cho phép truy cập chuỗi khóa.",
-      "windowsChanged": "Tài khoản mặc định của máy chủ đã thay đổi. Chọn một tài khoản đã lưu để áp dụng lại."
+      "windowsChanged": "Tài khoản mặc định của máy chủ đã thay đổi. Chọn một tài khoản đã lưu để áp dụng lại.",
+      "adcAuth": "AGY_ADC_AUTH đã được đặt, vì vậy agy và các cuộc trò chuyện dùng gcloud · hãy bỏ thiết lập để dùng tài khoản Google",
+      "adcAuthTerminal": "AGY_ADC_AUTH đã được đặt, vì vậy agy trong terminal dùng gcloud · hãy bỏ thiết lập để dùng tài khoản Google",
+      "adcTitle": "Thông tin đăng nhập gcloud",
+      "environment": "Môi trường",
+      "googleLogin": "Đăng nhập Google",
+      "expired": "Hết hạn",
+      "expiredUnused": "Hết hạn {{date}} · chưa lưu",
+      "expiredOn": "Hết hạn {{date}}",
+      "signInAgain": "Đăng nhập lại",
+      "openSwitcherAria": "Mở chi tiết Antigravity và chuyển đổi tài khoản",
+      "lastReadAgo": "Đọc lần cuối {{time}}",
+      "notReadYet": "Chưa đọc",
+      "notReadYetHint": "Cập nhật khi tài khoản này đang hoạt động",
+      "gateway": "Cổng đã cấu hình",
+      "gatewayOption": "Cổng Antigravity đã cấu hình của bạn"
     },
     "claude": {
       "added": "Đã thêm tài khoản. Chọn nó để sử dụng cho Claude tiếp theo mà bạn bắt đầu.",
@@ -184,7 +199,15 @@
         "strandedOther": "{{count}} phiên Claude có thể vẫn còn trên {{previous}}. Hãy khởi động lại thủ công để chuyển đổi.",
         "title": "Đã chuyển sang {{account}}",
         "uncheckedOne": "Không thể kiểm tra 1 terminal cho Claude. Nếu Claude đang chạy ở đó, nó sẽ ở trạng thái {{previous}} cho đến khi khởi động lại.",
-        "uncheckedOther": "Không thể kiểm tra terminal {{count}} cho Claude. Bất kỳ Claude nào chạy ở đó vẫn ở trạng thái {{previous}} cho đến khi khởi động lại."
+        "uncheckedOther": "Không thể kiểm tra terminal {{count}} cho Claude. Bất kỳ Claude nào chạy ở đó vẫn ở trạng thái {{previous}} cho đến khi khởi động lại.",
+        "reasonHooksOff": "Các hook trạng thái Claude đã tắt",
+        "heldBusyAndFresh": "{{count}} phiên vẫn đang chạy ({{busy}} đang làm việc, {{fresh}} sẽ bắt đầu một cuộc trò chuyện mới).",
+        "heldBusyOne": "1 phiên đang làm việc và vẫn đang chạy.",
+        "heldBusyOther": "{{count}} phiên đang làm việc và vẫn đang chạy.",
+        "heldFreshOne": "1 phiên không có cuộc trò chuyện đã lưu để tiếp tục và vẫn đang chạy.",
+        "heldFreshOther": "{{count}} phiên không có cuộc trò chuyện đã lưu để tiếp tục và vẫn đang chạy.",
+        "restartNowOne": "Khởi động lại ngay",
+        "restartNowOther": "Khởi động lại {{count}}"
       },
       "systemDefault": "Mặc định hệ thống",
       "systemDefaultIsSaved": "Mặc định hệ thống được đăng nhập là {{value0}}, đây cũng là tài khoản đã lưu. Phiên bản Orca trước đó có thể đã sao chép thông tin đăng nhập đó vào đó. Nếu đó không phải là thông tin đăng nhập của riêng bạn, hãy chọn Mặc định hệ thống và chạy claude /login.",
@@ -250,6 +273,20 @@
     "wslAccountNotApplied": {
       "description": "Các agent ở đó sử dụng tài khoản Claude và Codex mặc định của distro cho đến khi Orca trong WSL được cập nhật.",
       "title": "Lựa chọn tài khoản không được áp dụng trong {{distro}}"
+    },
+    "order": {
+      "handle": "Sắp xếp lại {{account}}",
+      "moveDown": "Di chuyển xuống",
+      "moveUp": "Di chuyển lên",
+      "saveFailed": "Không thể lưu thứ tự tài khoản"
+    },
+    "automaticSwitch": {
+      "saveFailed": "Không thể lưu chuyển đổi tài khoản tự động",
+      "title": "Chuyển đổi tài khoản tự động"
+    },
+    "pause": {
+      "pause": "Tạm dừng tài khoản khỏi chuyển đổi tự động",
+      "resume": "Khôi phục tài khoản cho chuyển đổi tự động"
     }
   },
   "activityBar": {
