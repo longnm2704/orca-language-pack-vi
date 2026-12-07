@@ -13264,7 +13264,7 @@
           "stoppedServer": "Máy chủ của Orca trên máy chủ này đã dừng và không thể khởi động lại. Cập nhật để sửa chữa; các terminal đang mở vẫn tiếp tục chạy.",
           "stoppedServerTerminalsRunning": "Máy chủ của Orca trên máy chủ này đã dừng và không thể được cập nhật khi các terminal của nó đang chạy. Đóng chúng, sau đó cập nhật.",
           "stoppedServerRetry": "Máy chủ của Orca trên máy chủ này đã dừng và không thể khởi động lại. Hãy thử cập nhật lại.",
-          "stoppedServerConfirm": "Máy chủ của Orca trên máy chủ này không đang chạy, vì vậy không có gì chạy bên trong nó. Cập nhật khởi động máy chủ mới, và các terminal trong trình quản lý terminal đã giữ vẫn tiếp tục chạy.",
+          "stoppedServerConfirm": "Máy chủ của Orca trên máy chủ này không đang chạy, vì vậy không có gì chạy bên trong nó. Cập nhật khởi động máy chủ mới, và các terminal trong daemon đã giữ vẫn tiếp tục chạy.",
           "connectOnLaunch": "Kết nối khi khởi động",
           "connectOnLaunchHelp": "Khi bật, Orca kết nối máy chủ này khi khởi động nếu distro của nó đã đang chạy. Orca không bao giờ bắt đầu một distro đã dừng cho điều này.",
           "connectOnLaunchSaveFailed": "Không thể lưu Kết nối khi khởi động.",
@@ -13314,7 +13314,7 @@
             "cliCache": "Bộ nhớ đệm Copilot CLI"
           },
           "title": "GitHub Copilot",
-          "subtitle": "Hiển thị sử dụng credits AI cho lần đăng nhập Copilot CLI của bạn trên máy tính này. Orca không bao giờ dùng hoặc lưu mã thông báo GitHub của bạn.",
+          "subtitle": "Hiển thị sử dụng credits AI cho lần đăng nhập Copilot CLI của bạn trên máy tính này. Orca không bao giờ dùng hoặc lưu token GitHub của bạn.",
           "settingsLink": "Cài đặt Copilot",
           "loading": "Đang tải…",
           "signedIn": "Đã đăng nhập",
@@ -17825,7 +17825,7 @@
           "kimiSessionExpiredWsl": "Phiên Kimi đã hết hạn — hãy chạy kimi bên trong WSL ({{distro}}), sau đó thử lại việc sử dụng.",
           "kimiSessionExpiredWslDefault": "Phiên Kimi đã hết hạn — hãy chạy kimi trong WSL distro mặc định, sau đó thử lại việc sử dụng.",
           "quotaFetchFailed": "Lấy hạn mức thất bại ({{status}})",
-          "tokenRefreshFailed": "Làm mới mã thông báo thất bại"
+          "tokenRefreshFailed": "Làm mới token thất bại"
         }
       },
       "remotePairingCopy": {
@@ -24446,7 +24446,7 @@
         "usageLimitContinueUnsupported": "Cập nhật Orca trên {{host}} để thay đổi cài đặt này ở đó.",
         "usageLimitContinueUpdateFailed": "Không thể cập nhật cài đặt trên {{host}}.",
         "idleCompactionTitle": "Gom nhỏ các cuộc trò chuyện Claude nhàn rỗi",
-        "idleCompactionCopy": "Khi một cuộc trò chuyện Claude trên 200k tokens nhàn rỗi trong hầu hết một giờ, Orca gom nhỏ nó trước khi bộ nhớ cache nhắc của Claude hết hạn, vì vậy tin nhắn tiếp theo của bạn tốn ít lượt sử dụng hơn. Claude Code làm tương tự trong terminal.",
+        "idleCompactionCopy": "Khi một cuộc trò chuyện Claude trên 200k tokens nhàn rỗi trong hầu hết một giờ, Orca gom nhỏ nó trước khi bộ nhớ cache prompt của Claude hết hạn, vì vậy tin nhắn tiếp theo của bạn tốn ít lượt sử dụng hơn. Claude Code làm tương tự trong terminal.",
         "idleCompactionSearchCompact": "gom nhỏ",
         "idleCompactionSearchCache": "cache",
         "idleCompactionSearchUsage": "sử dụng",
@@ -28683,6 +28683,43 @@
         "targetHost": "Ràng buộc trên máy chủ",
         "checkShort": "Kiểm tra",
         "emptyState": "Chưa có bí mật nào"
+      },
+      "hub": {
+        "general": "Chung",
+        "members": "Kho lưu trữ & thư mục",
+        "secrets": "Bí mật & môi trường",
+        "hooks": "Hook & dọn dẹp",
+        "worktrees": "Worktree & tệp",
+        "hosts": "Máy chủ & runtime",
+        "agents": "Niềm tin agent & trình duyệt",
+        "mcp": "Máy chủ MCP",
+        "sourceControl": "Kiểm soát mã nguồn & GitHub",
+        "memberCount_one": "{{count}} thành viên",
+        "memberCount_other": "{{count}} thành viên",
+        "envCount": "{{count}} biến môi trường",
+        "secretCount_one": "{{count}} bí mật",
+        "secretCount_other": "{{count}} bí mật",
+        "none": "Không",
+        "generalDesc": "Tên hiển thị, biểu tượng, dự án Jira và hiển thị thanh bên",
+        "contextGroup": "Bối cảnh dự án",
+        "contextGroupDesc": "Mã, bí mật, máy chủ MCP và hook thiết lập được cung cấp cho các không gian làm việc, bot và sandbox.",
+        "membersDesc": "Kho lưu trữ Git và thư mục không phải Git được bao gồm trong dự án này",
+        "secretsDesc": "Tên bí mật đã khai báo và ràng buộc túy cục bộ trên máy chủ",
+        "mcpDesc": "Kế thừa các máy chủ MCP toàn cục; bật/tắt ghi đè cho dự án này",
+        "hooksDesc": "Tập lệnh thiết lập và lưu trữ, orca.yaml và dọn dẹp không gian làm việc",
+        "workspaceHostsGroup": "Không gian làm việc & máy chủ",
+        "workspaceHostsGroupDesc": "Bản sao kiểm tra dành cho máy chủ, giá trị mặc định worktree và ưu tiên cục bộ.",
+        "worktreesDesc": "Đường dẫn chia sẻ, cài đặt đặt trước sparse checkout và trình định dạng",
+        "hostsDesc": "Thiết lập máy chủ và ưu tiên runtime cục bộ",
+        "agentsDesc": "Chính sách tin cậy thư mục và hồ sơ trình duyệt chia sẻ",
+        "sourceControlDesc": "Đồng bộ nhánh, tài khoản GitHub và cài đặt commit AI"
+      },
+      "general": {
+        "identityDesc": "Tên, biểu tượng và giá trị mặc định toàn dự án."
+      },
+      "worktrees": {
+        "defaultsTitle": "Giá trị mặc định worktree",
+        "defaultsDesc": "Nhánh mặc định, thư mục và hiển thị cho worktree mới."
       }
     }
   },
@@ -29437,7 +29474,7 @@
       "connectionFailed": "Kết nối không thành công",
       "localTokenStorage": "Token của bạn được lưu trữ cục bộ và được mã hóa khi bộ nhớ runtime cục bộ hỗ trợ nó.",
       "remoteTokenStorage": "Token của bạn được gửi đến runtime từ xa đã chọn và được lưu trữ ở đó bằng mã hóa được hỗ trợ trong runtime.",
-      "hostTokenStorage": "Mã thông báo này được lưu trên {{host}}."
+      "hostTokenStorage": "Token này được lưu trên {{host}}."
     },
     "linear": {
       "addAccess": "Thêm truy cập Linear",
