@@ -14,6 +14,7 @@ How to work on this repo: Vietnamese language pack (`vi-VN`) for [Orca](https://
 | `scripts/forbidden-terms.json` | Bad translations, mapped to the term to use instead | Add terms when needed |
 | `scripts/validate.mjs`, `scripts/sync-reference.mjs` | Tooling | Rarely |
 | `CHANGELOG.md` | Release notes | Every release |
+| `README.md`, `README.vi.md` | English and Vietnamese READMEs with the same structure | Change both together |
 
 ## Commands
 

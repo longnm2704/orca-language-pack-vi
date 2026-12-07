@@ -1,5 +1,7 @@
 ![Orca chuẩn giọng Việt: work in Vietnamese, keep code terms in English.](assets/cover.png)
 
+**English** | [Tiếng Việt](README.vi.md)
+
 # Vietnamese for Orca
 
 A community language pack that translates [Orca](https://github.com/stablyai/orca) into Vietnamese: chat, settings, Git, SSH and everyday development workflows.
