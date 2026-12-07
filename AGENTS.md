@@ -37,6 +37,8 @@ make package         # check, then build dist/orca-language-pack-vi-<version>.zi
 
 `locales/vi-VN.json` holds more than 20k keys. Don't rewrite it by hand: write the new translations to a temporary JSON file of flat keys, then merge it in with a short Node script that sets each nested key. Keep 2-space indent and a trailing newline.
 
+A daily workflow (`.github/workflows/check-orca.yml`) syncs against Orca's latest release and opens a GitHub issue titled `Orca X.Y.Z: translations need an update` when `missing` or `changed` is not empty. It never commits or releases. Check open issues first when picking up work; close the issue once the release is published.
+
 ## Translation rules
 
 The validator enforces these, so `make validate` fails if one is broken:

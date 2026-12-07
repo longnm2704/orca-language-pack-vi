@@ -8,7 +8,10 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const gitRef = process.argv[2] ?? 'main';
 const raw = file => `https://raw.githubusercontent.com/stablyai/orca/${gitRef}/${file}`;
 async function get(url, json = true) {
-  const res = await fetch(url, { headers: { 'User-Agent': 'orca-language-pack-sync' } });
+  const headers = { 'User-Agent': 'orca-language-pack-sync' };
+  // Anonymous API calls from shared CI IPs get rate-limited; raw files need no token.
+  if (process.env.GITHUB_TOKEN && url.startsWith('https://api.github.com/')) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
+  const res = await fetch(url, { headers });
   if (!res.ok) throw new Error(`${res.status} ${url}`);
   return json ? res.json() : res.text();
 }

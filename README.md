@@ -66,6 +66,8 @@ Key coverage, interpolation and template variables, inline code, URLs, markup ta
 2. Translate the keys listed in `reference/todo.json` into `locales/vi-VN.json`.
 3. `make validate` must report 0 errors, then follow [Releasing](#releasing).
 
+You do not need to watch Orca's releases: the [Check Orca release](.github/workflows/check-orca.yml) workflow runs daily, syncs against Orca's latest release and opens (or updates) a GitHub issue when strings are untranslated or changed. It only reports; it never commits or releases. Run it on demand from the *Actions* tab or with `gh workflow run check-orca.yml`.
+
 ## Releasing
 
 A release is a `vX.Y.Z` git tag. Pushing the tag starts [`.github/workflows/release.yml`](.github/workflows/release.yml), which builds the ZIP and creates the GitHub release; [orca.dev](https://orca.dev/plugins/add) then lists the newest tag by itself. There is no form and no review queue.

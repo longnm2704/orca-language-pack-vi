@@ -1,0 +1,47 @@
+# Daily: sync against Orca's latest release and open an issue when strings need translating.
+# Nothing is committed or released here; see README "Updating to a new Orca version".
+name: Check Orca release
+
+on:
+  schedule:
+    - cron: '17 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          package-manager-cache: false
+      - name: Sync against the latest Orca release
+        run: |
+          tag=$(gh api repos/stablyai/orca/releases/latest -q .tag_name)
+          node scripts/sync-reference.mjs "$tag"
+          echo "tag=$tag" >> "$GITHUB_ENV"
+          echo "missing=$(node -p "Object.keys(require('./reference/todo.json').missing).length")" >> "$GITHUB_ENV"
+          echo "changed=$(node -p "Object.keys(require('./reference/todo.json').changed).length")" >> "$GITHUB_ENV"
+      - name: Open or update an issue
+        run: |
+          if [ "$((missing + changed))" -eq 0 ]; then echo "Up to date with Orca $tag"; exit 0; fi
+          title="Orca ${tag#v}: translations need an update"
+          cat > body.md <<BODY
+          Orca **${tag#v}** has **$missing** untranslated and **$changed** changed English strings.
+
+          1. \`make sync REF=$tag\`
+          2. Translate the keys in \`reference/todo.json\` into \`locales/vi-VN.json\`
+          3. \`make validate\`, then follow *Releasing* in the README
+
+          Found by [this run]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID).
+          BODY
+          n=$(gh issue list --state open --search "\"$title\" in:title" --json number -q '.[0].number')
+          if [ -n "$n" ]; then gh issue edit "$n" --body-file body.md; else gh issue create --title "$title" --body-file body.md; fi
