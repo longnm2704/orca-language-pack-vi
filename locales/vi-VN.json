@@ -28421,6 +28421,40 @@
       "switchLabel": "Cho phép agent trên {{server}} gửi tin nhắn cho các bot ở đây",
       "updateServer": "Cập nhật Orca trên {{server}}",
       "sharedAgent": "{{agent}} (đã chia sẻ)"
+    },
+    "linkedAccounts": {
+      "unlink": "Hủy liên kết",
+      "linkAccount": "Liên kết tài khoản",
+      "anotherAccount": "Tài khoản khác",
+      "link": "Liên kết",
+      "waiting": "Đang chờ {{service}}…",
+      "cancel": "Hủy",
+      "none": "Chưa liên kết",
+      "title": "Tài khoản đã liên kết",
+      "signedOutOnHost": "Đăng nhập {{host}} vào Orca lại.",
+      "signedOut": "Đăng nhập vào Orca lại.",
+      "unreachable": "Orca Cloud không thể kết nối được. Kiểm tra kết nối của bạn và thử lại.",
+      "retry": "Thử lại",
+      "unlinkTitle": "Hủy liên kết {{name}} trên {{service}}?",
+      "unlinkNoteWorkspace": "Các bot đã được chia sẻ với bạn sẽ không biết đó là bạn trong không gian làm việc đó.",
+      "unlinkNote": "Các bot đã được chia sẻ với bạn sẽ không biết đó là bạn trên {{service}}.",
+      "slackOff": "Liên kết Slack chưa có sẵn.",
+      "unlinkTitleIn": "Hủy liên kết {{name}} trong {{workspace}}?"
+    },
+    "integrations": {
+      "gitea": {
+        "invalidServerUrl": "Nhập một URL máy chủ Gitea hợp lệ http:// hoặc https://.",
+        "serverUrlPlaceholder": "https://git.company.com",
+        "serverUrlLabel": "URL máy chủ Gitea",
+        "saveServerUrl": "Lưu",
+        "tokenNeedsServerUrlMessage": "<tokenEnv>{{tokenEnv}}</tokenEnv> đã được đặt. Nhập URL máy chủ Gitea của bạn bên dưới (hoặc đặt <baseUrlEnv>{{baseUrlEnv}}</baseUrlEnv>) để Orca chỉ gửi mã thông báo của bạn đến máy chủ Gitea của bạn.",
+        "configureServerUrlMessage": "Các kho lưu trữ công cộng được phát hiện từ git remote của chúng. Thiết lập <tokenEnv>{{tokenEnv}}</tokenEnv> và nhập URL máy chủ Gitea của bạn bên dưới (hoặc đặt <baseUrlEnv>{{baseUrlEnv}}</baseUrlEnv>) cho các kho lưu trữ riêng.",
+        "saveFailed": "Không thể lưu URL máy chủ Gitea.",
+        "envOverrideNotice": "<baseUrlEnv>{{baseUrlEnv}}</baseUrlEnv> đã được đặt trong môi trường này và ghi đè lên URL đã lưu trong Cài đặt.",
+        "remoteHostUnsupported": "Cập nhật Orca trên máy chủ này hoặc đặt <baseUrlEnv>{{baseUrlEnv}}</baseUrlEnv> để định cấu hình URL máy chủ Gitea.",
+        "loadFailed": "Không thể tải URL máy chủ Gitea đã lưu cho máy chủ này.",
+        "retryLoad": "Thử lại"
+      }
     }
   },
   "setupScriptPrompt": {
