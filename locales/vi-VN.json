@@ -5410,7 +5410,9 @@
           "title": "Không thể tạo mã ghép nối Rơle.",
           "unavailableBody": "Sử dụng mạng LAN để ghép nối qua Tailscale hoặc cùng một Wi‑Fi.",
           "unavailableTitle": "Orca Relay không khả dụng trên máy tính để bàn này.",
-          "useLan": "Sử dụng mạng LAN"
+          "useLan": "Sử dụng mạng LAN",
+          "signInTitle": "Orca Relay cần một tài khoản Orca.",
+          "signInBody": "Đăng nhập trong Cài đặt > Tài khoản Orca để dùng Orca Relay, hoặc dùng LAN để ghép nối qua Tailscale hoặc cùng Wi-Fi."
         },
         "NetworkInterfacePicker": {
           "add-custom": "Thêm địa chỉ tùy chỉnh…",
@@ -5493,6 +5495,33 @@
             "b4271864bd": "MacBook Pro",
             "cefd048225": "Quay lại"
           }
+        },
+        "DesktopPairingNotificationToast": {
+          "dismiss": "Bỏ",
+          "revokedTitle": "Đã hủy quyền truy cập",
+          "revokedOfferBody": "Liên kết ghép nối này không thể dùng được nữa.",
+          "revokedDeviceBody": "{{deviceName}} đã bị ngắt kết nối và không thể kết nối nữa.",
+          "cliMobileTitle": "Đã tạo liên kết ghép nối di động",
+          "cliRuntimeTitle": "Đã tạo liên kết truy cập từ xa",
+          "pairedMobileTitle": "Đã ghép điện thoại",
+          "pairedRuntimeTitle": "Đã ghép khách truy cập từ xa",
+          "cliBadge": "CLI",
+          "localBadge": "Máy tính này",
+          "relayBadge": "Relay",
+          "cliBody": "Đã tạo từ dòng lệnh trên máy tính này. Hãy hủy nếu bạn không chạy <code>orca pair</code>.",
+          "pairedLoopbackBody": "{{deviceName}} đã kết nối từ máy tính này. Hủy quyền truy cập nếu bạn không dự thấy điều này.",
+          "pairedPublicBody": "{{deviceName}} đã kết nối từ một mạng bên ngoài. Hủy quyền truy cập nếu bạn không dự thấy điều này.",
+          "pairedRelayBody": "{{deviceName}} đã kết nối qua Orca Relay.",
+          "pairedLocalNetworkBody": "{{deviceName}} đã kết nối trên mạng cục bộ của bạn.",
+          "revokeError": "Không thể hủy quyền truy cập. Mở Cài đặt để xem xét các thiết bị đã kết nối.",
+          "manage": "Quản lý",
+          "revoking": "Đang hủy…",
+          "revoke": "Hủy",
+          "publicBadge": "Mạng bên ngoài",
+          "defaultDeviceName": "Một thiết bị",
+          "tailnetBadge": "Tailnet",
+          "pairedTailnetBody": "{{deviceName}} đã kết nối qua Tailnet.",
+          "okay": "Okay"
         }
       },
       "native": {
