@@ -26459,6 +26459,19 @@
     },
     "messageTime": {
       "yesterday": "Hôm qua {{time}}"
+    },
+    "hiddenCharacters": {
+      "kind": {
+        "tag": "thẻ Unicode",
+        "zeroWidth": "ký tự không chiều rộng",
+        "direction": "các điều khiển hướng văn bản",
+        "variationSelector": "các bộ chọn biến thể lạc lối",
+        "control": "ký tự điều khiển",
+        "other": "các ký tự không nhìn thấy khác"
+      },
+      "removedOne": "1 ký tự ẩn đã bị xóa ({{kinds}}). Các ký tự ẩn có thể mang các chỉ thị bạn không thể thấy.",
+      "removedMany": "{{count}} ký tự ẩn đã bị xóa ({{kinds}}). Các ký tự ẩn có thể mang các chỉ thị bạn không thể thấy.",
+      "listSeparator": ", "
     }
   },
   "nestedImport": {
@@ -28503,6 +28516,34 @@
         "loadFailed": "Không thể tải URL máy chủ Gitea đã lưu cho máy chủ này.",
         "retryLoad": "Thử lại"
       }
+    },
+    "deleteAccount": {
+      "groupTitle": "Tài khoản Orca",
+      "title": "Xóa tài khoản Orca",
+      "description": "Xóa vĩnh viễn tài khoản Orca và dữ liệu đám mây của nó.",
+      "triggerButton": "Xóa tài khoản…",
+      "keywords": {
+        "deleteAccount": "xóa tài khoản",
+        "removeAccount": "xóa tài khoản",
+        "erase": "xóa sạch",
+        "closeAccount": "đóng tài khoản",
+        "gdpr": "GDPR"
+      }
+    },
+    "projects": {
+      "showCheckouts": "Hiển thị các bản sao kiểm tra cho {{name}}",
+      "scripts": "Các tập lệnh",
+      "addToAnotherHost": "Thêm vào máy chủ khác…",
+      "checkouts": "Các bản sao kiểm tra",
+      "cancelHostSetup": "Hủy thiết lập máy chủ",
+      "removeCheckout": "Xóa bản sao kiểm tra {{path}}"
+    },
+    "projectGroup": {
+      "upgradedToMultiRepo": "Đã nâng cấp '{{name}}' thành Dự án Nhiều Kho",
+      "upgradeUnavailable": "Nhóm này không có kho lưu trữ cục bộ nào để nâng cấp.",
+      "upgradeBannerTitle": "Nâng cấp thành Dự án Nhiều Kho",
+      "upgradeBannerDescription": "Chuyển đổi nhóm thư mục này thành một Dự án Nhiều Kho duy nhất với các worktree được điều phối và Kiểm soát mã nguồn thống nhất. Các hook và không gian làm việc tùy chỉnh của bạn được giữ lại.",
+      "upgradeButton": "Nâng cấp thành Dự án Nhiều Kho"
     }
   },
   "setupScriptPrompt": {
