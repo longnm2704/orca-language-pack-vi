@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.4 — 2026-12-07
+
+- Redesign the marketplace cover and the plugin icon.
+- Translations are unchanged from 1.1.3.
+
 ## 1.1.3 — 2026-12-07
 
 - Update the translation baseline and minimum supported Orca version to 1.4.295.
