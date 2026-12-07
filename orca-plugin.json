@@ -3,7 +3,7 @@
   "execution": "data",
   "id": "vietnamese",
   "name": "Tiếng Việt cho Orca",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "license": "MIT",
   "repository": "https://github.com/longnm2704/orca-language-pack-vi",
   "description": "Dùng Orca bằng tiếng Việt: trò chuyện AI, cài đặt, Git, SSH và các công cụ làm việc. Gói ngôn ngữ cộng đồng, không chạy mã và không yêu cầu quyền truy cập.",
