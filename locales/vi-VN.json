@@ -28621,5 +28621,11 @@
     "settings": "Tin nhắn trong hàng đợi dùng cài đặt khác nhau.",
     "limits": "Tin nhắn trong hàng đợi vượt quá giới hạn cho một tin nhắn.",
     "incomplete": "Phải tải toàn bộ hàng đợi để gửi tất cả tin nhắn."
+  },
+  "hosts": {
+    "relayedWsl": {
+      "label": "{{distro}} trên {{machine}}",
+      "needsUpdate": "Cập nhật Orca trên {{distro}} để mở các dự án của nó ở đây."
+    }
   }
 }
