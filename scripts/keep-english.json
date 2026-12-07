@@ -46,6 +46,7 @@
     "plugin",
     "terminal",
     "token",
+    "secret",
     "emoji"
   ]
 }
