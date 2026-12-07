@@ -13276,6 +13276,62 @@
           "keywordWsl": "wsl",
           "title": "WSL phân phối dưới dạng máy chủ",
           "toggleLabel": "Chuyển đổi các bản phân phối WSL làm máy chủ"
+        },
+        "DeepSeekAccountsSection": {
+          "title": "DeepSeek API",
+          "subtitle": "Theo dõi số dư tiền trước trả của DeepSeek API trong thanh trạng thái và trên thiết bị di động.",
+          "consoleLink": "Lấy khóa API",
+          "detailsUnavailable": "Chi tiết khóa API DeepSeek chỉ có thể đọc được trên máy tính chạy Orca.",
+          "keyStored": "Khóa API đã lưu",
+          "keyStoredHelp": "Đã lưu cục bộ và chỉ gửi đến api.deepseek.com để kiểm tra số dư. Có ưu tiên hơn DEEPSEEK_API_KEY.",
+          "keyStoredOnHostHelp": "Đã lưu trên {{host}} và chỉ gửi từ đó đến api.deepseek.com để kiểm tra số dư. Có ưu tiên hơn DEEPSEEK_API_KEY.",
+          "usingEnv": "Đang dùng DEEPSEEK_API_KEY từ môi trường",
+          "usingEnvHelp": "Orca đọc DEEPSEEK_API_KEY từ môi trường của máy tính này. Lưu một khóa bên dưới để ghi đè nó.",
+          "usingEnvOnHostHelp": "Orca đọc DEEPSEEK_API_KEY từ môi trường của {{host}}. Lưu một khóa bên dưới để ghi đè nó.",
+          "notConfigured": "Chưa liên kết khóa API DeepSeek nào",
+          "notConfiguredHelp": "Lưu một khóa API DeepSeek bên dưới, hoặc thiết lập DEEPSEEK_API_KEY trong môi trường của bạn.",
+          "notConfiguredOnHostHelp": "Lưu một khóa API DeepSeek bên dưới, hoặc thiết lập DEEPSEEK_API_KEY trên {{host}}.",
+          "refreshBalance": "Làm mới số dư",
+          "hostOnly": "Thay đổi khóa API DeepSeek trong ứng dụng máy tính để bàn trên máy tính chạy Orca.",
+          "keyTitle": "Khóa API",
+          "saved": "Đã lưu",
+          "notSaved": "Chưa lưu",
+          "keyPlaceholder": "Dán khóa API DeepSeek của bạn (sk-...)",
+          "replace": "Thay thế",
+          "save": "Lưu",
+          "forgetKey": "Quên khóa",
+          "keyHelp": "Dùng chỉ đọc đối với GET api.deepseek.com/user/balance để hiển thị số dư USD hoặc CNY còn lại của bạn.",
+          "balanceTitle": "Số dư tài khoản",
+          "balanceDescription": "Số dư tiền trước trả trực tiếp cho tài khoản DeepSeek API đã liên kết.",
+          "keyDescription": "Dán một khóa API từ platform.deepseek.com. Đã lưu cục bộ, được mã hóa khi hệ điều hành hỗ trợ, và chỉ gửi đến api.deepseek.com để kiểm tra số dư.",
+          "keyOnHostDescription": "Dán một khóa API từ platform.deepseek.com. Đã lưu trên {{host}} và chỉ gửi từ đó đến api.deepseek.com để kiểm tra số dư.",
+          "keySaved": "Khóa API DeepSeek đã được lưu.",
+          "keySaveFailed": "Cập nhật khóa API DeepSeek thất bại."
+        },
+        "CopilotAccountsSection": {
+          "source": {
+            "ghCli": "GitHub CLI",
+            "cliCache": "Bộ nhớ đệm Copilot CLI"
+          },
+          "title": "GitHub Copilot",
+          "subtitle": "Hiển thị sử dụng credits AI cho lần đăng nhập Copilot CLI của bạn trên máy tính này. Orca không bao giờ dùng hoặc lưu mã thông báo GitHub của bạn.",
+          "settingsLink": "Cài đặt Copilot",
+          "loading": "Đang tải…",
+          "signedIn": "Đã đăng nhập",
+          "signedInFrom": "Đã đăng nhập. Orca đọc credits AI từ {{source}}.",
+          "signedInGeneric": "Đã đăng nhập qua Copilot CLI trên máy tính này.",
+          "ghMismatch": "GitHub CLI đã đăng nhập với tư cách @{{ghLogin}}; dùng bộ nhớ đệm Copilot CLI cho @{{copilotLogin}}.",
+          "signedOut": "Không tìm thấy lần đăng nhập Copilot CLI nào trên máy tính này",
+          "signedOutHelp": "Chạy copilot login trong một terminal, sau đó nhấp Làm mới sử dụng ở đây.",
+          "statusLoadFailed": "Không thể đọc lần đăng nhập Copilot CLI",
+          "refreshUsage": "Làm mới sử dụng",
+          "usageTitle": "Credits AI",
+          "usageDescription": "Thanh trạng thái hiển thị credits AI còn lại của bạn. Cuộc trò chuyện và Hoàn thành xuất hiện trong chi tiết sử dụng.",
+          "aicRemaining": "Credits AI còn lại",
+          "resets": "Đặt lại {{when}}",
+          "staleUsage": "Sử dụng lần cuối đã biết — lần làm mới mới nhất đã thất bại: {{reason}}",
+          "usageLabel": "Sử dụng",
+          "noAllowance": "Copilot báo cáo không có khoản crédito AI nào cho tài khoản này."
         }
       },
       "setup": {
@@ -13433,7 +13489,8 @@
           "connect": "Kết nối",
           "connecting": "Đang kết nối",
           "host": "Máy chủ",
-          "turnOnWslHosts": "Bật"
+          "turnOnWslHosts": "Bật",
+          "addWslHostDetailNative": "Chạy một máy chủ Orca bên trong một distro WSL 2."
         },
         "AddRepoNestedImportStep": {
           "24eda6c8b2": "Đang quét... {{value0}}",
@@ -13445,7 +13502,12 @@
           "aa0247680d": "Nhập riêng",
           "e52454b7f6": "Mở dưới dạng thư mục",
           "foundRepositories_one": "Đã tìm thấy kho mã nguồn {{count}} trong {{path}}.",
-          "foundRepositories_other": "Đã tìm thấy kho mã nguồn {{count}} trong {{path}}."
+          "foundRepositories_other": "Đã tìm thấy kho mã nguồn {{count}} trong {{path}}.",
+          "multiRepoPromptTitle": "Tạo một Dự án Nhiều Kho?",
+          "multiRepoPromptDescription": "Khuyên dùng khi các kho lưu trữ này thuộc cùng nhau. Orca tạo một dự án với các worktree nhiều kho được điều phối và Kiểm soát mã nguồn thống nhất.",
+          "projectNameLabel": "Tên dự án",
+          "groupSeparatelyInSidebar": "Nhóm trong thanh bên khi nhập tách biệt",
+          "createMultiRepoProject": "Tạo Dự án Nhiều Kho"
         },
         "AddRepoRemoteStep": {
           "007651bdf9": "Điều hướng đến một thư mục và nhấp vào Chọn để chọn nó.",
@@ -13536,7 +13598,8 @@
           "unverifiable": "Không xác định",
           "unverifiableHint": "WSL không cho biết liệu {{value0}} có đang chạy hay không. Thêm nó sẽ khởi động nó nếu cần.",
           "wsl1": "WSL 1 · không được hỗ trợ",
-          "wsl1Reason": "WSL 1 không thể chạy máy chủ Orca; chuyển đổi với {{command}}"
+          "wsl1Reason": "WSL 1 không thể chạy máy chủ Orca; chuyển đổi với {{command}}",
+          "startingDistro": "Đang khởi động {{distro}}…"
         },
         "AutoNameFailed": {
           "agentFailed": "{{agent}} đã thoát do lỗi",
@@ -13738,7 +13801,9 @@
           "inputLabel": "Bộ lọc hoặc đường dẫn",
           "invalidPathControlCharacters": "Đường dẫn không hợp lệ: ký tự điều khiển không được phép",
           "invalidPathRepeatedSeparators": "Đường dẫn không hợp lệ: dấu phân cách lặp lại",
-          "largeInputNoMatches": "Không có kết quả phù hợp cho thông tin nhập dài này"
+          "largeInputNoMatches": "Không có kết quả phù hợp cho thông tin nhập dài này",
+          "parentFolder": "Thư mục mẹ",
+          "homeFolder": "Thư mục chính"
         },
         "RemoteFileBrowserEntryList": {
           "pathEmpty": "{{path}} trống"
@@ -13750,7 +13815,19 @@
           "wslStartAndScan": "Bắt đầu phân phối và quét",
           "wslStartAndScanHint": "Nhấp vào biểu tượng để bắt đầu phân phối và quét lại.",
           "wslStoppedTitle": "Bản phân phối WSL {{value0}} đã dừng",
-          "wslUnverifiableTitle": "Không thể xác nhận bản phân phối WSL {{value0}} đang chạy"
+          "wslUnverifiableTitle": "Không thể xác nhận bản phân phối WSL {{value0}} đang chạy",
+          "wslHostStartAndReconnect": "Khởi động distro và kết nối lại",
+          "wslHostStoppedHint": "Orca kết nối lại với máy chủ WSL của dự án này khi distro chạy. Nhấp vào biểu tượng để khởi động nó.",
+          "wslHostsOffConnect": "Kết nối",
+          "wslHostsOffConnectHint": "Khi chúng tắt, Orca chỉ kết nối với máy chủ này khi bạn yêu cầu. Nhấp để kết nối nó; điều này sẽ khởi động distro nếu nó đã dừng.",
+          "cardTitle": "Không thể quét worktree",
+          "xcodeLicenseCause": "Chấp nhận giấy phép Xcode để chạy Git.",
+          "developerToolsCause": "Công cụ dành cho nhà phát triển Apple bị thiếu.",
+          "architectureMismatchCause": "Git không khớp với CPU của máy chủ này.",
+          "details": "Chi tiết",
+          "retryButton": "Thử lại",
+          "copyDetails": "Sao chép chi tiết",
+          "copied": "Đã sao chép"
         },
         "SetupGuideSidebarEntry": {
           "88d402b71d": "Danh sách kiểm tra giới thiệu",
@@ -13971,7 +14048,9 @@
           "optionsFilterCount_other": "Tùy chọn không gian làm việc ({{count}} bộ lọc)",
           "projectRuntimeHost": "Máy chủ dự án",
           "projectSshHost": "Dự án SSH",
-          "selectionSection": "Lựa chọn"
+          "selectionSection": "Lựa chọn",
+          "folderPathOnly": "Đường dẫn thư mục",
+          "clearProjectFilter": "Xóa bộ lọc dự án"
         },
         "SleepTwinWorkspaceDialog": {
           "alsoSleeps": "Cũng ngủ bản sao trên {{hosts}}",
@@ -14072,7 +14151,13 @@
           "runtimeHostDisconnected": "Máy chủ bị ngắt kết nối",
           "runtimeHostDisconnectedNamed": "{{hostName}} đã ngắt kết nối",
           "runtimeHostProject": "Dự án trên máy chủ Orca",
-          "runtimeHostProjectNamed": "Dự án trên {{hostName}}"
+          "runtimeHostProjectNamed": "Dự án trên {{hostName}}",
+          "runtimeHostNotConnected": "Chưa kết nối. Mở không gian làm việc này để kết nối.",
+          "runtimeHostNotConnectedNamed": "{{hostName}} chưa kết nối. Mở không gian làm việc này để kết nối.",
+          "runtimeHostConnecting": "Đang kết nối…",
+          "runtimeHostConnectingNamed": "Đang kết nối với {{hostName}}…",
+          "runtimeHostDistroStopped": "Distro đã dừng. Khởi động nó để kết nối.",
+          "runtimeHostDistroStoppedNamed": "Distro của {{hostName}} đã dừng. Khởi động nó để kết nối."
         },
         "WorktreeCardAgents": {
           "1b0a156717": "Agent",
@@ -14258,7 +14343,9 @@
           "refreshProjectGroup": "Làm mới dự án",
           "showChildWorkspaces_one": "Hiển thị không gian làm việc con {{count}}",
           "showChildWorkspaces_other": "Hiển thị {{count}} không gian làm việc con",
-          "sidebarRowMissing": "Mục tiêu không còn tồn tại"
+          "sidebarRowMissing": "Mục tiêu không còn tồn tại",
+          "groupCreateFailed": "Không thể tạo nhóm",
+          "groupCreateFailedDesc": "Orca không thể xác nhận nhóm mới với máy chủ của dự án. Hãy kiểm tra lại các nhóm sau khi kết nối lại trước khi thử lại."
         },
         "WorktreeListScrollToTopButton": {
           "jumpToTop": "Nhảy lên đầu"
@@ -14327,7 +14414,10 @@
           "search": "Tìm kiếm worktree ẩn",
           "searchHiddenPlaceholder_one": "Tìm kiếm {{count}} worktree…",
           "searchHiddenPlaceholder_other": "Tìm kiếm {{count}} worktree…",
-          "unsupportedHost": "Máy chủ này không hỗ trợ khả năng hiển thị worktree theo nguồn cụ thể. Cập nhật Orca trên máy chủ để thay đổi cài đặt này."
+          "unsupportedHost": "Máy chủ này không hỗ trợ khả năng hiển thị worktree theo nguồn cụ thể. Cập nhật Orca trên máy chủ để thay đổi cài đặt này.",
+          "hiddenCount": "{{count}} đã ẩn",
+          "showAllFrom": "Hiển thị tất cả từ {{value0}}",
+          "sourceOptions": "{{value0}} tùy chọn"
         },
         "WorktreeVisibilitySourceList": {
           "add": "Thêm",
@@ -14409,7 +14499,15 @@
               "suggestion": {
                 "toast": {
                   "442552c656": "Mở Cài đặt và thử lại.",
-                  "84c62e4d7f": "Không thể bật {{value0}}"
+                  "84c62e4d7f": "Không thể bật {{value0}}",
+                  "dismiss": "Bỏ",
+                  "confirmedTitle": "Tự động đồng bộ đã bật",
+                  "confirmedBody": "Orca cập nhật {{branch}} khi bạn tạo một không gian làm việc. <settings>Cài đặt</settings>",
+                  "promptTitle": "Giữ {{branch}} cập nhật?",
+                  "promptBody_one": "{{branch}} cục bộ đang <count>{{count}} commit chậm hơn</count>. Orca có thể đồng bộ nó để các diff AI vẫn chính xác.",
+                  "promptBody_other": "{{branch}} cục bộ đang <count>{{count}} commit chậm hơn</count>. Orca có thể đồng bộ nó để các diff AI vẫn chính xác.",
+                  "notNow": "Không bây giờ",
+                  "keepUpToDate": "Giữ cập nhật"
                 }
               }
             }
@@ -14440,7 +14538,10 @@
                 "d42f1f14e0": "Thử lại {{count}} nhánh",
                 "d42f1f14e0_one": "Thử lại {{count}} nhánh",
                 "d42f1f14e0_other": "Thử lại {{count}} nhánh",
-                "e61d78054f": "Đang xóa các nhánh cục bộ: {{value0}}"
+                "e61d78054f": "Đang xóa các nhánh cục bộ: {{value0}}",
+                "branchesToReview_one": "{{count}} nhánh cần xem xét",
+                "branchesToReview_other": "{{count}} nhánh cần xem xét",
+                "review": "Xem xét"
               }
             }
           }
@@ -14642,7 +14743,10 @@
           "removalPending": "Quá trình xóa chưa hoàn tất",
           "serverFilesMissing": "Bản dựng Orca này không thể chạy máy chủ WSL (thiếu tệp máy chủ).",
           "serverFilesMissingShort": "Bản dựng này không thể chạy máy chủ WSL",
-          "unverifiable": "Không thể xác minh"
+          "unverifiable": "Không thể xác minh",
+          "notConnected": "Chưa kết nối",
+          "turnedOffInServers": "Các máy chủ WSL đã bị tắt trong Cài đặt → Máy chủ Orca từ xa",
+          "turnedOffShortInServers": "Đã tắt trong Cài đặt → Máy chủ Orca từ xa"
         }
       },
       "skills": {
