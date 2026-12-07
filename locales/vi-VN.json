@@ -25034,7 +25034,34 @@
       "retry": "Thử lại",
       "scopeDetails": "Giới thiệu về phạm vi sparse checkout",
       "scopeExplanation": "Bộ chọn thư mục thay đổi những gì bạn thấy, chứ không phải những tập tin được kiểm xuất. Gốc kho mã nguồn bao gồm các tập tin gốc và tổ tiên đã được kiểm xuất.",
-      "sparseStatus": "Sparse checkout"
+      "sparseStatus": "Sparse checkout",
+      "combinedSearchExplanation": "Tìm kiếm bao gồm các tệp hiện có trên ổ đĩa."
+    },
+    "combinedSearch": {
+      "files": "Tệp",
+      "filesIn": "Tệp trong {{path}}",
+      "text": "Văn bản",
+      "textInWorkspace": "Văn bản trong không gian làm việc",
+      "showAll": "Hiện tất cả {{count}}",
+      "noResults": "Không có kết quả",
+      "refine": "Quá nhiều kết quả khớp",
+      "searching": "Đang tìm kiếm…",
+      "noFiles": "Không có tệp",
+      "noMatches": "Không có kết quả khớp",
+      "textMatchCountTruncated": "{{count}}+ kết quả khớp văn bản",
+      "textMatchCount_one": "{{count}} kết quả khớp văn bản",
+      "textMatchCount_other": "{{count}} kết quả khớp văn bản",
+      "searchTextFor": "Tìm văn bản cho \"{{query}}\"",
+      "searchFailed": "Tìm kiếm thất bại",
+      "fileOptionCollapsed_one": "{{name}}, {{count}} kết quả khớp, đã thu gọn",
+      "fileOptionCollapsed_other": "{{name}}, {{count}} kết quả khớp, đã thu gọn",
+      "fileOptionCollapsedWithFolder_one": "{{name}}, {{folder}}, {{count}} kết quả khớp, đã thu gọn",
+      "fileOptionCollapsedWithFolder_other": "{{name}}, {{folder}}, {{count}} kết quả khớp, đã thu gọn",
+      "fileOptionExpanded_one": "{{name}}, {{count}} kết quả khớp, đã mở rộng",
+      "fileOptionExpanded_other": "{{name}}, {{count}} kết quả khớp, đã mở rộng",
+      "fileOptionExpandedWithFolder_one": "{{name}}, {{folder}}, {{count}} kết quả khớp, đã mở rộng",
+      "fileOptionExpandedWithFolder_other": "{{name}}, {{folder}}, {{count}} kết quả khớp, đã mở rộng",
+      "matchOption": "Dòng {{line}}: {{preview}}"
     }
   },
   "fileSearch": {
