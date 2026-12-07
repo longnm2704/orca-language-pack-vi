@@ -469,7 +469,12 @@
     "searchModels": "Tìm kiếm model",
     "select": "Chọn agent",
     "setByArguments": "Đặt theo đối số của bạn",
-    "workspaceStartupFailed": "Không thể khởi động {{agent}}. Hãy kiểm tra Đối số trong thiết lập này và thử lại."
+    "workspaceStartupFailed": "Không thể khởi động {{agent}}. Hãy kiểm tra Đối số trong thiết lập này và thử lại.",
+    "searchAllModelsAndAgents": "Tìm tất cả mô hình và agent",
+    "searchAllModelsAndAgentsEllipsis": "Tìm tất cả mô hình và agent…",
+    "searchAllModelsAndAgentsPlaceholder": "Tìm tất cả agent & mô hình…",
+    "clearSearch": "Xóa tìm kiếm",
+    "legacyTag": "Cũ"
   },
   "agentSendTargets": {
     "disabledReason": {
@@ -518,7 +523,9 @@
       "wslSessionsFromLastScan": "WSL không thể kiểm tra được; phiên của nó là từ lần quét cuối cùng.",
       "wslTranscriptFsCapacity": "Tính năng phát hiện bản ghi WSL tạm thời không khả dụng vì có quá nhiều yêu cầu hệ thống tệp đang chờ. Hãy thử lại ngay hoặc khởi động lại Orca nếu sự cố vẫn tiếp diễn.",
       "wslTranscriptFsProcessFailed": "Tệp bản ghi WSL tạm thời không khả dụng do quá trình trợ giúp hệ thống tệp không thành công ({{detail}}). Hãy thử lại ngay hoặc khởi động lại Orca nếu sự cố vẫn tiếp diễn.",
-      "wslTranscriptFsSlow": "Tệp bản ghi WSL tạm thời không khả dụng vì quá trình truy cập hệ thống tệp mất quá nhiều thời gian. Hãy thử lại ngay hoặc khởi động lại Orca nếu sự cố vẫn tiếp diễn."
+      "wslTranscriptFsSlow": "Tệp bản ghi WSL tạm thời không khả dụng vì quá trình truy cập hệ thống tệp mất quá nhiều thời gian. Hãy thử lại ngay hoặc khởi động lại Orca nếu sự cố vẫn tiếp diễn.",
+      "orcaJournalScannerUnavailable": "Lịch sử cuộc trò chuyện Orca bị bỏ qua vì trình quét của nó không thể bắt đầu.",
+      "orcaJournalScanIncomplete": "Quét lịch sử cuộc trò chuyện Orca chưa hoàn tất: {{detail}}"
     },
     "searchHitSourceHost": "Được tìm thấy trên {{value0}}",
     "sessionAccount": "Tài khoản",
@@ -551,7 +558,10 @@
     "pageRegion": "Trang",
     "signIn": "Đăng nhập",
     "toolsLabel": "Công cụ ứng dụng",
-    "workspaces": "Các không gian làm việc"
+    "workspaces": "Các không gian làm việc",
+    "autoHide": "Tự động ẩn thanh điều hướng",
+    "keepOpen": "Giữ thanh điều hướng mở",
+    "hide": "Ẩn thanh điều hướng"
   },
   "auto": {
     "App": {
@@ -21195,7 +21205,8 @@
   },
   "browserTab": {
     "agentDriving": "Một agent đang sử dụng trang này",
-    "controlledByHost": "Được điều khiển bởi {{host}}"
+    "controlledByHost": "Được điều khiển bởi {{host}}",
+    "pendingPrompt": "Trang đang chờ phản hồi"
   },
   "chats": {
     "delete": {
@@ -21302,7 +21313,10 @@
     "new": "Mới",
     "retry": "Thử lại",
     "search": "Tìm kiếm",
-    "unassigned": "Chưa được chỉ định"
+    "unassigned": "Chưa được chỉ định",
+    "close": "Đóng",
+    "save": "Lưu",
+    "undo": "Hoàn tác"
   },
   "components": {
     "JiraIssueWorkspace": {
@@ -25106,7 +25120,12 @@
       "excludeSummary": "Loại trừ: {{patterns}}",
       "includeSummary": "Bao gồm: {{patterns}}",
       "toggle": "Chuyển đổi chi tiết tìm kiếm"
-    }
+    },
+    "unavailable": "Không có sẵn ở đây",
+    "includePatternTooLong": "Mẫu bao gồm quá dài",
+    "excludePatternTooLong": "Mẫu loại trừ quá dài",
+    "textTooLong": "Văn bản tìm kiếm quá dài",
+    "textTimedOut": "Tìm kiếm hết thời gian"
   },
   "gitGraph": {
     "abortOperation": "Hủy bỏ {{operation}}",
@@ -26036,7 +26055,11 @@
       "error": "Không thể kiểm tra trạng thái. Đang thử lại…",
       "searchable": "{{sessions}} phiên · {{messages}} tin nhắn có thể tìm kiếm",
       "searchableSessions": "{{sessions}} phiên có thể tìm kiếm",
-      "unavailable": "Hiện chưa thể tìm kiếm trên máy tính này."
+      "unavailable": "Hiện chưa thể tìm kiếm trên máy tính này.",
+      "unreadable_one": "{{count}} phiên không thể đọc và sẽ được thử lại.",
+      "unreadable_other": "{{count}} phiên không thể đọc và sẽ được thử lại.",
+      "roots_one": "{{count}} thư mục phiên không thể kiểm tra.",
+      "roots_other": "{{count}} thư mục phiên không thể kiểm tra."
     }
   },
   "sessionSearch": {
@@ -27997,7 +28020,8 @@
     "save": "Lưu giá trị đặt trước",
     "saveFailed": "Không thể lưu giá trị đặt trước. Hãy thử lại.",
     "search": "Tìm giá trị đặt trước…",
-    "updateServerToRemove": "Cập nhật Orca trên máy chủ của dự án này để xóa các thiết lập sẵn."
+    "updateServerToRemove": "Cập nhật Orca trên máy chủ của dự án này để xóa các thiết lập sẵn.",
+    "fullShort": "Đầy đủ"
   },
   "speechModelUpdate": {
     "cancel": "Hủy",
@@ -28124,7 +28148,8 @@
     "jira": {
       "connectionFailed": "Kết nối không thành công",
       "localTokenStorage": "Token của bạn được lưu trữ cục bộ và được mã hóa khi bộ nhớ runtime cục bộ hỗ trợ nó.",
-      "remoteTokenStorage": "Token của bạn được gửi đến runtime từ xa đã chọn và được lưu trữ ở đó bằng mã hóa được hỗ trợ trong runtime."
+      "remoteTokenStorage": "Token của bạn được gửi đến runtime từ xa đã chọn và được lưu trữ ở đó bằng mã hóa được hỗ trợ trong runtime.",
+      "hostTokenStorage": "Mã thông báo này được lưu trên {{host}}."
     },
     "linear": {
       "addAccess": "Thêm truy cập Linear",
@@ -28154,7 +28179,8 @@
       },
       "updateAccess": "Cập nhật quyền truy cập",
       "updateWorkspaceAccess": "Cập nhật quyền truy cập Linear cho {{workspace}}",
-      "workspaceApiKeyHint": "Dán khóa API cá nhân cho {{workspace}}. Nếu không gian làm việc này đã được kết nối, Orca sẽ thay thế khóa được lưu trữ của nó."
+      "workspaceApiKeyHint": "Dán khóa API cá nhân cho {{workspace}}. Nếu không gian làm việc này đã được kết nối, Orca sẽ thay thế khóa được lưu trữ của nó.",
+      "hostKeyStorage": "Khóa này được lưu trên {{host}}."
     }
   },
   "terminal": {
@@ -28252,6 +28278,12 @@
       "lighterText": "Chữ terminal mảnh hơn",
       "okay": "Được rồi",
       "title": "Văn bản terminal trên Windows giờ đây nhẹ hơn"
+    },
+    "attentionDeprecated": {
+      "badge": "Thử nghiệm",
+      "title": "Cảnh báo terminal không được dùng nữa",
+      "body": "Cảnh báo tab và thông báo vẫn hoạt động.",
+      "gotIt": "Đã hiểu"
     }
   },
   "tray": {
@@ -28310,7 +28342,8 @@
       "teamUpdatePolicy": "Nhóm của bạn quản lý việc cập nhật Orca.",
       "unknownReleaseChannel": "Kênh phát hành không xác định \"{{channel}}\".",
       "unsignedDevChannel": "{{channel}} chưa được ký và bản dựng đã ký này chỉ cài đặt các bản cập nhật có chữ ký của nhà xuất bản Orca. Tải xuống trình cài đặt từ trang phát hành và chạy nó một lần - các bản cập nhật hoạt động bình thường từ đó, bao gồm cả việc quay lại Ổn định.",
-      "updateServerUnreachable": "Không thể truy cập máy chủ cập nhật. Hãy thử lại sau vài phút. Các bản dựng"
+      "updateServerUnreachable": "Không thể truy cập máy chủ cập nhật. Hãy thử lại sau vài phút. Các bản dựng",
+      "daemonProtocolDowngrade": "Bản dựng này có thể chạy một dịch vụ terminal cũ hơn bản sao Orca của bạn, vì vậy việc cài đặt nó ở đây có thể ngắt kết nối các terminal và cuộc trò chuyện đang mở của bạn. Để dùng nó comunque, hãy đóng các terminal và cuộc trò chuyện, thoát Orca, và cài đặt thủ công từ trang phát hành của nó."
     },
     "installBlock": {
       "browserLabel": "Trình duyệt nền",
@@ -28497,7 +28530,10 @@
       "linked": "Đã liên kết",
       "linkedAndScannedCount_one": "{{size}} trong worktree được liên kết · {{count}} không gian làm việc",
       "linkedAndScannedCount_other": "{{size}} trong các worktree được liên kết · {{count}} không gian làm việc",
-      "linkedAndUnavailable": "{{value0}} trong worktree được liên kết · {{value1}} không khả dụng"
+      "linkedAndUnavailable": "{{value0}} trong worktree được liên kết · {{value1}} không khả dụng",
+      "rescan": "Quét lại",
+      "notScanned": "Chưa quét",
+      "scanFailed": "Quét thất bại"
     },
     "delete": {
       "main": "Worktree chính được bảo vệ.",
@@ -28615,7 +28651,9 @@
       "loadingHint": "Đang tải {{value0}}…"
     },
     "tasksHeader": "Nhiệm vụ",
-    "websiteBadge": "Trang web"
+    "websiteBadge": "Trang web",
+    "noMatches": "Không có kết quả khớp",
+    "loadingResults": "Đang tải kết quả tìm kiếm"
   },
   "wslDistroHold": {
     "terminalStopped": "Bản phân phối WSL {{distro}} đã bị dừng nên Orca không khởi động terminal này. Bắt đầu phân phối, sau đó thử lại.",
@@ -28639,7 +28677,9 @@
     "label": "Git",
     "lineEndings": "Đồng thời đặt core.autocrlf trong kho lưu trữ này, do đó, git trong terminal WSL sẽ ngừng hiển thị mọi tệp khi đã thay đổi.",
     "review": "Không có gì thay đổi trong Orca đối với dự án này: các tab, terminal, cuộc trò chuyện và không gian làm việc của nó vẫn giữ nguyên như cũ. Chạy terminal tiếp tục đi.",
-    "useWindowsGit": "Sử dụng Git cho Windows"
+    "useWindowsGit": "Sử dụng Git cho Windows",
+    "legacyDescription": "Orca chạy Git cho dự án này trên Windows, ngoại trừ các lệnh không gian làm việc chạy trong {{distro}}. Hãy chọn một Git cho tất cả; terminal và agent vẫn ở trong {{distro}}.",
+    "useWslGit": "Dùng Git WSL"
   },
   "wslDriveUnc": {
     "blocker": {
@@ -28887,6 +28927,32 @@
       "needAttention_other": "{{count}} cần chú ý",
       "busy": "Bận",
       "busyOn": "Bận: {{names}}"
+    }
+  },
+  "newWorkspace": {
+    "memberBaseBranches": {
+      "title": "Nhánh cơ sở của thành viên ({{count}})",
+      "overrideCount": "{{count}} đã ghi đè",
+      "usingDefaults": "Mặc định của dự án",
+      "memberInputAria": "Nhánh cơ sở cho {{name}}"
+    }
+  },
+  "workspaceCleanup": {
+    "removal": {
+      "gitUnconfirmed": "Không thể kiểm tra với Git, nên dọn dẹp không hoàn thành",
+      "replacementCheckoutKept": "Một bản sao kiểm tra mới đang sử dụng thư mục này, nên nó đã được giữ lại"
+    }
+  },
+  "orchestration": {
+    "progressNote": {
+      "earlierSuffix": "(ghi chú trước đó)",
+      "fromSuffix": "(ghi chú từ {{clock}})"
+    }
+  },
+  "files": {
+    "changedFile": {
+      "openInOrcaBrowserToSide": "Mở trong Trình duyệt Orca ở Bên cạnh",
+      "openMarkdownPreviewToSide": "Mở Xem trước Markdown ở Bên cạnh"
     }
   }
 }
