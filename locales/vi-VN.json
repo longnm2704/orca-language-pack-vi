@@ -21585,6 +21585,11 @@
           "bodyWithoutShortcut": "Nhấp vào nút này hoặc {{modifier}}-nhấp vào bất kỳ tiêu đề dự án nào.",
           "title": "Thu gọn tất cả dự án cùng một lúc"
         }
+      },
+      "clientHostedBrowser": {
+        "intro": {
+          "teammateBody": "Tab trình duyệt từ xa hiện được hiển thị trên thiết bị này. Trang localhost đi qua máy chủ dùng chung; các trang khác tải từ mạng của bạn."
+        }
       }
     },
     "crash": {
@@ -23821,7 +23826,9 @@
           "label": "Giao diện chat",
           "noneDetected": "Không có agent nào được phát hiện của bạn hoạt động trong Giao diện người dùng trò chuyện.",
           "recommended": "Khuyến khích",
-          "terminalFallback": "Các agent không hỗ trợ trò chuyện sẽ chuyển sang terminal."
+          "terminalFallback": "Các agent không hỗ trợ trò chuyện sẽ chuyển sang terminal.",
+          "shortLabel": "Cuộc trò chuyện",
+          "shortDescription": "Tin nhắn và diff được hiển thị"
         },
         "preview": {
           "agentMessage": "Giờ đây, các yêu cầu không thành công sẽ được thử lại tối đa 3 lần.",
@@ -23831,7 +23838,8 @@
         "switchNote": "Không phải là lựa chọn lâu dài. Chuyển đổi bất kỳ lúc nào trong <em>Cài đặt → Giao diện người dùng trò chuyện</em>.",
         "terminal": {
           "description": "CLI riêng của mỗi agent, chính xác như khi họ vận chuyển. Hoạt động với mọi agent CLI.",
-          "label": "Terminal"
+          "label": "Terminal",
+          "shortDescription": "CLI riêng của mỗi agent"
         }
       },
       "flow": {
@@ -24482,7 +24490,9 @@
         "SortableTabContextMenu": {
           "allowAutoClose": "Cho phép tự động đóng",
           "switchToChatView": "Tiếp tục trong cuộc trò chuyện",
-          "switchToTerminalView": "Tiếp tục trong terminal"
+          "switchToTerminalView": "Tiếp tục trong terminal",
+          "scrollColorsLeft": "Cuộn màu sang trái",
+          "scrollColorsRight": "Cuộn màu sang phải"
         },
         "bulkClose": {
           "confirm": "Đóng các tab",
@@ -24551,7 +24561,8 @@
       "markdownCreateFailed": "Không tạo được tệp đánh dấu không có tiêu đề.",
       "markdownOpenFailed": "Không thể mở tệp markdown.",
       "missingBaseBranchHelp": "Tạo một commit ban đầu (ví dụ trên main) hoặc chọn một nhánh hiện có trong Tạo từ, rồi thử lại.",
-      "worktreeCreateFailed": "Không thể tạo worktree."
+      "worktreeCreateFailed": "Không thể tạo worktree.",
+      "undoCreateKeptContent": "'{{name}}' có nội dung được thêm sau khi được tạo, nên Hoàn tác đã giữ nó."
     },
     "ui": {
       "dialog": {
@@ -24755,7 +24766,11 @@
           },
           "ignoredFilesBlocker": "Tệp cục bộ bị bỏ qua",
           "ignoredFilesNamed": "Tệp bị bỏ qua: {{value0}}",
-          "ignoredFilesUnchecked": "Chưa kiểm tra đầy đủ các tệp bị bỏ qua"
+          "ignoredFilesUnchecked": "Chưa kiểm tra đầy đủ các tệp bị bỏ qua",
+          "botWorkActiveBlocker": "Công việc của bot đang hoạt động",
+          "botWorkspaceSharedBlocker": "Cần cho một bot",
+          "botStorageUnverifiedBlocker": "Trạng thái bot chưa được xác thực",
+          "openPrBlocker": "Pull request đang mở"
         },
         "deleting": {
           "progress": "Đã xóa {{done}}/{{total}}",
@@ -24805,7 +24820,9 @@
           "dismiss": "Miễn nhiệm",
           "progress": "{{done}}/{{total}}",
           "show": "Trình diễn",
-          "title": "Đang xóa không gian làm việc"
+          "title": "Đang xóa không gian làm việc",
+          "minimize": "Thu nhỏ",
+          "restoreAria": "Đang xóa không gian làm việc {{done}}/{{total}}"
         },
         "scan": {
           "fallbackRepository": "một kho mã nguồn",
@@ -24818,7 +24835,9 @@
           "progress": "Quét không gian làm việc ({{value0}}/{{value1}})",
           "readyCount_one": "{{count}}. Đã tìm thấy",
           "readyCount_other": "{{count}} không gian làm việc.",
-          "singleError": "Không thể kiểm tra {{value0}}: {{value1}}. Một số không gian làm việc có thể bị thiếu. Hãy làm mới để thử lại."
+          "singleError": "Không thể kiểm tra {{value0}}: {{value1}}. Một số không gian làm việc có thể bị thiếu. Hãy làm mới để thử lại.",
+          "pairedServerDisconnected": "Máy chủ Orca đã ghép đã bị ngắt kết nối.",
+          "pairedScanStreamClosed": "Luồng quét dọn dẹp không gian làm việc đã đóng"
         },
         "selectAll": {
           "all": "Chọn tất cả {{count}}",
@@ -24842,6 +24861,19 @@
     },
     "wslHostMark": {
       "runsOn": "Chạy trên WSL: {{distro}} (Linux)"
+    },
+    "integrations": {
+      "linear": {
+        "disconnectFailed": "Không thể ngắt kết nối Linear.",
+        "updateHostToChange": "Cập nhật Orca trên {{host}} để thay đổi quyền truy cập Linear từ đây.",
+        "hostUnreachable": "Không thể đọc quyền truy cập Linear từ {{host}}. Không có gì từ máy tính này được hiển thị thay thế."
+      },
+      "jira": {
+        "disconnectFailed": "Không thể ngắt kết nối Jira.",
+        "updateHostToChange": "Cập nhật Orca trên {{host}} để thay đổi quyền truy cập Jira từ đây.",
+        "hostUnreachable": "Không thể đọc quyền truy cập Jira từ {{host}}. Không có gì từ máy tính này được hiển thị thay thế."
+      },
+      "statusUnavailable": "Không có sẵn"
     }
   },
   "crashReport": {
