@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.0 — 2026-12-09
+
+- Update translation baseline and minimum supported Orca version to 1.4.300.
+- Add 379 new translations for Orca 1.4.300 features: browser data import, WSL host move/repair, Discord bot roles and connections, workspace cleanup rules, native chat agent switching and usage limits, bot project context panel, and various UI improvements.
+
 ## 1.1.4 — 2026-12-07
 
 - Redesign the marketplace cover and the plugin icon.

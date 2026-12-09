@@ -1,6 +1,6 @@
 {
-  "version": "1.4.295",
-  "source": "stablyai/orca@v1.4.295 src/renderer/src/i18n/locales/en.json",
+  "version": "1.4.300",
+  "source": "stablyai/orca@main src/renderer/src/i18n/locales/en.json",
   "entries": {
     "queueBatch.changed": {
       "text": "The queue changed. Check the latest messages and try again."
@@ -383,62 +383,8 @@
     "sidebar.wslMoved.hiddenToast": {
       "text": "{{name}} hidden from this list"
     },
-    "sidebar.wslMoved.hiddenToastDescription": {
-      "text": "“Use on this computer again” stays in its menu under the {{distro}} host."
-    },
-    "sidebar.wslMoved.useHere": {
-      "text": "Use on this computer again"
-    },
-    "sidebar.wslMoved.useHereTitle": {
-      "text": "Use {{name}} on this computer again?"
-    },
-    "sidebar.wslMoved.useHereDescription": {
-      "text": "Orca will open this project here as it was before the move. Your code is not affected: it never moved. Changes made on the {{distro}} host since the move, such as new tabs and chats, stay on the host and do not come back. Projects moved with it come back too. The project also stays on the {{distro}} host until you remove it there. This window reloads."
-    },
-    "sidebar.wslMoved.useHereConfirm": {
-      "text": "Use on this computer"
-    },
-    "sidebar.wslMoved.useHereSuperseded": {
-      "text": "A later move to the {{distro}} host includes this project. Bring that one back first."
-    },
-    "sidebar.wslMoved.useHereRefusedTitle": {
-      "text": "Can't use {{name}} here yet"
-    },
-    "sidebar.wslMoved.useHereRefusedOk": {
-      "text": "OK"
-    },
-    "sidebar.wslMoved.useHereSupersededBy": {
-      "text": "{{names}} moved to the {{distro}} host after this project. Use those on this computer again first, then this project."
-    },
-    "sidebar.wslMoved.useHereMoveRunning": {
-      "text": "A move to the {{distro}} host is still running. Try again once it ends."
-    },
-    "sidebar.wslMoved.useHereHostKeptForPeers": {
-      "text": "{{project}} moved to the {{distro}} host, which is still running for another Orca. Re-add the host to use it here again."
-    },
-    "sidebar.wslMoved.useHereHostUnreachable": {
-      "text": "The {{distro}} host isn't answering, so Orca can't stop its copy of this project, and its agents may still be running there. Connect the host in Settings, or remove it, then try again."
-    },
-    "sidebar.wslMoved.useHereHostStillRunning": {
-      "text": "The {{distro}} host's copy of this project is still running terminals, so its agents could run twice. Wait a moment, then try again."
-    },
-    "sidebar.wslMoved.useHereHostTerminalsAsleep": {
-      "text": "Its terminals on the {{distro}} host were put to sleep. Open the project to resume them."
-    },
-    "sidebar.wslMoved.useHereFailed": {
-      "text": "Could not bring this project back to this computer."
-    },
-    "sidebar.wslMoved.useHereHostRemovalPending": {
-      "text": "The {{distro}} host is still being removed, so Orca leaves it alone. Finish removing it in Settings, then try again."
-    },
-    "sidebar.wslMoved.useHereHostAutomations": {
-      "text": "Orca couldn't turn off this project's automations on the {{distro}} host, so they could run twice. Connect the host in Settings, then try again."
-    },
-    "sidebar.wslMoved.useHereUnsavedTitle": {
-      "text": "Save your files first"
-    },
-    "sidebar.wslMoved.useHereUnsavedDescription": {
-      "text": "Bringing {{name}} back reloads this window. Save or close these files first: {{files}}"
+    "sidebar.wslMoved.hiddenToastStillOnHost": {
+      "text": "It stays listed under the {{distro}} host."
     },
     "sidebar.wslMoved.automationRunsOnHost": {
       "text": "Runs on the {{distro}} host"
@@ -905,9 +851,6 @@
     "browser.googleCookieClear.unavailable": {
       "text": "Unavailable for this profile on the selected host."
     },
-    "browser.googleCookieClear.explanation": {
-      "text": "Google ties its sign-ins to the browser they were made in, so Orca doesn't import Google cookies from other browsers. If Google is stuck on the wrong account or keeps signing you out, clear Google cookies from the active profile, then sign in to Google again in Orca. Other sites stay signed in."
-    },
     "browser.googleCookieClear.action": {
       "text": "Clear Google cookies…"
     },
@@ -937,6 +880,9 @@
     },
     "browser.googleCookieClear.fe3f6e1721": {
       "text": "Google cookies"
+    },
+    "browser.googleCookieClear.explanationUpdated": {
+      "text": "Orca imports Google session cookies and skips device-bound integrity cookies. If Google is stuck on the wrong account or keeps signing you out, clear Google cookies from the active profile, then sign in again. Other sites stay signed in."
     },
     "browser.guestRecovery.failed": {
       "text": "The browser page stopped unexpectedly. Retry to restore it."
@@ -1190,6 +1136,9 @@
     "browser.newTab.undo": {
       "text": "Undo"
     },
+    "browser.newTab.checks.canceled": {
+      "text": "Checks canceled"
+    },
     "browser.newTab.checks.failing": {
       "text": "Checks failing"
     },
@@ -1282,6 +1231,9 @@
     },
     "browser.history.yesterday": {
       "text": "Yesterday"
+    },
+    "browser.history.showMore": {
+      "text": "Show more ({{count}} remaining)"
     },
     "browser.viewport.mobile-s": {
       "text": "Mobile S — 320 × 568"
@@ -1777,6 +1729,120 @@
     },
     "browser.annotateTray.elementCount": {
       "text": "{{count}} elements"
+    },
+    "browser.import.unavailableInWeb": {
+      "text": "Browser data import is unavailable in the web client."
+    },
+    "browser.import.menuItem": {
+      "text": "Import browser data…"
+    },
+    "browser.import.fileImported": {
+      "text": "Imported {{count}} cookies from file."
+    },
+    "browser.import.category.passwords": {
+      "text": "Saved passwords"
+    },
+    "browser.import.category.cookies": {
+      "text": "Cookies"
+    },
+    "browser.import.category.history": {
+      "text": "Browsing history"
+    },
+    "browser.import.category.extensions": {
+      "text": "Extensions"
+    },
+    "browser.import.completeTitle": {
+      "text": "Import complete"
+    },
+    "browser.import.retry": {
+      "text": "Retry"
+    },
+    "browser.import.done": {
+      "text": "Done"
+    },
+    "browser.import.title": {
+      "text": "Import from your browser"
+    },
+    "browser.import.subtitle": {
+      "text": "Choose data to bring over to the built-in browser"
+    },
+    "browser.import.fromLabel": {
+      "text": "From"
+    },
+    "browser.import.closeBrowserHint": {
+      "text": "Close {{browser}} completely before importing"
+    },
+    "browser.import.sshDestinationHint": {
+      "text": "Cookies import into {{host}}; passwords, history, and extensions save on this device."
+    },
+    "browser.import.noBrowsers": {
+      "text": "No supported browsers found on this device."
+    },
+    "browser.import.detectingBrowsers": {
+      "text": "Looking for installed browsers…"
+    },
+    "browser.import.chromiumOnly": {
+      "text": "Chromium browsers only"
+    },
+    "browser.import.fromFile": {
+      "text": "Cookie file…"
+    },
+    "browser.import.cancel": {
+      "text": "Cancel"
+    },
+    "browser.import.importing": {
+      "text": "Importing…"
+    },
+    "browser.import.submit": {
+      "text": "Import"
+    },
+    "browser.import.result.passwordsCount": {
+      "text": "{{count}} passwords added"
+    },
+    "browser.import.result.cookiesCount": {
+      "text": "{{count}} cookies imported"
+    },
+    "browser.import.result.historyCount": {
+      "text": "{{count}} pages imported"
+    },
+    "browser.import.result.extensionsCount": {
+      "text": "{{count}} installed"
+    },
+    "browser.import.result.extensionsAlready": {
+      "text": "{{count}} already installed"
+    },
+    "browser.import.cookieWarning.undecryptable": {
+      "text": "{{count}} cookies couldn't be decrypted. Try closing the browser or importing a cookie file."
+    },
+    "browser.import.cookieWarning.partitionSkipped": {
+      "text": "{{count}} cookies had unreadable site partitions."
+    },
+    "browser.import.cookieWarning.writeRejected": {
+      "text": "{{count}} cookies couldn't be written to the session."
+    },
+    "browser.import.actionShort": {
+      "text": "Import"
+    },
+    "browser.import.completeSubtitle": {
+      "text": "Summary for {{browser}}"
+    },
+    "browser.import.completeSubtitleGeneric": {
+      "text": "Review the import results below"
+    },
+    "browser.import.remoteCookiesOnlyHint": {
+      "text": "Cookies import into {{host}}. Passwords, history, and extensions apply to local profiles only."
+    },
+    "browser.import.localProfilesOnly": {
+      "text": "Local profiles only"
+    },
+    "browser.import.status.success": {
+      "text": "Imported"
+    },
+    "browser.import.status.warning": {
+      "text": "Imported with warnings"
+    },
+    "browser.import.status.error": {
+      "text": "Failed"
     },
     "editor.richMarkdown.tooLarge": {
       "text": "File is larger than the {{limit}} rich editing limit. Showing source mode instead."
@@ -2750,6 +2816,9 @@
     "settings.browser.passwords.httpSuffix": {
       "text": " · http"
     },
+    "settings.browser.passwords.importFromBrowser": {
+      "text": "From another browser…"
+    },
     "settings.browser.memorySaver.unviewedForLabel": {
       "text": "Unviewed for"
     },
@@ -3046,6 +3115,9 @@
     },
     "settings.agents.undetectedCommandHint": {
       "text": "If the {{agent}} CLI is installed outside PATH, enter the full path to its executable on this host."
+    },
+    "settings.agents.chatCommandTerminalOnly": {
+      "text": "The Command setting only applies when {{agent}} opens in the CLI. Chats launch {{agent}} with {{command}}."
     },
     "settings.agents.agentActions": {
       "text": "{{agent}} actions"
@@ -3875,8 +3947,41 @@
     "settings.bots.slackConnected": {
       "text": "Connected"
     },
-    "settings.bots.permissionSameAsChatsDescription": {
-      "text": "Starts like any new chat, from your chat permission setting."
+    "settings.bots.permissionDefaultShort": {
+      "text": "Default"
+    },
+    "settings.bots.permissionDefaultTooltip": {
+      "text": "From Settings → Agents"
+    },
+    "settings.bots.permissionDefaultTooltipOnHost": {
+      "text": "From Settings → Agents on {{host}}"
+    },
+    "settings.bots.permissionDefaultTooltipFallback": {
+      "text": "From Settings → Agents. {{agent}} has no {{configured}}, so it starts in {{mode}}."
+    },
+    "settings.bots.permissionDefaultTooltipFallbackOnHost": {
+      "text": "From Settings → Agents on {{host}}. {{agent}} has no {{configured}}, so it starts in {{mode}}."
+    },
+    "settings.bots.permissionOwnDescription": {
+      "text": "Uses {{agent}}’s own permission settings"
+    },
+    "settings.bots.permissionPinned": {
+      "text": "{{name}} always starts in {{mode}}"
+    },
+    "settings.bots.permissionReset": {
+      "text": "Reset to default"
+    },
+    "settings.bots.permissionHostOffline": {
+      "text": "{{host}} offline"
+    },
+    "settings.bots.permissionUnknown": {
+      "text": "Unknown"
+    },
+    "settings.bots.permissionHostUnreadable": {
+      "text": "Default: can’t read {{host}} right now · From {{link}}"
+    },
+    "settings.bots.permissionHostUnreadableOnHost": {
+      "text": "Default: can’t read {{host}} right now · From {{link}} on {{host}}"
     },
     "settings.bots.enable": {
       "text": "Enable bots"
@@ -4138,6 +4243,9 @@
     },
     "settings.bots.tools.hostMcpOffForAgent": {
       "text": "All host servers are off for {{agent}}"
+    },
+    "settings.bots.tools.hostMcpHostDefault": {
+      "text": "Uses this host’s MCP server workspace settings"
     },
     "settings.bots.tools.hostMcpWorkspaceOnly": {
       "text": "Host servers are limited to specific workspaces"
@@ -4465,6 +4573,21 @@
     },
     "settings.bots.askRemoveAccessDescription": {
       "text": "Confirm before someone you shared a bot with loses access."
+    },
+    "settings.bots.discordStatus.checking": {
+      "text": "Checking"
+    },
+    "settings.bots.discordStatus.unknown": {
+      "text": "Can’t check"
+    },
+    "settings.bots.discordStatus.linkDiscord": {
+      "text": "Link Discord"
+    },
+    "settings.bots.discordStatus.notInstalled": {
+      "text": "Not installed"
+    },
+    "settings.bots.noDiscordBots": {
+      "text": "No bots on Discord yet"
     },
     "settings.windowMaterial.description": {
       "text": "What shows behind translucent terminals. Requires restart."
@@ -4879,6 +5002,18 @@
     },
     "settings.notifications.perfNotices.search.memory": {
       "text": "memory"
+    },
+    "settings.notifications.perfNotices.search.chat": {
+      "text": "chat"
+    },
+    "settings.notifications.perfNotices.search.history": {
+      "text": "history"
+    },
+    "settings.notifications.perfNotices.orcaChatHistory.label": {
+      "text": "Large chat history"
+    },
+    "settings.notifications.perfNotices.orcaChatHistory.description": {
+      "text": "Suggest deleting Orca chats with their workspace when chat history grows large."
     },
     "settings.automaticUpdates.saveFailed": {
       "text": "Could not save automatic updates."
@@ -5621,17 +5756,8 @@
     "settings.projects.scripts": {
       "text": "Scripts"
     },
-    "settings.projects.addToAnotherHost": {
-      "text": "Add to another host…"
-    },
-    "settings.projects.checkouts": {
-      "text": "Checkouts"
-    },
-    "settings.projects.cancelHostSetup": {
-      "text": "Cancel host setup"
-    },
-    "settings.projects.removeCheckout": {
-      "text": "Remove checkout {{path}}"
+    "settings.projects.overviewDescription": {
+      "text": "Choose a project to configure its repositories, secrets, hooks, and workspace defaults."
     },
     "settings.project.header.repoCount_one": {
       "text": "{{count}} repository"
@@ -6794,9 +6920,6 @@
     "auto.store.slices.worktrees.localBaseRefRefreshTurnOffFailed": {
       "text": "Could not turn off {{value0}}"
     },
-    "auto.store.slices.worktrees.0216895fb5": {
-      "text": "Failed to delete branch"
-    },
     "auto.store.slices.worktrees.c6cf133786": {
       "text": "This workspace is no longer available."
     },
@@ -7303,9 +7426,6 @@
     },
     "auto.lib.fix.checks.agent.launch.4c7f783a7a": {
       "text": "Saved checks agent is not available on this workspace host."
-    },
-    "auto.lib.floating.workspace.tab.creation.f3785eddc2": {
-      "text": "New Browser Tab"
     },
     "auto.lib.floating.workspace.availability.desktopOnly": {
       "text": "Only in the desktop app."
@@ -8065,6 +8185,21 @@
     },
     "auto.lib.executionHostFacts.hostUnresolvedWithheld": {
       "text": "Orca cannot tell which host owns this workspace yet."
+    },
+    "auto.lib.executionHostFacts.relayedWslHostMachine": {
+      "text": "the computer it runs on"
+    },
+    "auto.lib.executionHostFacts.relayedWslHostMachineOffline": {
+      "text": "Orca on {{machine}} isn’t connected. Reconnect to it, then try again."
+    },
+    "auto.lib.executionHostFacts.relayedWslHostNeedsUpdate": {
+      "text": "Update Orca in this WSL host on {{machine}} to launch agents on it from here."
+    },
+    "auto.lib.executionHostFacts.relayedWslHostStopped": {
+      "text": "This WSL host is stopped. Start it in Orca on {{machine}}, then try again."
+    },
+    "auto.lib.executionHostFacts.relayedWslHostUnreachable": {
+      "text": "{{machine}} can’t reach this WSL host right now. If it’s stopped, start it in Orca on {{machine}}, then try again."
     },
     "auto.lib.fileOwnerRuntimeTarget.unresolved": {
       "text": "Couldn't verify which host owns this file. Reopen the file and try again."
@@ -11888,9 +12023,6 @@
     "auto.components.Terminal.5c1d2a32bb": {
       "text": "Loading editor..."
     },
-    "auto.components.Terminal.f0600556b3": {
-      "text": "Failed to create untitled markdown file."
-    },
     "auto.components.Terminal.37da0d736f": {
       "text": "New Browser Tab"
     },
@@ -13166,9 +13298,6 @@
     "auto.components.workspace.cleanup.WorkspaceCleanupDialog.7eee951968": {
       "text": "Scanning workspaces"
     },
-    "auto.components.workspace.cleanup.WorkspaceCleanupDialog.191f0bc98e": {
-      "text": "Close"
-    },
     "auto.components.workspace.cleanup.WorkspaceCleanupDialog.7f451a3e2c": {
       "text": "Could not ignore cleanup suggestion"
     },
@@ -13633,6 +13762,9 @@
     },
     "auto.components.terminal.pane.TerminalErrorToast.copyErrorDetails": {
       "text": "Copy error details"
+    },
+    "auto.components.terminal.pane.TerminalErrorToast.wslBridgeDistroMissing": {
+      "text": "This project's files are in that distro. If you removed it, reinstall or import it, or remove the project from Orca."
     },
     "auto.components.terminal.pane.TerminalProcessExitOverlay.capacityTitle": {
       "text": "Git Bash console limit reached"
@@ -14173,6 +14305,9 @@
     },
     "auto.components.tab.bar.QuickLaunchButton.terminalListFailed": {
       "text": "Couldn’t list terminal agents for this workspace"
+    },
+    "auto.components.tab.bar.QuickLaunchButton.hostChecking": {
+      "text": "Checking this host…"
     },
     "auto.components.tab.bar.QuickLaunchButton.chatNotInstalled": {
       "text": "Not installed"
@@ -14916,13 +15051,13 @@
       "text": "Retry"
     },
     "auto.components.status.bar.StatusBar.retryResetTooltip": {
-      "text": "Reset didn't finish. Retry won't use a second credit"
+      "text": "Reset didn't finish. Retry won't use a second reset"
     },
     "auto.components.status.bar.StatusBar.useResetTooltip_one": {
-      "text": "Uses 1 of {{count}} reset credit"
+      "text": "Uses 1 of {{count}} reset"
     },
     "auto.components.status.bar.StatusBar.useResetTooltip_other": {
-      "text": "Uses 1 of {{count}} reset credits"
+      "text": "Uses 1 of {{count}} resets"
     },
     "auto.components.status.bar.StatusBar.972a1ff497": {
       "text": "Reset Codex limit?"
@@ -14975,6 +15110,12 @@
     "auto.components.status.bar.StatusBar.zcodeUsageMenu": {
       "text": "ZCode Usage"
     },
+    "auto.components.status.bar.StatusBar.rateLimitResetsUnsupportedAntigravity_one": {
+      "text": "{{count}} reset available · claim in Antigravity"
+    },
+    "auto.components.status.bar.StatusBar.rateLimitResetsUnsupportedAntigravity_other": {
+      "text": "{{count}} resets available · claim in Antigravity"
+    },
     "auto.components.status.bar.StatusBar.rateLimitResetsUnsupportedWsl_one": {
       "text": "{{count}} reset available · not in WSL yet"
     },
@@ -14982,31 +15123,16 @@
       "text": "{{count}} resets available · not in WSL yet"
     },
     "auto.components.status.bar.StatusBar.rateLimitResetsAvailable_one": {
-      "text": "{{count}} rate-limit reset available"
+      "text": "{{count}} reset available"
     },
     "auto.components.status.bar.StatusBar.rateLimitResetsAvailable_other": {
-      "text": "{{count}} rate-limit resets available"
+      "text": "{{count}} resets available"
     },
     "auto.components.status.bar.StatusBar.resetClaudeLimitTitle": {
       "text": "Reset Claude limit?"
     },
-    "auto.components.status.bar.StatusBar.claudeRetryResetTooltip": {
-      "text": "Reset didn't finish. Retry uses the same request"
-    },
     "auto.components.status.bar.StatusBar.claudeUseSingleKindTooltip": {
       "text": "Uses 1 of {{count}} {{kind}}"
-    },
-    "auto.components.status.bar.StatusBar.claudeUseMultiKindTooltip_one": {
-      "text": "Uses 1 of {{count}} limit reset"
-    },
-    "auto.components.status.bar.StatusBar.claudeUseMultiKindTooltip_other": {
-      "text": "Uses 1 of {{count}} limit resets"
-    },
-    "auto.components.status.bar.StatusBar.claudeLimitResetsAvailable_one": {
-      "text": "{{count}} limit reset available"
-    },
-    "auto.components.status.bar.StatusBar.claudeLimitResetsAvailable_other": {
-      "text": "{{count}} limit resets available"
     },
     "auto.components.status.bar.StatusBar.claudeResetKindSessionTitle": {
       "text": "5-hour reset"
@@ -15106,6 +15232,30 @@
     },
     "auto.components.status.bar.StatusBar.copilotUsageMenu": {
       "text": "Copilot Usage"
+    },
+    "auto.components.status.bar.StatusBar.resetMinuteSuffix": {
+      "text": "m"
+    },
+    "auto.components.status.bar.StatusBar.resetHourSuffix": {
+      "text": "h"
+    },
+    "auto.components.status.bar.StatusBar.resetDaySuffix": {
+      "text": "d"
+    },
+    "auto.components.status.bar.StatusBar.claudeRetryResetTooltip": {
+      "text": "Reset didn't finish. Retry won't use a second reset"
+    },
+    "auto.components.status.bar.StatusBar.claudeUseMultiKindTooltip_one": {
+      "text": "Uses 1 of {{count}} reset"
+    },
+    "auto.components.status.bar.StatusBar.claudeUseMultiKindTooltip_other": {
+      "text": "Uses 1 of {{count}} resets"
+    },
+    "auto.components.status.bar.StatusBar.claudeLimitResetsAvailable_one": {
+      "text": "{{count}} reset available"
+    },
+    "auto.components.status.bar.StatusBar.claudeLimitResetsAvailable_other": {
+      "text": "{{count}} resets available"
     },
     "auto.components.status.bar.StatusBarUsageEmptyCta.828c764a79": {
       "text": "Connect an account"
@@ -15629,17 +15779,17 @@
     "auto.components.status.bar.tooltip.notYetUpdated": {
       "text": "Not yet updated"
     },
-    "auto.components.status.bar.tooltip.rateLimitResetsAvailable_one": {
-      "text": "{{count}} rate-limit reset available"
-    },
-    "auto.components.status.bar.tooltip.rateLimitResetsAvailable_other": {
-      "text": "{{count}} rate-limit resets available"
-    },
     "auto.components.status.bar.tooltip.unsupportedOwner": {
       "text": "Usage unavailable for {{server}}"
     },
     "auto.components.status.bar.tooltip.deepseek.expired.apiKey": {
       "text": "DeepSeek API key was rejected. Replace it in Settings."
+    },
+    "auto.components.status.bar.tooltip.rateLimitResetsAvailable_one": {
+      "text": "{{count}} reset available"
+    },
+    "auto.components.status.bar.tooltip.rateLimitResetsAvailable_other": {
+      "text": "{{count}} resets available"
     },
     "auto.components.status.bar.SshTargetStatusRow.sshHost": {
       "text": "SSH Host"
@@ -20792,17 +20942,8 @@
     "auto.components.sidebar.preserved.branch.batch.toast.43d9395605": {
       "text": "{{value0}} deleted, {{value1}} not deleted"
     },
-    "auto.components.sidebar.preserved.branch.batch.toast.d42f1f14e0_one": {
-      "text": "Retry {{count}} Branch"
-    },
-    "auto.components.sidebar.preserved.branch.batch.toast.d42f1f14e0_other": {
-      "text": "Retry {{count}} Branches"
-    },
     "auto.components.sidebar.preserved.branch.batch.toast.cea24c2b7d": {
       "text": "{{count}} workspaces removed"
-    },
-    "auto.components.sidebar.preserved.branch.batch.toast.d42f1f14e0": {
-      "text": "Retry {{count}} Branches"
     },
     "auto.components.sidebar.preserved.branch.batch.toast.branchesToReview_one": {
       "text": "{{count}} branch to review"
@@ -21460,12 +21601,6 @@
     },
     "auto.components.settings.AccountsPane.0c64dc2a64": {
       "text": "Gemini CLI (legacy)"
-    },
-    "auto.components.settings.AccountsPane.db209ee572": {
-      "text": "Remove"
-    },
-    "auto.components.settings.AccountsPane.8a0f870153": {
-      "text": "Re-authenticate"
     },
     "auto.components.settings.AccountsPane.3d245ef7d9": {
       "text": "Codex reported this sign-in is out of date"
@@ -22280,24 +22415,6 @@
     "auto.components.settings.BrowserProfileRow.c29648fe5b": {
       "text": "Active"
     },
-    "auto.components.settings.BrowserProfileRow.b4c167764d": {
-      "text": "Imported {{value0}} cookies from file into {{value1}}."
-    },
-    "auto.components.settings.BrowserProfileRow.a3f8c2d1e0b4": {
-      "text": "Imported {{value0}} cookies from {{value1}} ({{value2}}) into {{value3}}."
-    },
-    "auto.components.settings.BrowserProfileRow.b4e9d3f2a1c5": {
-      "text": "Imported {{value0}} cookies from {{value1}} into {{value2}}."
-    },
-    "auto.components.settings.BrowserProfileRow.c5a273a809": {
-      "text": "From {{value0}}"
-    },
-    "auto.components.settings.BrowserProfileRow.80bffd32bf": {
-      "text": "Import cookies"
-    },
-    "auto.components.settings.BrowserProfileRow.bd7d68f138": {
-      "text": "From file…"
-    },
     "auto.components.settings.BrowserProfileRow.removeProfile": {
       "text": "Remove profile"
     },
@@ -22358,20 +22475,11 @@
     "auto.components.settings.BrowserUsePane.96b91c6349": {
       "text": "Let coding agents drive this browser with your logins."
     },
-    "auto.components.settings.BrowserUsePane.2ea4617e3a": {
-      "text": "Imported {{value0}} cookies from {{value1}}{{value2}}."
-    },
     "auto.components.settings.BrowserUsePane.2ccfc9cff8": {
       "text": "Import"
     },
     "auto.components.settings.BrowserUsePane.0462565413": {
       "text": "Re-import"
-    },
-    "auto.components.settings.BrowserUsePane.8f2675c2f3": {
-      "text": "Imported {{value0}} cookies from file."
-    },
-    "auto.components.settings.BrowserUsePane.5301857d88": {
-      "text": "From {{value0}}"
     },
     "auto.components.settings.BrowserUsePane.finishSteps": {
       "text": "Let coding agents drive this browser with your logins. Finish the steps below."
@@ -22381,9 +22489,6 @@
     },
     "auto.components.settings.BrowserUsePane.507fdae102": {
       "text": "Agent browser use"
-    },
-    "auto.components.settings.BrowserUsePane.4ab048c0b8": {
-      "text": "From file…"
     },
     "auto.components.settings.BrowserUsePane.4451b3c0a6": {
       "text": "Install browser use skill"
@@ -24150,7 +24255,7 @@
       "text": "A coordinator agent can allow a worker's permission prompt, with a reason. You still see Allow and Deny, and the first answer wins."
     },
     "auto.components.settings.OrchestrationPane.coordinatorApprovalsDescriptionOnHost": {
-      "text": "A coordinator agent can allow a worker's permission prompt, with a reason. You still see Allow and Deny, and the first answer wins. Applies to workers running on {{host}}."
+      "text": "A coordinator agent can allow a worker's permission prompt, with a reason. You still see Allow and Deny, and the first answer wins. Applies to workers {{host}} starts."
     },
     "auto.components.settings.OrchestrationPane.coordinatorApprovalsKeywordApprove": {
       "text": "approve"
@@ -24719,32 +24824,11 @@
     "auto.components.settings.RepositoryPane.323debba71": {
       "text": "Type:"
     },
-    "auto.components.settings.RepositoryPane.hostSetupStateReady": {
-      "text": "Ready"
-    },
-    "auto.components.settings.RepositoryPane.hostSetupStateNotSetUp": {
-      "text": "Not set up"
-    },
-    "auto.components.settings.RepositoryPane.hostSetupStateSettingUp": {
-      "text": "Setting up"
-    },
-    "auto.components.settings.RepositoryPane.hostSetupStateError": {
-      "text": "Error"
-    },
-    "auto.components.settings.RepositoryPane.hostSetupStateUnsupported": {
-      "text": "Unsupported"
-    },
-    "auto.components.settings.RepositoryPane.removeSetup": {
-      "text": "Remove"
-    },
     "auto.components.settings.RepositoryPane.hostSetupBlockedVersion": {
       "text": "Orca server version is incompatible"
     },
     "auto.components.settings.RepositoryPane.hostSetupMissingCapability": {
       "text": "Update Orca on this host to set up projects"
-    },
-    "auto.components.settings.RepositoryPane.hostSetupConnectionRequired": {
-      "text": "Connect this host before importing or cloning the project"
     },
     "auto.components.settings.RepositoryPane.setupExistingFolderPathPlaceholder": {
       "text": "/path/to/project/on/host"
@@ -24764,20 +24848,11 @@
     "auto.components.settings.RepositoryPane.settingUpHost": {
       "text": "Importing..."
     },
-    "auto.components.settings.RepositoryPane.addingProject": {
-      "text": "Adding..."
-    },
-    "auto.components.settings.RepositoryPane.setupHost": {
-      "text": "Add project"
-    },
     "auto.components.settings.RepositoryPane.cloningHost": {
       "text": "Cloning..."
     },
     "auto.components.settings.RepositoryPane.cloneHost": {
       "text": "Clone"
-    },
-    "auto.components.settings.RepositoryPane.creatingPendingSetup": {
-      "text": "Adding..."
     },
     "auto.components.settings.RepositoryPane.499a437335": {
       "text": "Identity"
@@ -24785,62 +24860,17 @@
     "auto.components.settings.RepositoryPane.hostSetupCheckingCapability": {
       "text": "Checking host capabilities"
     },
-    "auto.components.settings.RepositoryPane.addProjectHost": {
-      "text": "Add project to host"
-    },
-    "auto.components.settings.RepositoryPane.addProjectHostHelp": {
-      "text": "Choose where this project should also be available."
-    },
-    "auto.components.settings.RepositoryPane.closeHostSetup": {
-      "text": "Close"
-    },
-    "auto.components.settings.RepositoryPane.setupHostLabel": {
-      "text": "Host"
-    },
-    "auto.components.settings.RepositoryPane.browseFolder": {
-      "text": "Browse folder"
-    },
-    "auto.components.settings.RepositoryPane.browseFolderHelp": {
-      "text": "Use an existing checkout or folder on this host."
-    },
-    "auto.components.settings.RepositoryPane.otherWaysToAdd": {
-      "text": "Other ways to add"
-    },
     "auto.components.settings.RepositoryPane.cloneFromUrl": {
       "text": "Clone from URL"
-    },
-    "auto.components.settings.RepositoryPane.cloneFromUrlHelp": {
-      "text": "Clone this repository onto the selected host."
-    },
-    "auto.components.settings.RepositoryPane.addPlannedHost": {
-      "text": "Add host placeholder"
-    },
-    "auto.components.settings.RepositoryPane.addPlannedHostHelp": {
-      "text": "Remember this host and finish adding the project later."
     },
     "auto.components.settings.RepositoryPane.existingFolder": {
       "text": "Existing folder"
     },
-    "auto.components.settings.RepositoryPane.addPlannedHostToHost": {
-      "text": "Add {{host}}"
-    },
-    "auto.components.settings.RepositoryPane.addPlannedHostConfirm": {
-      "text": "This only records that the project should be available on this host. You can add the folder or clone later."
-    },
     "auto.components.settings.RepositoryPane.projectRuntimeDescription": {
       "text": "Choose whether this project runs on Windows or WSL."
     },
-    "auto.components.settings.RepositoryPane.hostStateDisconnected": {
-      "text": "Disconnected"
-    },
-    "auto.components.settings.RepositoryPane.hostStateUnknown": {
-      "text": "Unknown"
-    },
     "auto.components.settings.RepositoryPane.nestedHostLabel": {
       "text": "{{value0}} via {{value1}}"
-    },
-    "auto.components.settings.RepositoryPane.hostStateWorkspaceWindowClosed": {
-      "text": "Workspace window closed"
     },
     "auto.components.settings.RepositoryPane.externalWorktrees": {
       "text": "External worktrees"
@@ -28748,27 +28778,6 @@
     "auto.components.settings.experimental.search.activityCenter.bots": {
       "text": "bots"
     },
-    "auto.components.settings.experimental.search.rustTerminalHost.title": {
-      "text": "Rust terminal host"
-    },
-    "auto.components.settings.experimental.search.rustTerminalHost.description": {
-      "text": "Runs new terminals through the native Rust PTY host instead of node-pty. Applies to terminals started after you change it; existing terminals stay running."
-    },
-    "auto.components.settings.experimental.search.rustTerminalHost.rust": {
-      "text": "rust"
-    },
-    "auto.components.settings.experimental.search.rustTerminalHost.terminal": {
-      "text": "terminal"
-    },
-    "auto.components.settings.experimental.search.rustTerminalHost.pty": {
-      "text": "pty"
-    },
-    "auto.components.settings.experimental.search.rustTerminalHost.host": {
-      "text": "host"
-    },
-    "auto.components.settings.experimental.search.rustTerminalHost.shell": {
-      "text": "shell"
-    },
     "auto.components.settings.floating.workspace.search.94f4d013c8": {
       "text": "status bar"
     },
@@ -32321,6 +32330,12 @@
     "auto.components.settings.ProjectWindowsRuntimeSetting.applyRuntimeChange": {
       "text": "Apply runtime change"
     },
+    "auto.components.settings.ProjectWindowsRuntimeSetting.distroMissingUnnamed": {
+      "text": "This project's WSL distro is not installed. Choose an installed distro or switch this project to Windows."
+    },
+    "auto.components.settings.ProjectWindowsRuntimeSetting.followsGlobalDefault": {
+      "text": "This project follows the default in Settings > Project Runtime."
+    },
     "auto.components.settings.PrivacyDiagnosticsRows.5a7cbe069a": {
       "text": "DO_NOT_TRACK=1 is set — creating and sending diagnostic files is disabled."
     },
@@ -33179,6 +33194,9 @@
     "auto.components.settings.RemoteServerUpdateStatus.updatesDisabledByPolicyHelp": {
       "text": "Remote updates are off: your team disabled Orca updates."
     },
+    "auto.components.settings.RemoteServerUpdateStatus.disabledByHostPolicyHelp": {
+      "text": "Remote updates are off: this server’s administrator turned off Orca updates."
+    },
     "auto.components.settings.RemoteServerUpdateStatus.devBuildHelp": {
       "text": "Remote updates are off: this server runs a development build. Update it from its source checkout."
     },
@@ -33657,7 +33675,7 @@
       "text": "Ad hoc"
     },
     "auto.components.settings.ReleaseChannelSection.devChannelPlatforms": {
-      "text": "macOS and Windows"
+      "text": "macOS, Windows, and Linux"
     },
     "auto.components.settings.VoiceMicrophoneSetting.systemDefault": {
       "text": "System default"
@@ -35903,6 +35921,9 @@
     "auto.components.settings.DeepSeekAccountsSection.keyStoredOnHostHelp": {
       "text": "Stored on {{host}} and sent from there only to api.deepseek.com for balance checks. Takes priority over DEEPSEEK_API_KEY."
     },
+    "auto.components.settings.DeepSeekAccountsSection.keyStoredOnHostHelpNoName": {
+      "text": "Stored on the remote server and sent from there only to api.deepseek.com for balance checks. Takes priority over DEEPSEEK_API_KEY."
+    },
     "auto.components.settings.DeepSeekAccountsSection.usingEnv": {
       "text": "Using DEEPSEEK_API_KEY from environment"
     },
@@ -35912,6 +35933,9 @@
     "auto.components.settings.DeepSeekAccountsSection.usingEnvOnHostHelp": {
       "text": "Orca reads DEEPSEEK_API_KEY from {{host}}’s environment. Save a key below to override it."
     },
+    "auto.components.settings.DeepSeekAccountsSection.usingEnvOnHostHelpNoName": {
+      "text": "Orca reads DEEPSEEK_API_KEY from the remote server’s environment. Save a key below to override it."
+    },
     "auto.components.settings.DeepSeekAccountsSection.notConfigured": {
       "text": "No DeepSeek API key linked"
     },
@@ -35920,6 +35944,9 @@
     },
     "auto.components.settings.DeepSeekAccountsSection.notConfiguredOnHostHelp": {
       "text": "Save a DeepSeek API key below, or set DEEPSEEK_API_KEY on {{host}}."
+    },
+    "auto.components.settings.DeepSeekAccountsSection.notConfiguredOnHostHelpNoName": {
+      "text": "Save a DeepSeek API key below, or set DEEPSEEK_API_KEY on the remote server."
     },
     "auto.components.settings.DeepSeekAccountsSection.refreshBalance": {
       "text": "Refresh balance"
@@ -41051,9 +41078,6 @@
     "auto.components.floating.terminal.FloatingTerminalPanel.2a3c5ddf5e": {
       "text": "Enable orchestration"
     },
-    "auto.components.floating.terminal.FloatingTerminalPanel.8b14ba6c17": {
-      "text": "New Browser Tab"
-    },
     "auto.components.floating.terminal.FloatingTerminalToggleButton.3b04b065b5": {
       "text": "Show floating workspace"
     },
@@ -42362,9 +42386,6 @@
     "auto.components.editor.EditorContent.37a0e81fa6": {
       "text": "Loading preview..."
     },
-    "auto.components.editor.EditorContent.8b1a605bae": {
-      "text": "This file is in a conflict state, but no working-tree file is available to edit."
-    },
     "auto.components.editor.EditorContent.2a512bb46a": {
       "text": "Retry"
     },
@@ -42379,9 +42400,6 @@
     },
     "auto.components.editor.EditorContent.6c4f1a8d2e": {
       "text": "Check details are unavailable."
-    },
-    "auto.components.editor.EditorContent.resolveConflictGuidance": {
-      "text": "Resolve the conflict in Git or restore one side before reopening it."
     },
     "auto.components.editor.EditorPanelHeader.4157f3cbf3": {
       "text": "Open Markdown Preview"
@@ -44468,29 +44486,8 @@
     "auto.components.browser.pane.BrowserImportHintButton.05e675fe96": {
       "text": "Hide Hint"
     },
-    "auto.components.browser.pane.BrowserImportHintButton.77351d22f5": {
-      "text": "Browser Settings"
-    },
-    "auto.components.browser.pane.BrowserImportHintButton.e0e125e074": {
-      "text": "From File…"
-    },
-    "auto.components.browser.pane.BrowserImportHintButton.0c6d254eca": {
-      "text": "From {{value0}}"
-    },
-    "auto.components.browser.pane.BrowserImportHintButton.244266c122": {
-      "text": "Import…"
-    },
-    "auto.components.browser.pane.BrowserImportHintButton.e52a955e6f": {
-      "text": "You can always find this in Settings > Browser."
-    },
     "auto.components.browser.pane.BrowserImportHintButton.4f5ffaa6a1": {
       "text": "Import browser data"
-    },
-    "auto.components.browser.pane.BrowserImportHintButton.02e89014c5": {
-      "text": "Imported {{value0}} cookies from {{value1}}{{value2}}."
-    },
-    "auto.components.browser.pane.BrowserImportHintButton.d40d584769": {
-      "text": "Imported {{value0}} cookies from file."
     },
     "auto.components.browser.pane.BrowserMobileDriverOverlay.a6914ee43f": {
       "text": "Take back"
@@ -48213,10 +48210,10 @@
       "text": "Couldn’t resume {{name}}"
     },
     "auto.components.NativeChatResumeToast.failedSome_one": {
-      "text": "Couldn’t resume {{count}} of {{total}}"
+      "text": "Resume failed: {{count}}/{{total}}"
     },
     "auto.components.NativeChatResumeToast.failedSome_other": {
-      "text": "Couldn’t resume {{count}} of {{total}}"
+      "text": "Resume failed: {{count}}/{{total}}"
     },
     "auto.components.NativeChatResumeToast.resumedOne": {
       "text": "Resumed {{name}}"
@@ -48238,6 +48235,24 @@
     },
     "auto.components.NativeChatResumeToast.resumedCount_other": {
       "text": "Resumed {{count}}"
+    },
+    "auto.components.NativeChatResumeToast.groupNeedsYou_one": {
+      "text": "Needs you · {{count}}"
+    },
+    "auto.components.NativeChatResumeToast.groupNeedsYou_other": {
+      "text": "Need you · {{count}}"
+    },
+    "auto.components.NativeChatResumeToast.groupResuming_one": {
+      "text": "Resuming · {{count}}"
+    },
+    "auto.components.NativeChatResumeToast.groupResuming_other": {
+      "text": "Resuming · {{count}}"
+    },
+    "auto.components.NativeChatResumeToast.groupStopped_one": {
+      "text": "Stopped · {{count}}"
+    },
+    "auto.components.NativeChatResumeToast.groupStopped_other": {
+      "text": "Stopped · {{count}}"
     },
     "auto.components.RunTargetCombobox.noWslDistros": {
       "text": "No WSL distros found"
@@ -48301,6 +48316,9 @@
     },
     "auto.runtime.remoteServerUpdateErrors.policyBlocked": {
       "text": "This server update is not allowed by your current update policy."
+    },
+    "auto.runtime.remoteServerUpdateErrors.serverPolicyBlocked": {
+      "text": "This server’s administrator policy does not allow this update."
     },
     "auto.runtime.remoteServerUpdateErrors.versionMismatch": {
       "text": "The downloaded server update changed before installation. Check again before retrying."
@@ -49154,6 +49172,18 @@
     "components.native-chat.failureWords.sessionNotRestored": {
       "text": "{{agent}} couldn't reopen its earlier session, so this chat continues in a new one. {{agent}} doesn't remember the earlier messages."
     },
+    "components.native-chat.failureWords.agentSwitchUnavailable": {
+      "text": "{{targetAgent}} isn't available on the computer running this chat, so this chat stays on {{agent}}. Install {{targetAgent}} there or pick another agent."
+    },
+    "components.native-chat.failureWords.agentSwitchNoAccount": {
+      "text": "Couldn't switch to {{targetAgent}}: it isn't signed in here. Sign in to {{targetAgent}}, then send this message again. This chat is still on {{agent}}."
+    },
+    "components.native-chat.failureWords.agentSwitchDropsApprovals": {
+      "text": "{{targetAgent}} can't ask before it acts, so this chat stays on {{agent}} while it asks for approval."
+    },
+    "components.native-chat.failureWords.agentSwitchFailed": {
+      "text": "Couldn't switch agents, so this chat stays on {{agent}}."
+    },
     "components.native-chat.failureWords.argumentsUnsupportedOption": {
       "text": "Saved Arguments contain an unsupported option ({{option}})."
     },
@@ -49189,6 +49219,9 @@
     },
     "components.native-chat.failureWords.attachmentsExpired": {
       "text": "{{names}} expired."
+    },
+    "components.native-chat.failureWords.permissionCheckUnavailable": {
+      "text": "{{agent}} couldn't check tool permissions. Some actions did not run. You can continue in this chat."
     },
     "components.native-chat.writeNotice.notDoneReadHistory": {
       "text": "This chat's history couldn't be loaded."
@@ -49361,6 +49394,9 @@
     "components.native-chat.writeNotice.pickDropsApprovals": {
       "text": "That agent can't ask before it acts, and this chat asks for approval, so the chat stays on its agent."
     },
+    "components.native-chat.writeNotice.pickUnavailable": {
+      "text": "That agent isn't available on the computer running this chat, so this chat stays on its agent. Install it there or pick another agent."
+    },
     "components.native-chat.writeNotice.goalsUnsupported": {
       "text": "This agent doesn't support goals."
     },
@@ -49448,6 +49484,12 @@
     "components.native-chat.taskList.pending": {
       "text": "Pending"
     },
+    "components.native-chat.taskList.skipped": {
+      "text": "Skipped"
+    },
+    "components.native-chat.taskList.failed": {
+      "text": "Failed"
+    },
     "components.native-chat.taskList.empty": {
       "text": "No tasks"
     },
@@ -49462,6 +49504,12 @@
     },
     "components.native-chat.taskList.finished": {
       "text": "Completed {{task}}"
+    },
+    "components.native-chat.taskList.skippedTask": {
+      "text": "Skipped {{task}}"
+    },
+    "components.native-chat.taskList.failedTask": {
+      "text": "Failed {{task}}"
     },
     "components.native-chat.taskList.reset": {
       "text": "Marked pending: {{task}}"
@@ -49649,6 +49697,9 @@
     "components.native-chat.notices.modelFallback": {
       "text": "Claude switched models: {{from}} → {{to}}."
     },
+    "components.native-chat.notices.codexModelRerouted": {
+      "text": "Codex switched models: {{from}} → {{to}}."
+    },
     "components.native-chat.notices.forkedFrom": {
       "text": "Forked from"
     },
@@ -49804,6 +49855,15 @@
     },
     "components.native-chat.composer.skillScopePlugin": {
       "text": "Plugin"
+    },
+    "components.native-chat.composer.mcpSkillConnecting": {
+      "text": "Connecting… its skills appear once it’s ready."
+    },
+    "components.native-chat.composer.mcpSkillNeedsSignIn": {
+      "text": "Needs sign-in. Sign in from /mcp to use its skills."
+    },
+    "components.native-chat.composer.mcpSkillSignInNotShared": {
+      "text": "Chat can’t check this server for skills: Claude Code holds its sign-in."
     },
     "components.native-chat.composer.localAttachmentUnsupported": {
       "text": "Local attachments are not available for remote sessions."
@@ -50101,6 +50161,39 @@
     },
     "components.native-chat.composer.codeLanguagePick": {
       "text": "Code block language"
+    },
+    "components.native-chat.composer.retryUpload": {
+      "text": "Retry upload"
+    },
+    "components.native-chat.composer.uploadFailed": {
+      "text": "Upload failed"
+    },
+    "components.native-chat.composer.uploadStalled": {
+      "text": "Upload stalled — check your connection and retry"
+    },
+    "components.native-chat.composer.uploadingLabel": {
+      "text": "Uploading"
+    },
+    "components.native-chat.composer.waitingForUpload": {
+      "text": "Waiting for upload to finish…"
+    },
+    "components.native-chat.composer.pasteSaving": {
+      "text": "Saving pasted text…"
+    },
+    "components.native-chat.composer.mentionUnavailable": {
+      "text": "Can't send to this chat"
+    },
+    "components.native-chat.composer.mentionChecking": {
+      "text": "Checking the bot's chat…"
+    },
+    "components.native-chat.composer.clearingHold": {
+      "text": "Clearing this chat…"
+    },
+    "components.native-chat.composer.sendingPreviousMessage": {
+      "text": "Sending your previous message…"
+    },
+    "components.native-chat.composer.sendTemporarilyBlocked": {
+      "text": "Can't send right now — wait for the current action to finish"
     },
     "components.native-chat.tool.exitCode": {
       "text": "exit {{value0}}"
@@ -50407,6 +50500,9 @@
     },
     "components.native-chat.status.waitingFor": {
       "text": "Waiting for {{agent}}…"
+    },
+    "components.native-chat.status.sendingTo": {
+      "text": "Sending to {{agent}}…"
     },
     "components.native-chat.status.queueAfterStop": {
       "text": "Queue a message to run after the stop"
@@ -51530,6 +51626,9 @@
     "components.native-chat.queuedMessages.tooLongToSaveQuoted": {
       "text": "Too long to save. Shorten it or remove the quote."
     },
+    "components.native-chat.queuedMessages.switchesTo": {
+      "text": "Switches to {{agent}}"
+    },
     "components.native-chat.thought": {
       "text": "Thought"
     },
@@ -52379,8 +52478,29 @@
     "components.native-chat.usageLimitActions.statusUnnamedAccountOutOfQuotaAuto": {
       "text": "That account is out of quota until {{time}}. Orca will continue this chat at {{autoTime}}."
     },
+    "components.native-chat.usageLimitActions.continueAutomatically": {
+      "text": "Continue automatically"
+    },
+    "components.native-chat.usageLimitActions.switchingAutomatically": {
+      "text": "Switching accounts automatically"
+    },
+    "components.native-chat.usageLimitActions.continuesAt": {
+      "text": "Continues at {{time}}"
+    },
+    "components.native-chat.usageLimitActions.switchAccountsAutomatically": {
+      "text": "Switch accounts automatically"
+    },
+    "components.native-chat.usageLimitActions.resumeOnReset": {
+      "text": "Resume when usage resets"
+    },
+    "components.native-chat.usageLimitActions.resumeOnResetAt": {
+      "text": "Resume when usage resets ({{time}})"
+    },
     "components.native-chat.usageLimitAutoContinue.cancelFailed": {
       "text": "Couldn't cancel automatic continuation. Try again."
+    },
+    "components.native-chat.usageLimitAutoContinue.resumeFailed": {
+      "text": "Couldn't re-enable automatic continuation. Try again."
     },
     "components.native-chat.usageLimitAutoContinue.scheduled": {
       "text": "Orca will continue this chat at {{time}}."
@@ -53474,6 +53594,12 @@
     "components.native-chat.signInNotice.notSignedIn": {
       "text": "{{agent}} isn't signed in."
     },
+    "components.native-chat.signInNotice.notSignedInOnAccount": {
+      "text": "{{agent}} isn't signed in on {{account}}."
+    },
+    "components.native-chat.signInNotice.switchedAccountNotSignedIn": {
+      "text": "Orca switched this chat to {{account}}, which isn't signed in."
+    },
     "components.native-chat.signInNotice.opensAntigravitySettings": {
       "text": "Opens Settings → Accounts → Antigravity"
     },
@@ -53960,6 +54086,24 @@
     "components.native-chat.harnessSwitch.pendingNextTurn": {
       "text": "Switches to {{agent}} for your next message"
     },
+    "components.native-chat.harnessSwitch.queuedMessageSwitchesTo": {
+      "text": "Queued message switches to {{agent}}"
+    },
+    "components.native-chat.harnessSwitch.thisServer": {
+      "text": "this server"
+    },
+    "components.native-chat.harnessSwitch.updateHostToSwitch": {
+      "text": "Update Orca on {{host}} to switch to {{agent}}"
+    },
+    "components.native-chat.harnessSwitch.hostOff": {
+      "text": "{{host}} can't switch agents yet"
+    },
+    "components.native-chat.harnessSwitch.serverOff": {
+      "text": "This server can't switch agents yet"
+    },
+    "components.native-chat.harnessSwitch.hostUnreachable": {
+      "text": "Can't reach {{host}}, so agents can't be switched right now"
+    },
     "components.native-chat.sharedHeld.waiting": {
       "text": "Waiting for {{owner}}’s computer"
     },
@@ -53989,6 +54133,9 @@
     },
     "components.native-chat.botFold.toolAdded": {
       "text": "Tool added"
+    },
+    "components.native-chat.botFold.importDone": {
+      "text": "Import finished"
     },
     "components.native-chat.botFold.ran": {
       "text": "Ran"
@@ -54203,6 +54350,9 @@
     "components.native-chat.media.openRemoteImageInBrowser": {
       "text": "Open in browser"
     },
+    "components.native-chat.steer.unread": {
+      "text": "Steer · waiting to be read"
+    },
     "components.tab.bar.SortableTabContextMenu.switchToTerminalView": {
       "text": "Continue in terminal"
     },
@@ -54263,6 +54413,15 @@
     "components.tab.bar.chatRename.failed": {
       "text": "Couldn't rename this chat"
     },
+    "components.tab.bar.chatRename.hostUnreachable": {
+      "text": "Orca couldn't confirm this chat's host can save names. Try again once it's connected."
+    },
+    "components.tab.bar.chatRename.windowOnly": {
+      "text": "Renamed in this window only"
+    },
+    "components.tab.bar.chatRename.windowOnlyUnavailable": {
+      "text": "Saving chat names isn't available on this host or the Orca versions are incompatible, so other windows and devices keep the old name."
+    },
     "components.workspace.cleanup.browse.noSizes": {
       "text": "No workspace sizes measured yet."
     },
@@ -54273,7 +54432,7 @@
       "text": "Scan workspace sizes"
     },
     "components.workspace.cleanup.browse.searchPlaceholder": {
-      "text": "Search name, repo, branch, path, host"
+      "text": "Filter name, repo, host…"
     },
     "components.workspace.cleanup.browse.searchLabel": {
       "text": "Search workspaces"
@@ -54734,6 +54893,18 @@
     "components.workspace.cleanup.browse.sortDescending": {
       "text": "descending"
     },
+    "components.workspace.cleanup.browse.gitNotCheckedOffline": {
+      "text": "Not checked (host offline)"
+    },
+    "components.workspace.cleanup.browse.sortedByOldestActivity": {
+      "text": "Sorted by oldest activity"
+    },
+    "components.workspace.cleanup.browse.sortedByRecentActivity": {
+      "text": "Sorted by recent activity"
+    },
+    "components.workspace.cleanup.browse.sortedBy": {
+      "text": "Sorted by {{field}}"
+    },
     "components.workspace.cleanup.scan.progress": {
       "text": "Scanning workspaces ({{value0}}/{{value1}})"
     },
@@ -54818,8 +54989,20 @@
     "components.workspace.cleanup.review.updatesAvailable": {
       "text": "Updates available. Refresh"
     },
-    "components.workspace.cleanup.row.sizeLabel": {
-      "text": "Size"
+    "components.workspace.cleanup.review.scannedJustNow": {
+      "text": "Scanned just now"
+    },
+    "components.workspace.cleanup.review.scannedSecondsAgo": {
+      "text": "Scanned {{count}}s ago"
+    },
+    "components.workspace.cleanup.review.scannedMinutesAgo": {
+      "text": "Scanned {{count}}m ago"
+    },
+    "components.workspace.cleanup.review.scannedHoursAgo": {
+      "text": "Scanned {{count}}h ago"
+    },
+    "components.workspace.cleanup.review.scannedWithSelections": {
+      "text": "{{freshness}} · selections kept"
     },
     "components.workspace.cleanup.row.reviewLabel": {
       "text": "Review"
@@ -54839,6 +55022,9 @@
     "components.workspace.cleanup.row.unreachable": {
       "text": "Can't reach {{host}}. Reconnect to delete, or remove it from Orca."
     },
+    "components.workspace.cleanup.row.unreachableReconnectOnly": {
+      "text": "Can't reach {{host}}. Reconnect to delete."
+    },
     "components.workspace.cleanup.row.mainCheckout": {
       "text": "Can't delete the project's main checkout."
     },
@@ -54850,6 +55036,18 @@
     },
     "components.workspace.cleanup.row.couldntCheck": {
       "text": "Couldn't check for changes"
+    },
+    "components.workspace.cleanup.row.lastActiveLabel": {
+      "text": "Last active"
+    },
+    "components.workspace.cleanup.row.activityUnknownShort": {
+      "text": "Unknown"
+    },
+    "components.workspace.cleanup.row.lastActiveUnknownUnreachable": {
+      "text": "Unknown · Remote host {{host}} unreachable"
+    },
+    "components.workspace.cleanup.row.lastActiveUnknownGitError": {
+      "text": "Unknown · Git status unavailable"
     },
     "components.workspace.cleanup.group.empty": {
       "text": "No workspaces here."
@@ -55276,6 +55474,9 @@
     },
     "components.settings.nativeChat.usageLimitContinueUpdateFailed": {
       "text": "Couldn't update the setting on {{host}}."
+    },
+    "components.settings.nativeChat.usageLimitContinueForcedBySwitching": {
+      "text": "Always on while Switch accounts automatically is on."
     },
     "components.settings.nativeChat.idleStopTitle": {
       "text": "Stop idle agents after"
@@ -55811,6 +56012,12 @@
     "components.settings.advanced.localOnlyNotice": {
       "text": "Low-level compatibility settings for troubleshooting. These settings are saved on this computer, not on {{host}}."
     },
+    "components.settings.mobile.localOnlyNotice": {
+      "text": "Control terminals and agents from your phone. These settings apply to this computer, not {{host}}."
+    },
+    "components.settings.mobile.pairingLocalOnlyNotice": {
+      "text": "This QR code is for this computer, not {{host}}."
+    },
     "components.settings.repositoryHooks.availableEnvVars": {
       "text": "Available environment variables"
     },
@@ -55834,6 +56041,42 @@
     },
     "components.settings.RepositoryHooksSection.folderArchiveFieldDescription": {
       "text": "Runs before a workspace is removed."
+    },
+    "components.settings.RepositoryHooksSection.orcaYamlApprovalTitle": {
+      "text": "orca.yaml scripts"
+    },
+    "components.settings.RepositoryHooksSection.orcaYamlApprovalDescription": {
+      "text": "Approve shared repository scripts to run without prompting."
+    },
+    "components.settings.RepositoryHooksSection.orcaYamlApproved": {
+      "text": "Approved"
+    },
+    "components.settings.RepositoryHooksSection.orcaYamlNeedsApproval": {
+      "text": "Needs approval"
+    },
+    "components.settings.RepositoryHooksSection.approveOrcaYaml": {
+      "text": "Approve"
+    },
+    "components.settings.RepositoryHooksSection.approveOrcaYamlAria": {
+      "text": "Approve orca.yaml scripts"
+    },
+    "components.settings.RepositoryHooksSection.revokeOrcaYamlApproval": {
+      "text": "Revoke"
+    },
+    "components.settings.RepositoryHooksSection.revokeOrcaYamlApprovalAria": {
+      "text": "Revoke approval of orca.yaml scripts"
+    },
+    "components.settings.RepositoryHooksSection.keywordApprove": {
+      "text": "approve"
+    },
+    "components.settings.RepositoryHooksSection.keywordApproval": {
+      "text": "approval"
+    },
+    "components.settings.RepositoryHooksSection.keywordTrust": {
+      "text": "trust"
+    },
+    "components.settings.RepositoryHooksSection.keywordRevoke": {
+      "text": "revoke"
     },
     "components.settings.workspaceCleanup.title": {
       "text": "Workspace Cleanup"
@@ -55883,32 +56126,62 @@
     "components.settings.workspaceCleanup.rules.delete": {
       "text": "Delete"
     },
-    "components.settings.workspaceCleanup.rules.matchesCount": {
-      "text": "Matches {{count}} workspaces now"
-    },
-    "components.settings.workspaceCleanup.rules.hideMatches": {
-      "text": "Hide"
-    },
-    "components.settings.workspaceCleanup.rules.showMatches": {
-      "text": "Show"
-    },
     "components.settings.workspaceCleanup.rules.inactiveDescription_one": {
       "text": "No activity for 1 day."
     },
     "components.settings.workspaceCleanup.rules.inactiveDescription_other": {
       "text": "No activity for {{count}} days."
     },
-    "components.settings.workspaceCleanup.rules.matchesCount_one": {
-      "text": "Matches 1 workspace now"
-    },
-    "components.settings.workspaceCleanup.rules.matchesCount_other": {
-      "text": "Matches {{count}} workspaces now"
-    },
     "components.settings.workspaceCleanup.rules.checking": {
       "text": "Checking which workspaces match…"
     },
     "components.settings.workspaceCleanup.rules.checkFailed": {
       "text": "Couldn't check which workspaces match."
+    },
+    "components.settings.workspaceCleanup.rules.previewRuleAria": {
+      "text": "Preview {{rule}}"
+    },
+    "components.settings.workspaceCleanup.rules.workspaceCountWithSize_one": {
+      "text": "1 workspace · {{size}}"
+    },
+    "components.settings.workspaceCleanup.rules.workspaceCountWithSize_other": {
+      "text": "{{count}} workspaces · {{size}}"
+    },
+    "components.settings.workspaceCleanup.rules.workspaceCount_one": {
+      "text": "1 workspace"
+    },
+    "components.settings.workspaceCleanup.rules.workspaceCount_other": {
+      "text": "{{count}} workspaces"
+    },
+    "components.settings.workspaceCleanup.rules.matchingNowWithSize": {
+      "text": "{{count}} matching now · {{size}}"
+    },
+    "components.settings.workspaceCleanup.rules.matchingNow": {
+      "text": "{{count}} matching now"
+    },
+    "components.settings.workspaceCleanup.rules.workspaceCountWithSizeHide_one": {
+      "text": "1 workspace · {{size}} · Hide"
+    },
+    "components.settings.workspaceCleanup.rules.workspaceCountWithSizeHide_other": {
+      "text": "{{count}} workspaces · {{size}} · Hide"
+    },
+    "components.settings.workspaceCleanup.rules.workspaceCountHide_one": {
+      "text": "1 workspace · Hide"
+    },
+    "components.settings.workspaceCleanup.rules.workspaceCountHide_other": {
+      "text": "{{count}} workspaces · Hide"
+    },
+    "components.settings.workspaceCleanup.rules.previewMatches": {
+      "text": "Preview matches"
+    },
+    "components.settings.workspaceCleanup.rules.previewEmpty": {
+      "text": "No workspaces match this rule right now."
+    },
+    "components.settings.workspaceCleanup.rules.dryRunNote": {
+      "text": "Dry run only. Nothing is deleted until you turn this rule on."
+    },
+    "components.settings.workspaceCleanup.rules.nextRunNote": {
+      "text": "Will be removed on the next cleanup run."
     },
     "components.settings.workspaceCleanup.protection.title": {
       "text": "Protection"
@@ -55917,7 +56190,7 @@
       "text": "Always kept"
     },
     "components.settings.workspaceCleanup.protection.alwaysKeptList": {
-      "text": "Pinned workspaces, running agents or terminals, unsaved editor changes, uncommitted changes, unpushed commits."
+      "text": "Pinned workspaces, running agents or terminals, unsaved editor changes, uncommitted changes, and unpushed commits (bot workspaces on a named branch keep their branch)."
     },
     "components.settings.workspaceCleanup.activity.loadFailed": {
       "text": "Couldn't load activity: {{error}}"
@@ -56008,6 +56281,9 @@
     },
     "components.settings.workspaceCleanup.reason.orchestrationWorker": {
       "text": "Orchestration worker"
+    },
+    "components.settings.workspaceCleanup.reason.mergedNumber": {
+      "text": "{{label}} · #{{number}}"
     },
     "components.settings.workspaceCleanup.reason.botWorkspace": {
       "text": "Bot workspace"
@@ -56201,12 +56477,6 @@
     "components.settings.repository.workspaceCleanup.description": {
       "text": "Rules for {{name}} only. Use global follows Settings / Workspace Cleanup."
     },
-    "components.settings.repository.workspaceCleanup.usingGlobal": {
-      "text": "Using global: {{rules}}"
-    },
-    "components.settings.repository.workspaceCleanup.globalDefault": {
-      "text": "Global default: {{rules}}"
-    },
     "components.settings.repository.workspaceCleanup.useGlobal": {
       "text": "Use global"
     },
@@ -56230,6 +56500,15 @@
     },
     "components.settings.repository.workspaceCleanup.keywordMerged": {
       "text": "merged"
+    },
+    "components.settings.repository.workspaceCleanup.dialogRuleTitle": {
+      "text": "cleanup rules for {{name}}"
+    },
+    "components.settings.repository.workspaceCleanup.paused": {
+      "text": "Automatic cleanup is paused for {{name}}."
+    },
+    "components.settings.repository.workspaceCleanup.followingGlobal": {
+      "text": "Following Global rules: {{rules}}."
     },
     "components.settings.bitbucket.credentials.dialog.createToken": {
       "text": "Create one"
@@ -56752,9 +57031,6 @@
     },
     "components.toastFallbacks.filesResolveDroppedFailed": {
       "text": "Failed to resolve dropped files."
-    },
-    "components.toastFallbacks.markdownCreateFailed": {
-      "text": "Failed to create untitled markdown file."
     },
     "components.toastFallbacks.markdownOpenFailed": {
       "text": "Failed to open markdown file."
@@ -58136,6 +58412,9 @@
     "sourceControl.textGeneration.errors.commandTemplateEmptyDictationCleanup": {
       "text": "Command template is empty for dictation cleanup."
     },
+    "sourceControl.textGeneration.errors.claudeCliCannotRunToolFree": {
+      "text": "Claude Code needs an update."
+    },
     "sourceControl.textGeneration.errors.dictationCleanupAgentUnsupported": {
       "text": "Choose a supported agent for AI cleanup in Settings -> Voice -> Cleanup. Supported agents: {{agents}}, or Custom command."
     },
@@ -58396,6 +58675,15 @@
     },
     "sourceControl.multiRepo.heading": {
       "text": "Workspace repositories ({{count}})"
+    },
+    "sourceControl.multiRepo.updateHost": {
+      "text": "Update Orca on {{host}} (and on the computer it's reached through) to see all of this Task Folder's repositories here"
+    },
+    "sourceControl.multiRepo.statusReadFailed": {
+      "text": "Couldn't read this Task Folder's repositories. Commit and push are off until a refresh succeeds."
+    },
+    "sourceControl.multiRepo.otherReposUnreadable": {
+      "text": "This Task Folder's other repositories couldn't be read: {{reason}}"
     },
     "sourceControl.multiRepo.clean": {
       "text": "Working tree clean"
@@ -58943,6 +59231,9 @@
     "common.undo": {
       "text": "Undo"
     },
+    "terminal.codexRestart.sharedWindowsHistory": {
+      "text": "Orca can’t safely restart Codex with shared history on Windows. Try Restart again, or open a new Codex pane on the selected account."
+    },
     "terminal.recentImages.pasted": {
       "text": "Pasted image"
     },
@@ -59168,6 +59459,9 @@
     "fileExplorer.root.retry": {
       "text": "Retry"
     },
+    "fileExplorer.root.startingDistro": {
+      "text": "Starting {{distro}}…"
+    },
     "fileExplorer.root.sparseStatus": {
       "text": "Sparse checkout"
     },
@@ -59362,6 +59656,30 @@
     },
     "sparsePreset.addTypedPathCode": {
       "text": "Add <path/>"
+    },
+    "accounts.automaticSwitchReason.noOtherAccount": {
+      "text": "{{agent}} is out of usage. You only have one {{agent}} account saved, so there's nothing to switch to."
+    },
+    "accounts.automaticSwitchReason.allCoolingDown": {
+      "text": "All saved {{agent}} accounts are out of usage. This chat will continue once one resets."
+    },
+    "accounts.automaticSwitchReason.allPaused": {
+      "text": "{{agent}} is out of usage and your other accounts are paused. Resume one in Settings to switch."
+    },
+    "accounts.automaticSwitchReason.notSignedIn": {
+      "text": "{{agent}} is out of usage. Your other accounts need signing in again before Orca can switch."
+    },
+    "accounts.automaticSwitchReason.couldNotCheck": {
+      "text": "Couldn't check the other {{agent}} accounts, so this chat stays on this one."
+    },
+    "accounts.automaticSwitchReason.historyCannotMove": {
+      "text": "{{agent}} is out of usage, but this chat can't continue on another account. Start a new chat to use one."
+    },
+    "accounts.automaticSwitchReason.onwardMoved": {
+      "text": "{{from}} isn't signed in. Switched to {{to}}."
+    },
+    "accounts.automaticSwitchReason.onwardStopped": {
+      "text": "{{from}} isn't signed in, and no other {{agent}} account is ready. Sign in to {{from}} to continue."
     },
     "accounts.wslAccountNotApplied.title": {
       "text": "Account selection not applied in {{distro}}"
@@ -59750,6 +60068,18 @@
     "accounts.antigravity.gatewayOption": {
       "text": "Your configured Antigravity gateway"
     },
+    "accounts.antigravity.selectedAccount": {
+      "text": "the selected account"
+    },
+    "accounts.antigravity.terminalAccountFallbackActual": {
+      "text": "Antigravity opened on {{account}}"
+    },
+    "accounts.antigravity.terminalAccountFallbackCurrent": {
+      "text": "Antigravity opened without switching accounts"
+    },
+    "accounts.antigravity.terminalAccountFallbackDescription": {
+      "text": "Couldn't use {{selected}}: {{reason}}"
+    },
     "accounts.claude.added": {
       "text": "Account added. Select it to use it for the next Claude you start."
     },
@@ -59978,6 +60308,9 @@
     "accounts.claude.personalOrganization": {
       "text": "Personal"
     },
+    "accounts.codex.signInAgain": {
+      "text": "Sign in again"
+    },
     "accounts.codex.usageSignInLabel": {
       "text": "Signed out"
     },
@@ -60056,23 +60389,8 @@
     "accounts.rename.action": {
       "text": "Rename"
     },
-    "accounts.rename.title": {
-      "text": "Rename account"
-    },
-    "accounts.rename.description": {
-      "text": "Only the name Orca shows changes. Leave it blank to show {{email}}."
-    },
-    "accounts.rename.label": {
-      "text": "Display name"
-    },
-    "accounts.rename.reset": {
-      "text": "Reset to default"
-    },
-    "accounts.rename.cancel": {
-      "text": "Cancel"
-    },
-    "accounts.rename.save": {
-      "text": "Save"
+    "accounts.rename.inputLabel": {
+      "text": "Account name"
     },
     "accounts.rename.unsupportedHost": {
       "text": "Update Orca on {{host}} to change this setting there."
@@ -60125,6 +60443,15 @@
     "accounts.pause.resume": {
       "text": "Resume account for auto switching"
     },
+    "accounts.rowMenu.moreActions": {
+      "text": "More actions"
+    },
+    "accounts.rowMenu.moreActionsFor": {
+      "text": "More actions for {{label}}"
+    },
+    "accounts.rowMenu.remove": {
+      "text": "Remove…"
+    },
     "fileSearch.failed": {
       "text": "Search failed. Try again."
     },
@@ -60155,6 +60482,63 @@
     "fileSearch.textTimedOut": {
       "text": "Search timed out"
     },
+    "workspaceDeletion.branchRefusal.batchNoneDeleted_one": {
+      "text": "Couldn't delete {{count}} branch"
+    },
+    "workspaceDeletion.branchRefusal.batchNoneDeleted_other": {
+      "text": "Couldn't delete {{count}} branches"
+    },
+    "workspaceDeletion.branchRefusal.batchRow": {
+      "text": "<branch/>: <reason/>"
+    },
+    "workspaceDeletion.branchRefusal.moreCount_one": {
+      "text": "+{{count}} more"
+    },
+    "workspaceDeletion.branchRefusal.moreCount_other": {
+      "text": "+{{count}} more"
+    },
+    "workspaceDeletion.branchRefusal.notPending": {
+      "text": "No longer pending deletion."
+    },
+    "workspaceDeletion.branchRefusal.checkedOut": {
+      "text": "Checked out in another worktree."
+    },
+    "workspaceDeletion.branchRefusal.moved": {
+      "text": "Changed since the workspace was deleted."
+    },
+    "workspaceDeletion.branchRefusal.hostAmbiguous": {
+      "text": "Matches more than one host."
+    },
+    "workspaceDeletion.branchRefusal.projectUnavailable": {
+      "text": "Project not found."
+    },
+    "workspaceDeletion.branchRefusal.runtimeUnavailable": {
+      "text": "Host unavailable."
+    },
+    "workspaceDeletion.branchRefusal.folderWorkspace": {
+      "text": "Folder workspaces have no Git branches."
+    },
+    "workspaceDeletion.branchRefusal.missingCommit": {
+      "text": "No saved commit to compare."
+    },
+    "workspaceDeletion.branchRefusal.invalidName": {
+      "text": "Invalid branch name."
+    },
+    "workspaceDeletion.branchRefusal.singleTitle": {
+      "text": "Couldn't delete \"{{branch}}\""
+    },
+    "workspaceDeletion.branchRefusal.hostMultiplePending": {
+      "text": "Pending on more than one host."
+    },
+    "workspaceDeletion.branchRefusal.unknown": {
+      "text": "Unexpected error."
+    },
+    "workspaceDeletion.branchRefusal.details": {
+      "text": "Details"
+    },
+    "workspaceDeletion.branchRefusal.retry": {
+      "text": "Retry"
+    },
     "worktree.setupTrust.createdBranchSkipped": {
       "text": "Setup didn't run: this workspace's branch has different orca.yaml setup commands than the ones you approved."
     },
@@ -60169,6 +60553,12 @@
     },
     "worktree.setupTrust.reviewAction": {
       "text": "Review setup"
+    },
+    "worktree.archiveTrust.inspectionFailed": {
+      "text": "Couldn't load orca.yaml for approval."
+    },
+    "worktree.archiveTrust.inspectionFailedDescription": {
+      "text": "Check that the repository host is reachable and orca.yaml is valid, then try again."
     },
     "worktree.archiveWarning.failedExited": {
       "text": "Archive script failed (exit {{exitCode}}) before deletion."
@@ -60200,6 +60590,9 @@
     "worktree.archiveWarning.reviewHowToRun": {
       "text": "Review it in Project Settings › Hooks, or run the archive script manually from the repository."
     },
+    "worktree.archiveWarning.orManualHowToRun": {
+      "text": "Or run the archive script manually from the repository."
+    },
     "worktree.archiveWarning.trustCheckFailed": {
       "text": "Archive script didn't run: Orca couldn't verify orca.yaml trust before deletion."
     },
@@ -60211,6 +60604,9 @@
     },
     "worktree.archiveWarning.openSettings": {
       "text": "Project settings"
+    },
+    "worktree.archiveWarning.reviewAndApprove": {
+      "text": "Review & approve"
     },
     "worktree.nestedRemoval.preservedBranches": {
       "text": "Some nested worktree branches were kept"
@@ -60863,8 +61259,11 @@
     "updates.failure.daemonProtocolDowngrade": {
       "text": "This build may run an older terminal service than this copy of Orca, so installing it here could cut off your open terminals and chats. To use it anyway, close your terminals and chats, quit Orca, and install it manually from its release page."
     },
+    "updates.failure.profileStateRollbackRequired": {
+      "text": "This build predates SQLite profile storage. Quit Orca and run the current CLI’s “{{command}}” for each profile before installing it manually."
+    },
     "updates.failure.channelUnsupportedPlatform": {
-      "text": "{{channel}} builds are produced only for macOS and Windows."
+      "text": "{{channel}} builds are produced only for macOS, Windows, and Linux."
     },
     "updates.failure.unsignedDevChannel": {
       "text": "{{channel}} builds are unsigned, and this signed build only installs updates signed by Orca's publisher. Download the installer from the release page and run it once — updates work normally from there, including back to Stable."
@@ -61313,6 +61712,51 @@
     "wslMove.blockers.skipMany": {
       "text": "Skip {{n}} projects"
     },
+    "wslMove.repair.action": {
+      "text": "Repair"
+    },
+    "wslMove.repair.running": {
+      "text": "Repairing…"
+    },
+    "wslMove.repair.startFirst": {
+      "text": "Start it, then choose Repair again."
+    },
+    "wslMove.repair.confirm": {
+      "text": "Repair points these worktrees at Linux paths now, before the move. Until this project moves to the {{distro}} host, Git for Windows and Orca on this computer can’t use them, and Git for Windows may later prune their records. Nothing is deleted now."
+    },
+    "wslMove.repair.confirmAction": {
+      "text": "Repair for the move"
+    },
+    "wslMove.repair.gitTooOld": {
+      "text": "Update Git in {{distro}} to 2.31 or newer (it has {{version}}), then choose Repair again."
+    },
+    "wslMove.repair.windowsGitTooOld": {
+      "text": "Update Git for Windows to 2.31 or newer (it has {{version}}), then choose Repair again."
+    },
+    "wslMove.repair.blockedTitle": {
+      "text": "Repair changed nothing"
+    },
+    "wslMove.repair.blockedMissing": {
+      "text": "{{path}} (its folder is gone)"
+    },
+    "wslMove.repair.blockedOutOfReach": {
+      "text": "{{path}} (this Git can’t reach it)"
+    },
+    "wslMove.repair.blockedOtherRepo": {
+      "text": "{{path}} (its folder now holds another repository’s worktree)"
+    },
+    "wslMove.repair.blockedWindowsGit": {
+      "text": "Every worktree must be repairable, and these aren’t: {{list}}. For one whose folder is gone, run git worktree remove --force followed by its path in the project with Git for Windows; for any other, check git worktree list there. Then choose Repair again."
+    },
+    "wslMove.repair.blockedWslGit": {
+      "text": "Every worktree must be repairable, and these aren’t: {{list}}. For one whose folder is gone, run git worktree remove --force followed by its path in the project from WSL; for any other, check git worktree list there. Then choose Repair again."
+    },
+    "wslMove.repair.done": {
+      "text": "Worktree links repaired."
+    },
+    "wslMove.repair.failed": {
+      "text": "Orca couldn’t repair these worktrees. Nothing was deleted. Check them with git worktree list, then try again."
+    },
     "wslMove.title": {
       "text": "Move projects to the {{distro}} host"
     },
@@ -61324,6 +61768,9 @@
     },
     "wslMove.preview.counts": {
       "text": "Projects: {{projects}} · Workspaces: {{workspaces}} · Terminals: {{terminals}} · Chats: {{chats}}"
+    },
+    "wslMove.preview.whyHost": {
+      "text": "Work then runs inside Linux, next to your files, so terminals, Git and file changes are faster and more reliable. Your projects don’t change."
     },
     "wslMove.preview.whatHappens": {
       "text": "Your files stay where they are. Terminals restart in the same folder; their output, shell history and agent conversations are kept."
@@ -61363,9 +61810,6 @@
     },
     "wslMove.preview.browserLoginsNotCarried": {
       "text": "Browser sign-ins won’t carry over to this host. Sign in again in its browser tabs after the move."
-    },
-    "wslMove.preview.why": {
-      "text": "Work then runs inside Linux, next to your files, so terminals, Git and file changes are faster and more reliable. Your projects don’t change, and you can move any project back with “Use on this computer again”."
     },
     "wslMove.cancel": {
       "text": "Cancel"
@@ -61426,9 +61870,6 @@
     },
     "wslMove.result.automationsPendingMany": {
       "text": "{{n}} automations are off on the host for now. Orca keeps asking the host to turn them back on."
-    },
-    "wslMove.result.undoHint": {
-      "text": "Changed your mind? After the reload, the sidebar lists these projects as “Moved to {{distro}} host”. Choose “Use on this computer again” there to bring them back as they were before the move."
     },
     "wslMove.result.reset": {
       "text": "The move stopped and everything was put back. The projects work on this computer as before; paused terminals start again when you open them."
@@ -61638,16 +62079,16 @@
       "text": "It cannot move."
     },
     "wslMove.scopeRefused.windowsGitWorktrees": {
-      "text": "Git for Windows recorded some of its worktrees, including any since deleted, and Git on the WSL host can’t use those records. Remove those worktrees, or run git worktree repair from WSL, then move it."
+      "text": "Git for Windows recorded some of its worktrees, and Git on the WSL host can’t use those records. Choose Repair to point them at Linux paths; it names any worktree it can’t repair."
     },
     "wslMove.scopeRefused.windowsGitDir": {
-      "text": "Its Git folder is linked by a Windows path (a worktree or a separate Git folder Git for Windows set up), which Git on the WSL host can’t follow."
+      "text": "Its Git folder is linked by a Windows path (a worktree or a separate Git folder Git for Windows set up), which Git on the WSL host can’t follow. If it is a worktree, run git worktree repair followed by its folder from its main project in WSL. For a separate Git folder, change the path in its .git file to a Linux path. Then check again."
     },
     "wslMove.scopeRefused.gitUnreadable": {
       "text": "Orca couldn’t read its Git details in time to check them, so it stays on this computer. Check again in a moment."
     },
     "wslMove.scopeRefused.mappedDriveUnverifiable": {
-      "text": "Orca couldn’t check where its drive letter points just now. Make sure the drive is connected, then check again."
+      "text": "Orca couldn’t check where its drive letter points just now. Open the drive in File Explorer so Windows reconnects it, then choose Check again."
     },
     "wslMove.reloadToast.title": {
       "text": "Reload to finish the move"
@@ -61663,6 +62104,33 @@
     },
     "wslMove.orchestrator.checkAgain": {
       "text": "Check again"
+    },
+    "wslMove.orchestrator.moveToHost": {
+      "text": "Move to host"
+    },
+    "wslMove.orchestrator.removeHost": {
+      "text": "Remove host…"
+    },
+    "wslMove.orchestrator.distroGone": {
+      "text": "{{distro}} isn't installed any more, so projects moved to its host can't open. Remove the host to remove them from Orca, or install {{distro}} again to move to its new host."
+    },
+    "wslMove.orchestrator.distroReplaced": {
+      "text": "{{distro}} was replaced or restored since your projects moved to it. Move them to its host, or remove the host from Orca. Nothing in the distro is deleted."
+    },
+    "wslMove.orchestrator.distroReplacedConnectFailed": {
+      "text": "Couldn't connect to the {{distro}} host: {{error}}"
+    },
+    "wslMove.orchestrator.distroReplacedUnreachable": {
+      "text": "Couldn't reach {{distro}}. Start it, then choose Move to host again."
+    },
+    "wslMove.orchestrator.distroReplacedFoldersUnreadable": {
+      "text": "Couldn't check which project folders are in {{distro}}, so nothing was moved. Try Move to host again."
+    },
+    "wslMove.orchestrator.distroReplacedRegistryUnreadable": {
+      "text": "Couldn't read Windows' list of WSL distros, so nothing was moved. Try Move to host again."
+    },
+    "wslMove.orchestrator.distroReplacedMoveRunning": {
+      "text": "A move to the {{distro}} host is already running. Try Move to host again when it finishes."
     },
     "wslMove.orchestrator.deferred": {
       "text": "Finishing your move to the {{distro}} host: some terminals are still busy."
@@ -61702,6 +62170,75 @@
     },
     "wslMove.orchestrator.finishPending": {
       "text": "An earlier move to the {{distro}} host is done there. Orca finishes it here when it restarts, or now with Check again."
+    },
+    "wslMove.bridgePrompt.label": {
+      "text": "Move projects to the {{distro}} host"
+    },
+    "wslMove.bridgePrompt.titleOne": {
+      "text": "Move 1 project to the {{distro}} host"
+    },
+    "wslMove.bridgePrompt.titleMany": {
+      "text": "Move {{n}} projects to the {{distro}} host"
+    },
+    "wslMove.bridgePrompt.why": {
+      "text": "Git and terminals get faster and more reliable."
+    },
+    "wslMove.bridgePrompt.waits": {
+      "text": "If something is still running in these projects, the move waits for it. Orca doesn't stop it for you."
+    },
+    "wslMove.bridgePrompt.move": {
+      "text": "Move…"
+    },
+    "wslMove.bridgePrompt.notNow": {
+      "text": "Not now"
+    },
+    "wslMove.bridgePrompt.dontAskAgain": {
+      "text": "Don't ask again"
+    },
+    "wslMove.bridgePrompt.choiceFailed": {
+      "text": "Couldn't save your choice. Try again."
+    },
+    "wslMove.bridgePrompt.choiceBusy": {
+      "text": "Couldn't save that choice while {{distro}} is busy. Try again in a moment."
+    },
+    "wslMove.bridgePrompt.moveFailed": {
+      "text": "Couldn't set up the {{distro}} host."
+    },
+    "wslMove.removalNotice.label": {
+      "text": "WSL projects opened from Windows in {{distro}}"
+    },
+    "wslMove.removalNotice.titleOne": {
+      "text": "1 project in {{distro}} is opened from Windows"
+    },
+    "wslMove.removalNotice.titleMany": {
+      "text": "{{n}} projects in {{distro}} are opened from Windows"
+    },
+    "wslMove.removalNotice.why": {
+      "text": "A future update stops opening WSL projects from Windows. Your files stay where they are."
+    },
+    "wslMove.removalNotice.switchOff": {
+      "text": "Turn on WSL hosts, then move them to the {{distro}} host."
+    },
+    "wslMove.removalNotice.declined": {
+      "text": "Move them to the {{distro}} host to keep using them in Orca."
+    },
+    "wslMove.removalNotice.copyCommand": {
+      "text": "Copy command"
+    },
+    "wslMove.removalNotice.copied": {
+      "text": "Command copied"
+    },
+    "wslMove.removalNotice.turnOn": {
+      "text": "Turn on WSL hosts"
+    },
+    "wslMove.removalNotice.dismiss": {
+      "text": "Dismiss"
+    },
+    "wslMove.removalNotice.wsl1": {
+      "text": "{{distro}} uses WSL 1, which can’t run an Orca host. Convert it with {{command}}, then move the projects to its host, or remove them from Orca."
+    },
+    "wslMove.removalNotice.checkAgain": {
+      "text": "Check again"
     },
     "onboarding.language.back": {
       "text": "Languages"
@@ -62511,10 +63048,70 @@
       "text": "Git for Windows is not installed. Install it from git-scm.com, then try again."
     },
     "wslDriveProject.blocker.wslWorktrees": {
-      "text": "WSL Git created these workspaces, and Git for Windows cannot read them: {{paths}}. Remove them, or keep this project on WSL Git."
+      "text": "WSL Git created these workspaces, and Git for Windows cannot read them: {{paths}}. Choose Repair to point them at Windows paths (git in WSL terminals then can’t use them, as with workspaces Git for Windows creates), remove them, or keep this project on WSL Git."
     },
     "wslDriveProject.blocker.worktreeFolder": {
       "text": "New workspaces for this project are set to go inside WSL. Choose a folder on a Windows drive in this project’s settings first."
+    },
+    "wslDriveRuntimeAsk.saveFailed": {
+      "text": "Couldn't save your choice. Try again."
+    },
+    "wslDriveRuntimeAsk.notNow": {
+      "text": "Not now"
+    },
+    "wslDriveRuntimeAsk.global.title": {
+      "text": "Make Windows the default runtime"
+    },
+    "wslDriveRuntimeAsk.global.why": {
+      "text": "New projects run in WSL by default. Orca is ending support for running agents in WSL for projects on Windows drives, so new projects should run on Windows, where agents may need you to sign in again. Projects that use WSL now keep it, and keep their agent sign-ins, until you choose for each one."
+    },
+    "wslDriveRuntimeAsk.global.useWindows": {
+      "text": "Use Windows"
+    },
+    "wslDriveRuntimeAsk.global.movedWorkspace": {
+      "text": "Agents in {{name}}’s workspace in {{from}} will start with {{to}}’s setup; its terminals keep starting in {{from}}."
+    },
+    "wslDriveRuntimeAsk.global.movedWorkspaceFix": {
+      "text": "If that’s not what you want, set the project to Windows or to its own distro in Settings first."
+    },
+    "wslDriveRuntimeAsk.project.title": {
+      "text": "Run {{name}} on Windows"
+    },
+    "wslDriveRuntimeAsk.project.why": {
+      "text": "{{name}} is on a Windows drive but runs in {{distro}}. Orca is ending support for that, so run it on Windows instead (recommended). Agents may need you to sign in again on Windows."
+    },
+    "wslDriveRuntimeAsk.project.cloneOffer": {
+      "text": "To keep working in {{distro}}, clone the repository into it instead. Uncommitted work is not copied over."
+    },
+    "wslDriveRuntimeAsk.project.cloneLater": {
+      "text": "To keep working in {{distro}}, add it as a WSL host in Settings and clone the repository there. Uncommitted work is not copied over."
+    },
+    "wslDriveRuntimeAsk.project.review": {
+      "text": "New terminals and agents in {{name}} start on Windows. Its tabs and workspaces stay, but chats started in WSL can’t be resumed on Windows."
+    },
+    "wslDriveRuntimeAsk.project.runOnWindows": {
+      "text": "Run on Windows"
+    },
+    "wslDriveRuntimeAsk.project.clone": {
+      "text": "Clone into {{distro}}"
+    },
+    "wslDriveRuntimeAsk.project.confirm": {
+      "text": "Run on Windows"
+    },
+    "wslDriveRuntimeAsk.project.lineEndings": {
+      "text": "Also save core.autocrlf=true in this repo, so Git run from a WSL shell agrees with Git for Windows on line endings."
+    },
+    "wslDriveRuntimeAsk.project.lineEndingsFailed": {
+      "text": "Orca could not set core.autocrlf in this repo."
+    },
+    "wslDriveRuntimeAsk.project.otherDistro": {
+      "text": "A workspace of {{name}} is inside {{otherDistro}}. Its terminals keep starting in {{otherDistro}} whichever you choose."
+    },
+    "wslDriveRuntimeAsk.project.wslFolder": {
+      "text": "Part of {{name}} is inside {{distro}}, so it can’t switch to Windows as a whole. Clone its Windows-drive repository into {{distro}}, or remove the WSL folder from the project first."
+    },
+    "wslDriveRuntimeAsk.project.repairOneWay": {
+      "text": "Repair can’t be undone: those workspaces then work only with Git for Windows."
     },
     "wslDriveUnc.label": {
       "text": "Location"
@@ -63158,6 +63755,9 @@
     "agentPicker.legacyTag": {
       "text": "Legacy"
     },
+    "agentPicker.fewerModels": {
+      "text": "Fewer models"
+    },
     "agentPicker.moreModelsWithCount": {
       "text": "More models ({{total}})"
     },
@@ -63185,17 +63785,20 @@
     "agentPicker.agents": {
       "text": "Agents"
     },
-    "agentPicker.noChat": {
-      "text": "No chat for {{agent}}"
-    },
-    "agentPicker.noTerminal": {
-      "text": "No terminal for {{agent}}"
-    },
     "agentPicker.openAsChat": {
       "text": "Open as chat"
     },
     "agentPicker.openAsTerminal": {
       "text": "Open as terminal"
+    },
+    "agentPicker.openIn": {
+      "text": "Open in"
+    },
+    "agentPicker.surfaceChat": {
+      "text": "Chat"
+    },
+    "agentPicker.surfaceTerminal": {
+      "text": "Terminal"
     },
     "automations.runFailures.botProviderErrorNotSaved": {
       "text": "The bot's turn failed, but this run did not save the provider's error. The original Chat may contain more details."
@@ -64439,6 +65042,27 @@
     "bots.new.namePlaceholder": {
       "text": "Name your bot"
     },
+    "bots.new.linkProject": {
+      "text": "Link to a project"
+    },
+    "bots.new.removeProject": {
+      "text": "Remove project"
+    },
+    "bots.new.searchProjects": {
+      "text": "Search projects…"
+    },
+    "bots.new.noProjectsMatch": {
+      "text": "No matching projects"
+    },
+    "bots.new.projectStandalone": {
+      "text": "None (standalone)"
+    },
+    "bots.new.addProject": {
+      "text": "Add project…"
+    },
+    "bots.new.manageProjects": {
+      "text": "Manage projects"
+    },
     "bots.new.picture": {
       "text": "Picture"
     },
@@ -64556,17 +65180,14 @@
     "bots.new.agentsKeepRunning": {
       "text": "Their agents keep running."
     },
-    "bots.new.uploadOrPaste": {
-      "text": "<upload>Upload</upload> or paste"
-    },
     "bots.new.purposeLabel": {
       "text": "Identity"
     },
     "bots.new.purposePlaceholder": {
       "text": "Who it is and what it does"
     },
-    "bots.new.uploadPasteOrDrop": {
-      "text": "or upload, paste or drop your own"
+    "bots.new.upload": {
+      "text": "Upload"
     },
     "bots.new.pasteHint": {
       "text": "Paste an image with {{shortcut}}"
@@ -65114,6 +65735,9 @@
     "bots.connectors.needYou_other": {
       "text": "{{count}} need you"
     },
+    "bots.connectors.addAnotherServer": {
+      "text": "Add another server"
+    },
     "bots.files.tab": {
       "text": "Files"
     },
@@ -65256,7 +65880,7 @@
       "text": "Drop to use"
     },
     "bots.avatar.generate.placeholder": {
-      "text": "Describe your bot's look…"
+      "text": "Describe a look…"
     },
     "bots.avatar.generate.describe": {
       "text": "Picture description"
@@ -65279,11 +65903,17 @@
     "bots.avatar.generate.cancelRunning": {
       "text": "Cancel generating"
     },
-    "bots.avatar.generate.edit": {
-      "text": "Edit description"
-    },
     "bots.avatar.generate.signedOut": {
       "text": "{{agent}} isn't signed in. Sign in to it, then try again."
+    },
+    "bots.avatar.generate.signIn": {
+      "text": "Sign in"
+    },
+    "bots.avatar.generate.signInAgent": {
+      "text": "Sign in to {{agent}}"
+    },
+    "bots.avatar.generate.signInToGenerate": {
+      "text": "Sign in to generate…"
     },
     "bots.avatar.generate.usageLimit": {
       "text": "{{agent}} hit its usage limit. Try again later."
@@ -65305,6 +65935,9 @@
     },
     "bots.avatar.generate.agent": {
       "text": "Generate with {{agent}}"
+    },
+    "bots.avatar.generate.needsAgent": {
+      "text": "Needs Codex or Grok signed in."
     },
     "bots.linear.connection.unlinked": {
       "text": "Finish setup to link your Linear account in {{workspace}}."
@@ -65437,9 +66070,6 @@
     },
     "bots.github.allRepositoriesShort": {
       "text": "all repositories"
-    },
-    "bots.github.pill.on": {
-      "text": "<name/> is on GitHub"
     },
     "bots.github.pill.saved": {
       "text": "GitHub saved your changes"
@@ -68888,6 +69518,9 @@
     "bots.apps.line.intercom": {
       "text": "Search conversations, contacts and articles"
     },
+    "bots.apps.line.discord": {
+      "text": "Channels, threads, and direct messages"
+    },
     "bots.apps.mcp.adding": {
       "text": "Adding {{app}}…"
     },
@@ -69059,6 +69692,54 @@
     "bots.panel.more": {
       "text": "More"
     },
+    "bots.panel.projectRepoCount": {
+      "text": "{{count}} repos"
+    },
+    "bots.panel.linkedProjectSubtitle": {
+      "text": "Linked project context"
+    },
+    "bots.panel.contextRepos": {
+      "text": "Repositories"
+    },
+    "bots.panel.contextNoRepos": {
+      "text": "Standalone project (no repos yet)"
+    },
+    "bots.panel.contextEnvVars": {
+      "text": "Environment variables"
+    },
+    "bots.panel.contextEnvCount": {
+      "text": "{{count}} inherited"
+    },
+    "bots.panel.contextNone": {
+      "text": "None"
+    },
+    "bots.panel.contextSecrets": {
+      "text": "Project secrets"
+    },
+    "bots.panel.contextSecretsGranted": {
+      "text": "{{granted}} of {{total}} granted"
+    },
+    "bots.panel.contextSkills": {
+      "text": "Project skills"
+    },
+    "bots.panel.contextSkillsLinked": {
+      "text": "Linked"
+    },
+    "bots.panel.contextInstructions": {
+      "text": "Instructions"
+    },
+    "bots.panel.contextMcp": {
+      "text": "Project MCP servers"
+    },
+    "bots.panel.contextEnabled": {
+      "text": "Enabled"
+    },
+    "bots.panel.manageInBotSettings": {
+      "text": "Manage in Bot Settings"
+    },
+    "bots.panel.openProjectSettings": {
+      "text": "Open Project Settings"
+    },
     "bots.panel.needYou_one": {
       "text": "{{count}} needs you"
     },
@@ -69100,6 +69781,9 @@
     },
     "bots.panel.disconnected": {
       "text": "Disconnected"
+    },
+    "bots.panel.projectSection": {
+      "text": "Project"
     },
     "bots.needs.access": {
       "text": "{{person}} asked for access"
@@ -69790,6 +70474,9 @@
     },
     "bots.cloudSignIn.webhooksNotReaching": {
       "text": "Orca Cloud isn’t reaching {{name}}, so it can’t make webhooks yet."
+    },
+    "bots.cloudSignIn.discord": {
+      "text": "Discord connects through Orca Cloud. Sign in to Orca to continue."
     },
     "bots.tabs.homeDetail": {
       "text": "Home: the bot's main chat. Its memory, automations and requests from others land here."
@@ -70845,7 +71532,7 @@
       "text": "Your {{agent}} already has a tool named {{name}}, which this bot gets too. Pick another name with --name."
     },
     "bots.failures.toolNameTakenByCodexStdio": {
-      "text": "Your Codex already has a local tool named {{name}}, so this bot's {{name}} can't run. Rename this bot's tool."
+      "text": "Codex already has a tool named {{name}}. Rename this bot's {{name}} tool."
     },
     "bots.failures.toolNotUpdated": {
       "text": "The tool was not updated."
@@ -71263,6 +71950,120 @@
     },
     "bots.offline": {
       "text": "Offline"
+    },
+    "bots.discord.connect.linked": {
+      "text": "Discord linked."
+    },
+    "bots.discord.connection.yourDefaultHere": {
+      "text": "Your default here: {{name}}"
+    },
+    "bots.discord.connection.removeSharedNote": {
+      "text": "People in {{server}} can no longer ask {{name}}, and its Discord people and roles here are cleared. Your account stays connected in {{server}}; disconnect it in Settings › Discord if no other computer uses it."
+    },
+    "bots.discord.connection.removeLastNote": {
+      "text": "People in {{server}} can no longer ask {{name}}, and its Discord people and roles here are cleared. Orca disconnects {{server}} from your account and stays in Discord if another Orca account still uses it."
+    },
+    "bots.discord.connection.removeConfirm": {
+      "text": "Remove"
+    },
+    "bots.discord.connection.disconnectRetryHint": {
+      "text": "{{error}} You can retry disconnecting {{server}} in Settings › Discord."
+    },
+    "bots.discord.connection.finishSetup": {
+      "text": "Finish setup"
+    },
+    "bots.discord.connection.unlinked": {
+      "text": "Link your Discord account to answer in {{server}}."
+    },
+    "bots.discord.connection.notInstalled": {
+      "text": "Orca is not installed in {{server}}."
+    },
+    "bots.discord.connection.keptOnOtherComputer": {
+      "text": "Kept {{server}} connected — still used on another computer."
+    },
+    "bots.discord.whoCanAsk.deletedRole": {
+      "text": "Deleted role"
+    },
+    "bots.discord.whoCanAsk.roleTag": {
+      "text": "Discord role"
+    },
+    "bots.discord.whoCanAsk.roleNote": {
+      "text": "Anyone with {{roles}} in {{server}} can ask {{name}} and use its tools. Approvals still need {{owner}}."
+    },
+    "bots.discord.whoCanAsk.addOneRole": {
+      "text": "Add 1 role"
+    },
+    "bots.discord.whoCanAsk.addSelected": {
+      "text": "Add {{count}}"
+    },
+    "bots.discord.whoCanAsk.searchIn": {
+      "text": "Search Discord roles or people in {{server}}"
+    },
+    "bots.discord.whoCanAsk.rolesHeading": {
+      "text": "Discord roles"
+    },
+    "bots.discord.whoCanAsk.peopleIn": {
+      "text": "Seen in {{server}}"
+    },
+    "bots.discord.whoCanAsk.add": {
+      "text": "Add people or Discord roles"
+    },
+    "bots.discord.whoCanAsk.noMatch": {
+      "text": "No role or person matching “{{query}}”"
+    },
+    "bots.discord.whoCanAsk.noMatchDetail": {
+      "text": "Discord roles and people Orca has seen in {{server}} can be added. Anyone else gets a reply to ask you."
+    },
+    "bots.discord.whoCanAsk.outsiders": {
+      "text": "Everyone else in {{server}} gets a reply to ask you."
+    },
+    "bots.discord.whoCanAsk.needsSetup": {
+      "text": "Finish setup to link Discord and install Orca in {{server}}, then pick roles or people here."
+    },
+    "bots.discord.whoCanAsk.you": {
+      "text": "you"
+    },
+    "bots.discord.account.title": {
+      "text": "Discord"
+    },
+    "bots.discord.account.descriptionOnHost": {
+      "text": "Your personal default when you mention @Orca without naming one on {{host}}."
+    },
+    "bots.discord.account.description": {
+      "text": "Your personal default when you mention @Orca without naming one, per server and for direct messages."
+    },
+    "bots.discord.account.disconnectTitle": {
+      "text": "Disconnect {{server}}?"
+    },
+    "bots.discord.account.disconnectNote": {
+      "text": "Disconnects {{server}} from your Orca account. Make sure no other computer on your account still uses it. Orca stays in Discord if another Orca account still uses it."
+    },
+    "bots.discord.account.disconnect": {
+      "text": "Disconnect"
+    },
+    "bots.discord.account.dmAndFallback": {
+      "text": "Direct messages and fallback"
+    },
+    "bots.discord.account.linkedAs": {
+      "text": "Linked as @{{username}}"
+    },
+    "bots.discord.account.globalDefaultLabel": {
+      "text": "Your default for direct messages and fallback"
+    },
+    "bots.discord.account.noBotsInServer": {
+      "text": "No bots in this server"
+    },
+    "bots.discord.account.yourDefaultHere": {
+      "text": "Your default in this server"
+    },
+    "bots.discord.account.serverDefaultLabel": {
+      "text": "Your default in {{server}}"
+    },
+    "bots.discord.account.linkFromApp": {
+      "text": "Link Discord from Orca on a computer paired to {{host}}."
+    },
+    "bots.discord.account.unlinked": {
+      "text": "Add Discord from Connectors or Settings › Accounts › Linked accounts to link your account."
     },
     "plugins.requiredFailures.toast": {
       "text": "A required plugin could not be installed"
@@ -72145,6 +72946,15 @@
     },
     "perfNotices.dontShowAgain": {
       "text": "Don't show again"
+    },
+    "perfNotices.orcaChatHistory.title": {
+      "text": "Free up space from old chats"
+    },
+    "perfNotices.orcaChatHistory.description": {
+      "text": "Your saved chats use {{size}}. Delete chats from deleted workspaces to free space."
+    },
+    "perfNotices.orcaChatHistory.review": {
+      "text": "Review setting"
     },
     "ui.monthCalendar.previous": {
       "text": "Previous month"
