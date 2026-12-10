@@ -437,8 +437,7 @@
     "opencode": {
       "invalidConfig": "OpenCode không thể áp dụng lựa chọn model này cho cấu hình khởi chạy. Hãy kiểm tra cấu hình khởi chạy OpenCode rồi thử lại hoặc bỏ qua lựa chọn model.",
       "unsupportedLaunch": "OpenCode không thể áp dụng lựa chọn model này cho lần ra mắt này. Bắt đầu một terminal cục bộ mới với các đối số khởi chạy được hỗ trợ hoặc bỏ qua lựa chọn model.",
-      "updateRequired": "OpenCode không thể bắt đầu một cách an toàn với model đã chọn trên phiên bản này. Cập nhật OpenCode lên bản phát hành được hỗ trợ hoặc bỏ qua lựa chọn model.",
-      "notFound": "Không tìm thấy OpenCode. Hãy cài đặt OpenCode hoặc đặt lệnh OpenCode trong Settings thành đường dẫn đầy đủ, hoặc bỏ qua lựa chọn model."
+      "updateRequired": "OpenCode không thể bắt đầu một cách an toàn với model đã chọn trên phiên bản này. Cập nhật OpenCode lên bản phát hành được hỗ trợ hoặc bỏ qua lựa chọn model."
     },
     "reconnectServer": "Kết nối lại với máy chủ Orca của không gian làm việc này rồi thử lại.",
     "sshUnavailable": "Khởi chạy terminal không khả dụng trên máy chủ SSH này. Mở một terminal trong không gian làm việc và khởi động agent ở đó.",
@@ -2934,8 +2933,7 @@
             "zoom": "Thu phóng",
             "zoomIn": "Phóng to",
             "zoomOut": "Thu nhỏ",
-            "zoomPercent": "Thu phóng {{value0}}%",
-            "fitWidth": "Vừa theo chiều rộng"
+            "zoomPercent": "Thu phóng {{value0}}%"
           },
           "GrabConfirmationSheet": {
             "26fd87f4df": "Sao chép",
@@ -17928,8 +17926,7 @@
             "restoredMoved": "Đã chuyển tiếp cổng {{port}} từ {{host}} đến localhost:{{localPort}}",
             "restoredMovedReason": "localhost:{{previousPort}} đang được dùng trên máy tính này.",
             "updateServer": "Không thể chuyển tiếp cổng {{port}} từ {{host}}. Hãy cập nhật Orca trên {{host}} rồi thử lại.",
-            "useSshPorts": "Không thể chuyển tiếp cổng {{port}} từ {{host}}. Hãy chuyển tiếp cổng này trong Cổng rồi thử lại.",
-            "unavailableInWeb": "Không thể chuyển tiếp cổng {{port}} từ {{host}}. Chuyển tiếp cổng không khả dụng trong web client."
+            "useSshPorts": "Không thể chuyển tiếp cổng {{port}} từ {{host}}. Hãy chuyển tiếp cổng này trong Cổng rồi thử lại."
           }
         }
       },
@@ -18448,8 +18445,7 @@
       "runsInUntitledChat": "Một cuộc trò chuyện chưa đặt tên",
       "search": "Tìm bot và dự án...",
       "searchEmpty": "Không có bot hoặc dự án nào khớp với tìm kiếm.",
-      "when": "Khi",
-      "sessionInChat": "Tiếp tục cuộc trò chuyện"
+      "when": "Khi"
     },
     "eventsWontFire": "Chỉ chạy theo lịch: cần trình kết nối {{connectors}}",
     "extraAgentArgs": {
@@ -19774,10 +19770,7 @@
         "skipped": "Đã bỏ qua",
         "suggested": "Được đề xuất",
         "yourAnswer": "Câu trả lời của bạn…",
-        "heldTextLimit": "Câu trả lời của bạn được gửi dưới dạng một bình luận, tối đa {{max}} ký tự. Hãy rút gọn câu trả lời và thử lại.",
-        "answeredSkippedCount": "{{count}} đã trả lời, {{skipped}} đã bỏ qua",
-        "skip": "Bỏ qua",
-        "skipQuestion": "Bỏ qua câu hỏi này"
+        "heldTextLimit": "Câu trả lời của bạn được gửi dưới dạng một bình luận, tối đa {{max}} ký tự. Hãy rút gọn câu trả lời và thử lại."
       },
       "cancel": {
         "confirmMany": "Hủy {{count}} mục",
@@ -19905,32 +19898,7 @@
         "cancel": "Hủy",
         "done": "Xong",
         "more": "Thêm",
-        "select": "Chọn {{title}}",
-        "waitingOn": {
-          "ciChecks": "Kiểm tra CI",
-          "githubActionsBuild": "Build GitHub Actions",
-          "deploy": "triển khai",
-          "prMerge": "gộp PR",
-          "prClose": "đóng PR",
-          "prReview": "xem xét PR",
-          "githubReply": "trả lời GitHub",
-          "prUpdate": "cập nhật PR",
-          "githubIssue": "issue GitHub",
-          "securityAlert": "cảnh báo bảo mật",
-          "githubEvent": "sự kiện GitHub",
-          "slackReply": "trả lời Slack",
-          "slackReaction": "phản ứng Slack",
-          "linearIssue": "issue Linear",
-          "email": "email",
-          "calendarEvent": "sự kiện lịch",
-          "webhook": "webhook",
-          "event": "sự kiện",
-          "automation": "tự động hóa"
-        },
-        "waitingOnReminder": "Đang chờ nhắc nhở",
-        "waitingOnUntil": "Đang chờ {{what}} · đến {{when}}",
-        "waitingOnReminderAt": "Đang chờ nhắc nhở · {{when}}",
-        "waitingOnEvent": "Đang chờ {{what}}"
+        "select": "Chọn {{title}}"
       },
       "selected": "{{count}} đã chọn",
       "snooze": {
@@ -20430,7 +20398,8 @@
       "boundProject": "Dự án được gán",
       "boundProjectDetail": "Tùy chọn. Để trống để giữ bot này như một bot thư mục độc lập.",
       "standaloneBot": "Không (độc lập)",
-      "secretGrantDetail": "Cho phép bot này sử dụng secret của dự án này trong các lần chạy được chủ sở hữu phê duyệt."
+      "secretGrantDetail": "Cho phép bot này sử dụng secret của dự án này trong các lần chạy được chủ sở hữu phê duyệt.",
+      "thisComputerDetail": "Máy tính này"
     },
     "setup": {
       "for": "cho {{name}}",
@@ -21371,7 +21340,7 @@
     "sharingPage": {
       "teammates": "Đồng đội",
       "add": "Thêm",
-      "copyLink": "Chia sẻ bản sao",
+      "copyLink": "Sao chép liên kết",
       "createCopyLink": "Tạo liên kết sao chép",
       "anyoneCanCopy": "Bất kỳ ai có liên kết đều có thể tạo một bản sao",
       "linkActions": "Hành động liên kết",
@@ -21780,8 +21749,7 @@
       "grab": "Lấy",
       "profile": "Hồ sơ",
       "resetViewport": "Đặt lại kích thước khung nhìn",
-      "resetZoom": "Đặt lại thu phóng",
-      "stopFitWidth": "Dừng vừa theo chiều rộng"
+      "resetZoom": "Đặt lại thu phóng"
     },
     "userAgentMigration": {
       "degradedDescription": "Không thể kiểm tra lựa chọn nhận dạng trình duyệt cũ. Chọn Làm sạch hoặc Gốc trong cài đặt Trình duyệt; những thay đổi có hiệu lực sau khi khởi động lại.",
@@ -21871,7 +21839,9 @@
         "warning": "Đã nhập có cảnh báo",
         "error": "Thất bại"
       },
-      "cookiesHost": "Nhập vào {{host}}"
+      "closeBrowserHint": "Đóng hẳn {{browser}} trước khi nhập",
+      "sshDestinationHint": "Cookie được nhập vào {{host}}; mật khẩu, lịch sử và tiện ích mở rộng được lưu trên thiết bị này.",
+      "remoteCookiesOnlyHint": "Cookie được nhập vào {{host}}. Mật khẩu, lịch sử và tiện ích mở rộng chỉ áp dụng cho hồ sơ cục bộ."
     }
   },
   "browserTab": {
@@ -23045,12 +23015,7 @@
         "agentSwitchNoAccount": "Không thể chuyển sang {{targetAgent}}: nó chưa đăng nhập ở đây. Đăng nhập vào {{targetAgent}}, sau đó gửi tin nhắn này lại. Cuộc trò chuyện này vẫn ở {{agent}}.",
         "agentSwitchDropsApprovals": "{{targetAgent}} không thể hỏi trước khi hành động, nên cuộc trò chuyện này vẫn ở {{agent}} trong lúc nó xin phê duyệt.",
         "agentSwitchFailed": "Không thể chuyển agent, nên cuộc trò chuyện này vẫn ở {{agent}}.",
-        "permissionCheckUnavailable": "{{agent}} không thể kiểm tra quyền công cụ. Một số hành động không chạy. Bạn có thể tiếp tục trong cuộc trò chuyện này.",
-        "mcpServerFailed": "Máy chủ MCP {{server}} không thể kết nối. Hãy kết nối lại hoặc gỡ bỏ.",
-        "antigravityAccountTypeUnsupported": "Antigravity không hỗ trợ loại tài khoản đã chọn. Hãy cập nhật Antigravity hoặc đổi loại tài khoản trong Settings.",
-        "antigravityCloudProjectMissing": "Google Agent Platform cần một dự án Google Cloud. Chạy `gcloud config set project <id>` hoặc nhập một dự án trong Settings.",
-        "antigravityApiKeyUnreadable": "Khóa API Gemini đã lưu cho Antigravity không đọc được trên máy tính này. Hãy lưu lại tại Settings → Accounts → Antigravity.",
-        "antigravityApiKeyMissing": "Không có khóa API Gemini nào được lưu cho Antigravity và GEMINI_API_KEY không được đặt. Hãy thêm khóa tại Settings → Accounts → Antigravity."
+        "permissionCheckUnavailable": "{{agent}} không thể kiểm tra quyền công cụ. Một số hành động không chạy. Bạn có thể tiếp tục trong cuộc trò chuyện này."
       },
       "fileLinks": {
         "folderUnavailable": "Máy tính này không thể mở thư mục {{value0}}",
@@ -25074,23 +25039,8 @@
         "retry": "Thử lại"
       },
       "mobile": {
-        "remoteHostDescription": "Điều khiển terminal và agent trên {{host}} từ điện thoại.",
-        "remote": {
-          "title": "Ghép cặp điện thoại với {{host}}",
-          "overview": "Điện thoại của bạn kết nối trực tiếp đến {{host}}.",
-          "offline": "{{host}} đang ngoại tuyến. Hãy kết nối lại {{host}} để ghép cặp điện thoại.",
-          "updateRequired": "Cập nhật Orca trên {{host}} để ghép cặp điện thoại từ đây.",
-          "terminalFallback": "Cho đến lúc đó, hãy chạy lệnh này trong terminal trên {{host}}:",
-          "pathGroup": "Cách điện thoại truy cập {{host}}",
-          "relayDescription": "Điện thoại có thể dùng dữ liệu di động hoặc bất kỳ Wi‑Fi nào. Dùng tài khoản Orca của {{host}}.",
-          "localDescription": "Điện thoại phải cùng mạng hoặc Tailscale với {{host}}.",
-          "relaySignedOutTitle": "{{host}} cần đăng nhập Orca cho Relay.",
-          "signInWaiting": "Phê duyệt đăng nhập trong trình duyệt. Mã xác nhận: {{code}}",
-          "signInHost": "Đăng nhập {{host}} vào Orca",
-          "relayNotEntitled": "Orca Relay không đi kèm với tài khoản Orca mà {{host}} đang đăng nhập.",
-          "useRelay": "Dùng Relay",
-          "relayOnlyNote": "Chỉ Relay: {{host}} chỉ lắng nghe trên chính nó, nên điện thoại kết nối qua Orca Relay."
-        }
+        "localOnlyNotice": "Điều khiển terminal và agent từ điện thoại. Các cài đặt này áp dụng cho máy tính này, không phải {{host}}.",
+        "pairingLocalOnlyNotice": "Mã QR này dành cho máy tính này, không phải {{host}}."
       }
     },
     "status": {
@@ -25192,8 +25142,7 @@
       "markdownOpenFailed": "Không thể mở tệp markdown.",
       "missingBaseBranchHelp": "Tạo một commit ban đầu (ví dụ trên main) hoặc chọn một nhánh hiện có trong Tạo từ, rồi thử lại.",
       "worktreeCreateFailed": "Không thể tạo worktree.",
-      "undoCreateKeptContent": "'{{name}}' có nội dung được thêm sau khi được tạo, nên Hoàn tác đã giữ nó.",
-      "redoDeleteKeptChanges": "'{{name}}' đã thay đổi sau khi Undo khôi phục, nên Redo giữ lại nó."
+      "undoCreateKeptContent": "'{{name}}' có nội dung được thêm sau khi được tạo, nên Hoàn tác đã giữ nó."
     },
     "ui": {
       "dialog": {
@@ -26181,8 +26130,7 @@
       "scopeDetails": "Giới thiệu về phạm vi sparse checkout",
       "scopeExplanation": "Bộ chọn thư mục chỉ thay đổi những gì bạn thấy, không thay đổi tệp nào được checkout. Thư mục gốc của kho mã nguồn gồm thư mục gốc đã checkout và các tệp ở thư mục cha.",
       "sparseStatus": "Sparse checkout",
-      "combinedSearchExplanation": "Tìm kiếm bao gồm các tệp hiện có trên ổ đĩa.",
-      "startingDistro": "Đang khởi động {{distro}}…"
+      "combinedSearchExplanation": "Tìm kiếm bao gồm các tệp hiện có trên ổ đĩa."
     },
     "combinedSearch": {
       "files": "Tệp",
@@ -27325,7 +27273,8 @@
       },
       "defaultAgentTitle": "Agent mặc định",
       "defaultAgentAuto": "Tự động",
-      "chatCommandTerminalOnly": "Cài đặt Command chỉ áp dụng khi {{agent}} mở trong CLI. Cuộc trò chuyện khởi chạy {{agent}} với {{command}}."
+      "chatCommandTerminalOnly": "Cài đặt Command chỉ áp dụng khi {{agent}} mở trong CLI. Cuộc trò chuyện khởi chạy {{agent}} với {{command}}.",
+      "permissionOwnShort": "Cài đặt riêng"
     },
     "appearance": {
       "appIcon": {
@@ -27496,7 +27445,7 @@
       "addMemory": "Thêm bộ nhớ",
       "addMemoryPlaceholder": "Ghi nhớ điều mới…",
       "agent": "Agent",
-      "agentModelDescription": "Dùng cho các cuộc trò chuyện và tác vụ tự động của bot. Thay đổi model và tùy chọn áp dụng cho Home Chat hiện có ở tin nhắn tiếp theo.",
+      "agentModelDescription": "Dùng cho các cuộc trò chuyện và tác vụ tự động của bot. Model mới áp dụng cho các cuộc trò chuyện mới; Home Chat vẫn giữ model hiện tại.",
       "askNewHomeChat": "Hỏi trước khi tạo Home Chat mới",
       "askNewHomeChatDescription": "Xác nhận trước khi Home Chat mới thay thế cuộc trò chuyện mà bot đang tiếp tục.",
       "avatarSlackNote": "Slack nhận ảnh, không nhận màu hay trang phục.",
@@ -27782,7 +27731,14 @@
         "linkDiscord": "Kết nối Discord",
         "notInstalled": "Chưa cài đặt"
       },
-      "noDiscordBots": "Chưa có bot nào trên Discord"
+      "noDiscordBots": "Chưa có bot nào trên Discord",
+      "permissionDefaultShort": "Mặc định",
+      "permissionDefaultTooltip": "Theo Cài đặt → Agent",
+      "permissionDefaultTooltipOnHost": "Theo Cài đặt → Agent trên {{host}}",
+      "permissionDefaultTooltipFallback": "Theo Cài đặt → Agent. {{agent}} chưa có {{configured}} nên sẽ khởi động ở {{mode}}.",
+      "permissionDefaultTooltipFallbackOnHost": "Theo Cài đặt → Agent trên {{host}}. {{agent}} chưa có {{configured}} nên sẽ khởi động ở {{mode}}.",
+      "permissionHostOffline": "{{host}} ngoại tuyến",
+      "permissionUnknown": "Không xác định"
     },
     "breadcrumb": {
       "close": "Đóng cài đặt",
@@ -28158,18 +28114,7 @@
       "diffEncodingKeywordCharset": "charset",
       "diffEncodingKeywordGbk": "GBK",
       "diffEncodingKeywordGb18030": "GB18030",
-      "searchFileEncodings": "Tìm mã hóa",
-      "defaultWorktreeHost": {
-        "title": "Máy chủ mặc định cho worktree mới",
-        "description": "Được chọn trước trong Run on khi tạo worktree, nếu dự án được thiết lập ở đó.",
-        "automatic": "Tự động",
-        "automaticDetail": "Theo dõi workspace đang hoạt động",
-        "keywordHost": "máy chủ mặc định",
-        "keywordRemote": "máy chủ từ xa",
-        "keywordRunOn": "chạy trên",
-        "keywordSsh": "ssh",
-        "keywordServer": "máy chủ"
-      }
+      "searchFileEncodings": "Tìm mã hóa"
     },
     "groupHooks": {
       "description": "Các script chạy trong thư mục này khi tạo không gian làm việc. Mọi không gian làm việc đều dùng chung thư mục này. Script cục bộ được lưu trên máy này; script `orca.yaml` được chia sẻ với nhóm của bạn.",
@@ -30334,10 +30279,7 @@
     "cancel": "Hủy",
     "entry": {
       "hostRow": "Di chuyển dự án từ bản phân phối này…",
-      "projectMenu": "Di chuyển đến máy chủ {{distro}}…",
-      "hostRowOffer_one": "{{count}} dự án mở tệp của distro này từ Windows.",
-      "hostRowOffer_other": "{{count}} dự án mở tệp của distro này từ Windows.",
-      "hostRowOfferMove": "Di chuyển dự án…"
+      "projectMenu": "Di chuyển đến máy chủ {{distro}}…"
     },
     "loading": "Đang kiểm tra các dự án trong {{distro}}…",
     "orchestrator": {
@@ -30493,15 +30435,14 @@
       "blockedWindowsGit": "Mọi worktree phải có thể sửa, và những cái này không: {{list}}. Với cái mà thư mục mất, chạy git worktree remove --force theo sau đường dẫn của nó trong dự án với Git cho Windows; với cái khác, kiểm tra git worktree list đó. Sau đó chọn Sửa lại.",
       "blockedWslGit": "Mọi worktree phải có thể sửa, và những cái này không: {{list}}. Với cái mà thư mục mất, chạy git worktree remove --force theo sau đường dẫn của nó trong dự án từ WSL; với cái khác, kiểm tra git worktree list đó. Sau đó chọn Sửa lại.",
       "done": "Đã sửa liên kết worktree.",
-      "failed": "Orca không thể sửa worktree này. Không xóa gì. Kiểm tra bằng git worktree list, sau đó thử lại.",
-      "blockedUnreadable": "{{path}} (Orca không thể truy cập thư mục của nó)"
+      "failed": "Orca không thể sửa worktree này. Không xóa gì. Kiểm tra bằng git worktree list, sau đó thử lại."
     },
     "bridgePrompt": {
       "label": "Chuyển dự án sang máy chủ {{distro}}",
       "titleOne": "Chuyển 1 dự án sang máy chủ {{distro}}",
       "titleMany": "Chuyển {{n}} dự án sang máy chủ {{distro}}",
       "why": "Git và terminal nhanh và tin cậy hơn.",
-      "waits": "Dự án có công việc đang chạy không thể di chuyển cho đến khi kết thúc. Orca không dừng nó giúp bạn.",
+      "waits": "Nếu vẫn còn tác vụ đang chạy trong các dự án này, việc di chuyển sẽ chờ tác vụ đó xong. Orca không tự dừng nó giúp bạn.",
       "move": "Chuyển…",
       "notNow": "Không bây giờ",
       "dontAskAgain": "Đừng hỏi nữa",
@@ -30579,9 +30520,6 @@
       "needAttention_other": "{{count}} cần chú ý",
       "busy": "Bận",
       "busyOn": "Bận: {{names}}"
-    },
-    "plugins": {
-      "unavailableOnPage": "Không khả dụng trên trang này"
     }
   },
   "newWorkspace": {
