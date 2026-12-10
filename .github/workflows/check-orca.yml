@@ -17,6 +17,8 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       GITHUB_TOKEN: ${{ github.token }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -44,4 +46,14 @@ jobs:
           Found by [this run]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID).
           BODY
           n=$(gh issue list --state open --search "\"$title\" in:title" --json number -q '.[0].number')
-          if [ -n "$n" ]; then gh issue edit "$n" --body-file body.md; else gh issue create --title "$title" --body-file body.md; fi
+          if [ -n "$n" ]; then gh issue edit "$n" --body-file body.md; exit 0; fi
+          url=$(gh issue create --title "$title" --body-file body.md --assignee "$GITHUB_REPOSITORY_OWNER")
+          echo "url=$url" >> "$GITHUB_ENV"
+      - name: Notify on Telegram
+        # ponytail: only for a new issue, so an open one doesn't ping every day
+        if: env.url != '' && env.TELEGRAM_BOT_TOKEN != ''
+        run: |
+          curl -fsS "https://api.telegram.org/bot$TELEGRAM_BOT_TOKEN/sendMessage" \
+            --data-urlencode "chat_id=$TELEGRAM_CHAT_ID" \
+            --data-urlencode "text=Orca ${tag#v}: $missing missing, $changed changed strings to translate
+          $url" > /dev/null
