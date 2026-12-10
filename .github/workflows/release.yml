@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 jobs:
   release:
@@ -27,3 +28,24 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh release create "$GITHUB_REF_NAME" dist/*.zip --title "$GITHUB_REF_NAME" --generate-notes
+      # validate passed, so every key of reference/orca.json is translated: close the
+      # check-orca issues for that Orca version or older, and say so on Telegram.
+      - name: Close translation issues
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          ref=$(node -p "require('./reference/orca.json').version")
+          url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/tag/$GITHUB_REF_NAME"
+          gh issue list --state open --author app/github-actions --search '"translations need an update" in:title' --json number,title \
+            -q '.[] | "\(.number) \(.title)"' | while read -r n _ v _; do
+            v=${v%:}
+            [ "$(printf '%s\n%s\n' "$v" "$ref" | sort -V | tail -1)" = "$ref" ] || continue
+            gh issue close "$n" --comment "Translated in [$GITHUB_REF_NAME]($url)."
+            [ -n "$TELEGRAM_BOT_TOKEN" ] || continue
+            curl -fsS "https://api.telegram.org/bot$TELEGRAM_BOT_TOKEN/sendMessage" \
+              --data-urlencode "chat_id=$TELEGRAM_CHAT_ID" \
+              --data-urlencode "text=Done: Orca $v translations released in $GITHUB_REF_NAME, issue #$n closed.
+          $url" > /dev/null
+          done
