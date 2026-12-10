@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.1 — 2026-12-10
+
+- Resync with the final Orca 1.4.302 catalog and drop 68 keys Orca removed.
+- Add 14 new translations: browser import hints for remote hosts, bot permission defaults, and mobile settings notices.
+- Update 3 changed translations for agent model description, WSL move prompt, and bot sharing link.
+
 ## 1.3.0 — 2026-12-10
 
 - Update translation baseline and minimum supported Orca version to 1.4.302.
