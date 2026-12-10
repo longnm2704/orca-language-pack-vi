@@ -1,5 +1,5 @@
 {
-  "version": "1.4.300",
+  "version": "1.4.302",
   "source": "stablyai/orca@main src/renderer/src/i18n/locales/en.json",
   "entries": {
     "queueBatch.changed": {
@@ -70,6 +70,9 @@
     },
     "agentLaunch.opencode.unsupportedLaunch": {
       "text": "OpenCode cannot apply this model choice to this launch. Start a fresh local terminal with supported launch arguments, or omit the model choice."
+    },
+    "agentLaunch.opencode.notFound": {
+      "text": "OpenCode could not be found. Install OpenCode or set the OpenCode command in Settings to its full path, or omit the model choice."
     },
     "csv.detectingDelimiter": {
       "text": "Detecting delimiter…"
@@ -1442,6 +1445,9 @@
     "browser.toolbar.resetViewport": {
       "text": "Reset viewport size"
     },
+    "browser.toolbar.stopFitWidth": {
+      "text": "Stop fitting to width"
+    },
     "browser.toolbar.findOnPage": {
       "text": "Find on page"
     },
@@ -1769,12 +1775,6 @@
     "browser.import.fromLabel": {
       "text": "From"
     },
-    "browser.import.closeBrowserHint": {
-      "text": "Close {{browser}} completely before importing"
-    },
-    "browser.import.sshDestinationHint": {
-      "text": "Cookies import into {{host}}; passwords, history, and extensions save on this device."
-    },
     "browser.import.noBrowsers": {
       "text": "No supported browsers found on this device."
     },
@@ -1829,11 +1829,11 @@
     "browser.import.completeSubtitleGeneric": {
       "text": "Review the import results below"
     },
-    "browser.import.remoteCookiesOnlyHint": {
-      "text": "Cookies import into {{host}}. Passwords, history, and extensions apply to local profiles only."
-    },
     "browser.import.localProfilesOnly": {
       "text": "Local profiles only"
+    },
+    "browser.import.cookiesHost": {
+      "text": "Imports into {{host}}"
     },
     "browser.import.status.success": {
       "text": "Imported"
@@ -2990,9 +2990,6 @@
     "settings.agents.permissionFromArgsTerminals": {
       "text": "{{agent}} set to {{mode}} in terminals."
     },
-    "settings.agents.permissionOwnShort": {
-      "text": "Own settings"
-    },
     "settings.agents.permissionWithoutAuto": {
       "text": "Agents without Approve for me"
     },
@@ -3701,6 +3698,33 @@
     "settings.general.inlineBlameKeywordAnnotation": {
       "text": "annotation"
     },
+    "settings.general.defaultWorktreeHost.title": {
+      "text": "Default host for new worktrees"
+    },
+    "settings.general.defaultWorktreeHost.description": {
+      "text": "Pre-selected in Run on when creating a worktree, if the project is set up there."
+    },
+    "settings.general.defaultWorktreeHost.automatic": {
+      "text": "Automatic"
+    },
+    "settings.general.defaultWorktreeHost.automaticDetail": {
+      "text": "Follow active workspace"
+    },
+    "settings.general.defaultWorktreeHost.keywordHost": {
+      "text": "default host"
+    },
+    "settings.general.defaultWorktreeHost.keywordRemote": {
+      "text": "remote host"
+    },
+    "settings.general.defaultWorktreeHost.keywordRunOn": {
+      "text": "run on"
+    },
+    "settings.general.defaultWorktreeHost.keywordSsh": {
+      "text": "ssh"
+    },
+    "settings.general.defaultWorktreeHost.keywordServer": {
+      "text": "server"
+    },
     "settings.openInApp.preset.devinDesktop": {
       "text": "Devin Desktop"
     },
@@ -3774,7 +3798,7 @@
       "text": "Agent"
     },
     "settings.bots.agentModelDescription": {
-      "text": "Used for bot conversations and automations. A new model applies to new conversations; the Home Chat keeps its current one."
+      "text": "Used for bot conversations and automations. Model and option changes apply to existing Home Chats on their next message."
     },
     "settings.bots.permissions": {
       "text": "Permissions"
@@ -3947,21 +3971,6 @@
     "settings.bots.slackConnected": {
       "text": "Connected"
     },
-    "settings.bots.permissionDefaultShort": {
-      "text": "Default"
-    },
-    "settings.bots.permissionDefaultTooltip": {
-      "text": "From Settings → Agents"
-    },
-    "settings.bots.permissionDefaultTooltipOnHost": {
-      "text": "From Settings → Agents on {{host}}"
-    },
-    "settings.bots.permissionDefaultTooltipFallback": {
-      "text": "From Settings → Agents. {{agent}} has no {{configured}}, so it starts in {{mode}}."
-    },
-    "settings.bots.permissionDefaultTooltipFallbackOnHost": {
-      "text": "From Settings → Agents on {{host}}. {{agent}} has no {{configured}}, so it starts in {{mode}}."
-    },
     "settings.bots.permissionOwnDescription": {
       "text": "Uses {{agent}}’s own permission settings"
     },
@@ -3970,12 +3979,6 @@
     },
     "settings.bots.permissionReset": {
       "text": "Reset to default"
-    },
-    "settings.bots.permissionHostOffline": {
-      "text": "{{host}} offline"
-    },
-    "settings.bots.permissionUnknown": {
-      "text": "Unknown"
     },
     "settings.bots.permissionHostUnreadable": {
       "text": "Default: can’t read {{host}} right now · From {{link}}"
@@ -7597,6 +7600,9 @@
     },
     "auto.lib.workspace.ports.serverPortForward.updateServer": {
       "text": "Couldn't forward port {{port}} from {{host}}. Update Orca on {{host}} and try again."
+    },
+    "auto.lib.workspace.ports.serverPortForward.unavailableInWeb": {
+      "text": "Couldn't forward port {{port}} from {{host}}. Port forwarding is unavailable in the web client."
     },
     "auto.lib.workspace.ports.serverPortForward.failed": {
       "text": "Couldn't forward port {{port}} from {{host}}. Check the connection and try again."
@@ -44816,6 +44822,9 @@
     "auto.components.browser.pane.BrowserToolbarMenu.appearanceDark": {
       "text": "Dark"
     },
+    "auto.components.browser.pane.BrowserToolbarMenu.fitWidth": {
+      "text": "Fit to Width"
+    },
     "auto.components.browser.pane.BrowserToolbarMenu.zoomPercent": {
       "text": "Zoom {{value0}}%"
     },
@@ -48845,6 +48854,9 @@
     "components.native-chat.failureWords.couldNotRestart": {
       "text": "{{agent}} couldn't restart."
     },
+    "components.native-chat.failureWords.mcpServerFailed": {
+      "text": "The {{server}} MCP server failed to connect. Reconnect it or remove it."
+    },
     "components.native-chat.failureWords.cliTooOld": {
       "text": "Your {{agent}} CLI on {{host}} is {{installedVersion}}. Chats need {{minimumVersion}} or newer."
     },
@@ -48874,6 +48886,18 @@
     },
     "components.native-chat.failureWords.antigravitySystemNotSignedIn": {
       "text": "Antigravity isn't signed in. Sign in by running `agy` on the computer running this chat, then send your message again."
+    },
+    "components.native-chat.failureWords.antigravityAccountTypeUnsupported": {
+      "text": "Antigravity does not support the selected account type. Update Antigravity or change the account type in Settings."
+    },
+    "components.native-chat.failureWords.antigravityCloudProjectMissing": {
+      "text": "Google Agent Platform needs a Google Cloud project. Run `gcloud config set project <id>` or enter one in Settings."
+    },
+    "components.native-chat.failureWords.antigravityApiKeyUnreadable": {
+      "text": "The Gemini API key saved for Antigravity can't be read on this computer. Save it again under Settings → Accounts → Antigravity."
+    },
+    "components.native-chat.failureWords.antigravityApiKeyMissing": {
+      "text": "No Gemini API key is saved for Antigravity, and GEMINI_API_KEY isn't set. Add a key under Settings → Accounts → Antigravity."
     },
     "components.native-chat.failureWords.cliMissing": {
       "text": "{{agent}} wasn't found on the computer running this chat. Install it, or check its Command in Settings → Agents."
@@ -56012,11 +56036,50 @@
     "components.settings.advanced.localOnlyNotice": {
       "text": "Low-level compatibility settings for troubleshooting. These settings are saved on this computer, not on {{host}}."
     },
-    "components.settings.mobile.localOnlyNotice": {
-      "text": "Control terminals and agents from your phone. These settings apply to this computer, not {{host}}."
+    "components.settings.mobile.remoteHostDescription": {
+      "text": "Control terminals and agents on {{host}} from your phone."
     },
-    "components.settings.mobile.pairingLocalOnlyNotice": {
-      "text": "This QR code is for this computer, not {{host}}."
+    "components.settings.mobile.remote.title": {
+      "text": "Pair a phone to {{host}}"
+    },
+    "components.settings.mobile.remote.overview": {
+      "text": "Your phone connects directly to {{host}}."
+    },
+    "components.settings.mobile.remote.offline": {
+      "text": "{{host}} is offline. Reconnect to {{host}} to pair a phone."
+    },
+    "components.settings.mobile.remote.updateRequired": {
+      "text": "Update Orca on {{host}} to pair a phone from here."
+    },
+    "components.settings.mobile.remote.terminalFallback": {
+      "text": "Until then, run this in a terminal on {{host}}:"
+    },
+    "components.settings.mobile.remote.pathGroup": {
+      "text": "How the phone reaches {{host}}"
+    },
+    "components.settings.mobile.remote.relayDescription": {
+      "text": "Phone can be on cellular or any Wi‑Fi. Uses {{host}}’s Orca account."
+    },
+    "components.settings.mobile.remote.localDescription": {
+      "text": "Phone must be on the same network or Tailscale as {{host}}."
+    },
+    "components.settings.mobile.remote.relaySignedOutTitle": {
+      "text": "{{host}} needs to sign in to Orca for Relay."
+    },
+    "components.settings.mobile.remote.signInWaiting": {
+      "text": "Approve the sign-in in your browser. Confirmation code: {{code}}"
+    },
+    "components.settings.mobile.remote.signInHost": {
+      "text": "Sign {{host}} in to Orca"
+    },
+    "components.settings.mobile.remote.relayNotEntitled": {
+      "text": "Orca Relay isn’t included with the Orca account {{host}} is signed in to."
+    },
+    "components.settings.mobile.remote.useRelay": {
+      "text": "Use Relay"
+    },
+    "components.settings.mobile.remote.relayOnlyNote": {
+      "text": "Relay only: {{host}} only listens on itself, so your phone connects through Orca Relay."
     },
     "components.settings.repositoryHooks.availableEnvVars": {
       "text": "Available environment variables"
@@ -57043,6 +57106,9 @@
     },
     "components.toastFallbacks.undoCreateKeptContent": {
       "text": "'{{name}}' has content added after it was created, so Undo kept it."
+    },
+    "components.toastFallbacks.redoDeleteKeptChanges": {
+      "text": "'{{name}}' changed after Undo restored it, so Redo kept it."
     },
     "components.toastFallbacks.fileMoveFailed": {
       "text": "Failed to move '{{name}}'."
@@ -61700,6 +61766,15 @@
     "wslMove.entry.projectMenu": {
       "text": "Move to {{distro}} host…"
     },
+    "wslMove.entry.hostRowOffer_one": {
+      "text": "{{count}} project opens this distro's files from Windows."
+    },
+    "wslMove.entry.hostRowOffer_other": {
+      "text": "{{count}} projects open this distro's files from Windows."
+    },
+    "wslMove.entry.hostRowOfferMove": {
+      "text": "Move projects…"
+    },
     "wslMove.blockers.title": {
       "text": "Before these projects can move"
     },
@@ -61738,6 +61813,9 @@
     },
     "wslMove.repair.blockedMissing": {
       "text": "{{path}} (its folder is gone)"
+    },
+    "wslMove.repair.blockedUnreadable": {
+      "text": "{{path}} (Orca can’t access its folder)"
     },
     "wslMove.repair.blockedOutOfReach": {
       "text": "{{path}} (this Git can’t reach it)"
@@ -62184,7 +62262,7 @@
       "text": "Git and terminals get faster and more reliable."
     },
     "wslMove.bridgePrompt.waits": {
-      "text": "If something is still running in these projects, the move waits for it. Orca doesn't stop it for you."
+      "text": "Projects with running work can't move until it ends. Orca won't stop it for you."
     },
     "wslMove.bridgePrompt.move": {
       "text": "Move…"
@@ -64117,6 +64195,9 @@
     },
     "automations.botTarget.agentInChatHelp": {
       "text": "A run in a chat continues on that chat's agent."
+    },
+    "automations.botTarget.sessionInChat": {
+      "text": "Continues the chat"
     },
     "automations.botTarget.agentSameAsBot": {
       "text": "Same as {{name}}"
@@ -70508,9 +70589,6 @@
     "bots.settingsView.pairedServer": {
       "text": "Paired server · runs this bot’s chats, tools and automations"
     },
-    "bots.settingsView.thisComputerDetail": {
-      "text": "This computer"
-    },
     "bots.settingsView.orcaAccount": {
       "text": "Orca account"
     },
@@ -71051,6 +71129,75 @@
     "bots.items.row.select": {
       "text": "Select {{title}}"
     },
+    "bots.items.row.waitingOn.ciChecks": {
+      "text": "CI checks"
+    },
+    "bots.items.row.waitingOn.githubActionsBuild": {
+      "text": "GitHub Actions build"
+    },
+    "bots.items.row.waitingOn.deploy": {
+      "text": "deploy"
+    },
+    "bots.items.row.waitingOn.prMerge": {
+      "text": "PR merge"
+    },
+    "bots.items.row.waitingOn.prClose": {
+      "text": "PR close"
+    },
+    "bots.items.row.waitingOn.prReview": {
+      "text": "PR review"
+    },
+    "bots.items.row.waitingOn.githubReply": {
+      "text": "GitHub reply"
+    },
+    "bots.items.row.waitingOn.prUpdate": {
+      "text": "PR update"
+    },
+    "bots.items.row.waitingOn.githubIssue": {
+      "text": "GitHub issue"
+    },
+    "bots.items.row.waitingOn.securityAlert": {
+      "text": "security alert"
+    },
+    "bots.items.row.waitingOn.githubEvent": {
+      "text": "GitHub event"
+    },
+    "bots.items.row.waitingOn.slackReply": {
+      "text": "Slack reply"
+    },
+    "bots.items.row.waitingOn.slackReaction": {
+      "text": "Slack reaction"
+    },
+    "bots.items.row.waitingOn.linearIssue": {
+      "text": "Linear issue"
+    },
+    "bots.items.row.waitingOn.email": {
+      "text": "email"
+    },
+    "bots.items.row.waitingOn.calendarEvent": {
+      "text": "calendar event"
+    },
+    "bots.items.row.waitingOn.webhook": {
+      "text": "webhook"
+    },
+    "bots.items.row.waitingOn.event": {
+      "text": "event"
+    },
+    "bots.items.row.waitingOn.automation": {
+      "text": "automation"
+    },
+    "bots.items.row.waitingOnReminder": {
+      "text": "Waiting on reminder"
+    },
+    "bots.items.row.waitingOnUntil": {
+      "text": "Waiting on {{what}} · until {{when}}"
+    },
+    "bots.items.row.waitingOnReminderAt": {
+      "text": "Waiting on reminder · {{when}}"
+    },
+    "bots.items.row.waitingOnEvent": {
+      "text": "Waiting on {{what}}"
+    },
     "bots.items.selected": {
       "text": "{{count}} selected"
     },
@@ -71239,6 +71386,15 @@
     },
     "bots.items.ask.answeredCount": {
       "text": "{{count}} of {{total}} answered"
+    },
+    "bots.items.ask.answeredSkippedCount": {
+      "text": "{{count}} answered, {{skipped}} skipped"
+    },
+    "bots.items.ask.skip": {
+      "text": "Skip"
+    },
+    "bots.items.ask.skipQuestion": {
+      "text": "Skip this question"
     },
     "bots.items.ask.change": {
       "text": "Change"
@@ -71889,7 +72045,7 @@
       "text": "Add"
     },
     "bots.sharingPage.copyLink": {
-      "text": "Copy link"
+      "text": "Share a copy"
     },
     "bots.sharingPage.createCopyLink": {
       "text": "Create copy link"
@@ -73300,6 +73456,9 @@
     },
     "statusBar.attention.busyOn": {
       "text": "Busy: {{names}}"
+    },
+    "statusBar.plugins.unavailableOnPage": {
+      "text": "Not available on this page"
     },
     "files.changedFile.openInOrcaBrowserToSide": {
       "text": "Open in Orca Browser to the Side"

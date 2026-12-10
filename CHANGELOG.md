@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.0 — 2026-12-10
+
+- Update translation baseline and minimum supported Orca version to 1.4.302.
+- Add 67 new translations for Orca 1.4.302 features: OpenCode agent launch, browser toolbar and cookie import, default worktree host setting, mobile remote pairing, WSL move/repair, bot waiting states and ask flow, automations bot target, and status bar plugin availability.
+- Update 3 changed translations for agent model description, WSL bridge prompt, and bot sharing link.
+
 ## 1.2.0 — 2026-12-09
 
 - Update translation baseline and minimum supported Orca version to 1.4.300.
