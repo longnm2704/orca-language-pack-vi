@@ -28,7 +28,7 @@ Download the ZIP from [Releases](https://github.com/longnm2704/orca-language-pac
 
 ## Coverage
 
-Translations are checked against `reference/orca.json`, a snapshot of Orca's English catalog with protected keys removed. Some text can still appear in English:
+Translations are checked against `reference/orca.json`, a snapshot of Orca's English catalog with protected keys removed. The snapshot is refreshed from the latest Orca release tag by `make sync` (default). Some text can still appear in English:
 
 - security dialogs, which Orca does not allow plugins to translate;
 - content from other extensions;
@@ -42,7 +42,7 @@ Requirements: Node.js 26.3.0 (pinned in `.nvmrc`; run `nvm use`), `make`, `zip`,
 make help       # list commands
 make validate   # check translations
 make check      # validate + Orca's plugin validator
-make sync       # update reference from Orca main (REF=<git-ref> for another ref)
+make sync       # update reference from the latest release tag (REF=<tag> for another tag)
 make todo       # count untranslated and changed keys
 make package    # validate, then build dist/orca-language-pack-vi-<version>.zip
 make topic      # one-time: add the orca-plugin GitHub topic
@@ -67,11 +67,11 @@ Key coverage, interpolation and template variables, inline code, URLs, markup ta
 
 ### Updating to a new Orca version
 
-1. `make sync` refreshes `reference/orca.json`, drops translations for removed keys, bumps `engines.orca` and writes `reference/todo.json`.
+1. `make sync` refreshes `reference/orca.json`, drops translations for removed keys, bumps `engines.orca` and writes `reference/todo.json`. `todo.suggested` maps a missing key to a known translation when Orca renamed a key.
 2. Translate the keys listed in `reference/todo.json` into `locales/vi-VN.json`.
 3. `make validate` must report 0 errors, then follow [Releasing](#releasing).
 
-You do not need to watch Orca's releases: the [Check Orca release](.github/workflows/check-orca.yml) workflow runs daily, syncs against Orca's latest release and opens (or updates) a GitHub issue when strings are untranslated or changed. It only reports; it never commits or releases. Run it on demand from the *Actions* tab or with `gh workflow run check-orca.yml`.
+You do not need to watch Orca's releases: the [Check Orca release](.github/workflows/check-orca.yml) workflow runs daily, syncs against the latest release tag and opens (or updates) a GitHub issue when strings are untranslated or changed. It only reports; it never commits or releases. Run it on demand from the *Actions* tab or with `gh workflow run check-orca.yml`.
 
 ## Releasing
 
@@ -156,6 +156,33 @@ The Orca marketplace listing may lag behind GitHub releases; the version shown o
 ## Contributing
 
 Found a wrong or awkward translation? Open an issue with a screenshot (or the page name) and the affected text.
+
+### How to contribute a translation
+
+1. Run `make sync` and translate every key listed in `reference/todo.json` into `locales/vi-VN.json` (see *Updating to a new Orca version*).
+2. Run `make validate`; fix every error.
+3. Commit with a Conventional Commits message (see `AGENTS.md`).
+4. Open a pull request against `main`.
+
+## Terminology glossary
+
+The repo keeps some terms in English and forbids common machine-translation phrases (see `scripts/keep-english.json` and `scripts/forbidden-terms.json`):
+
+| English | Use | Not use |
+| --- | --- | --- |
+| AI | AI | trí tuệ nhân tạo |
+| agent, subagent | agent, subagent | tác nhân, đặc vụ |
+| model | model | mô hình, người mẫu |
+| prompt | prompt | lời nhắc |
+| merge | merge | hợp nhất |
+| commit, push, pull, fetch, stage | commit, push, pull, fetch, stage | cam kết, đẩy, kéo, dàn dựng |
+| repository | repo, kho mã | kho lưu trữ |
+| file | tệp | tập tin |
+| rate limit | giới hạn tốc độ | giới hạn tỷ lệ |
+| workspace | không gian làm việc | workspace |
+| settings | Cài đặt | thiết lập (dùng "Cài đặt" cho tên màn hình) |
+
+When in doubt, match the style of existing translations for similar keys.
 
 ## License
 

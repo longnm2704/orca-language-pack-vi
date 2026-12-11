@@ -8,7 +8,7 @@ How to work on this repo: Vietnamese language pack (`vi-VN`) for [Orca](https://
 | --- | --- | --- |
 | `locales/vi-VN.json` | The translations. Nested JSON; a key like `a.b.c` is `{"a":{"b":{"c":"..."}}}` | Yes |
 | `reference/orca.json` | Orca's English strings, with protected keys removed. Every key here needs a translation | Only via `make sync` |
-| `reference/todo.json` | Keys still to translate (`missing`) and keys whose English changed (`changed`). Gitignored | Only via `make sync` |
+| `reference/todo.json` | Keys still to translate (`missing`), keys whose English changed (`changed`), and suggested translations (`suggested`) when Orca renamed a key. Gitignored | Only via `make sync` |
 | `orca-plugin.json` | Manifest: `version` and `engines.orca` | `version` by hand; `engines.orca` via `make sync` |
 | `scripts/keep-english.json` | Terms that must stay in English | Add terms when needed |
 | `scripts/forbidden-terms.json` | Bad translations, mapped to the term to use instead | Add terms when needed |
@@ -23,7 +23,7 @@ Requirements: Node.js 26.3.0 (pinned in `.nvmrc`; run `nvm use`), `make`, `zip`,
 ```sh
 make validate        # must pass before any commit
 make check           # validate + orca plugin validate
-make sync [REF=main] # pull the latest English catalog from Orca
+make sync [REF=<tag>] # pull the latest English catalog from the latest release tag (default)
 make todo            # count missing/changed keys
 make package         # check, then build dist/orca-language-pack-vi-<version>.zip
 ```
@@ -31,7 +31,7 @@ make package         # check, then build dist/orca-language-pack-vi-<version>.zi
 ## Workflow: update to a new Orca version
 
 1. Run `make sync`. It rewrites `reference/orca.json`, removes translations for keys Orca deleted, sets `engines.orca` to Orca's latest release, and writes `reference/todo.json`.
-2. Translate every key in `todo.missing` into `locales/vi-VN.json`, using the same key paths.
+2. Translate every key in `todo.missing` into `locales/vi-VN.json`, using the same key paths. For every entry in `todo.suggested`, the known translation of the removed key can be reused after checking it.
 3. For every entry in `todo.changed`, compare `old` with `new` and update `vi` to match.
 4. Run `make validate` and fix every error. A `Missing:` error means a key is still untranslated.
 5. Release (see below).

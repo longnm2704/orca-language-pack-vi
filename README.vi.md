@@ -28,7 +28,7 @@ Tải file ZIP ở trang [Releases](https://github.com/longnm2704/orca-language-
 
 ## Phạm vi dịch
 
-Bản dịch được đối chiếu với `reference/orca.json`, ảnh chụp catalog tiếng Anh của Orca đã loại các key được bảo vệ. Một số nội dung vẫn có thể hiện bằng tiếng Anh:
+Bản dịch được đối chiếu với `reference/orca.json`, ảnh chụp catalog tiếng Anh của Orca đã loại các key được bảo vệ. Snapshot được làm mới từ tag release mới nhất của Orca bằng `make sync` (mặc định). Một số nội dung vẫn có thể hiện bằng tiếng Anh:
 
 - hộp thoại bảo mật, vì Orca không cho plugin dịch các hộp thoại này;
 - nội dung đến từ các extension khác;
@@ -42,7 +42,7 @@ Yêu cầu: Node.js 26.3.0 (cố định trong `.nvmrc`; chạy `nvm use`), `mak
 make help       # liệt kê các lệnh
 make validate   # kiểm tra bản dịch
 make check      # validate + trình kiểm tra plugin của Orca
-make sync       # cập nhật reference từ Orca main (REF=<git-ref> để dùng ref khác)
+make sync       # cập nhật reference từ tag release mới nhất (REF=<tag> để dùng tag khác)
 make todo       # đếm số key chưa dịch và số key đã đổi
 make package    # validate, rồi tạo dist/orca-language-pack-vi-<version>.zip
 make topic      # chạy một lần: thêm topic orca-plugin cho repo GitHub
@@ -67,11 +67,11 @@ make clean      # xoá dist/
 
 ### Cập nhật khi Orca ra phiên bản mới
 
-1. `make sync` làm mới `reference/orca.json`, xoá bản dịch của các key đã bị xoá, nâng `engines.orca` và ghi `reference/todo.json`.
+1. `make sync` làm mới `reference/orca.json`, xoá bản dịch của các key đã bị xoá, nâng `engines.orca` và ghi `reference/todo.json`. `todo.suggested` ánh xạ key thiếu cho bản dịch đã biết khi Orca đổi tên key.
 2. Dịch các key trong `reference/todo.json` vào `locales/vi-VN.json`.
 3. `make validate` phải báo 0 lỗi, sau đó làm theo mục [Phát hành](#phát-hành).
 
-Bạn không cần tự theo dõi các bản release của Orca: workflow [Check Orca release](.github/workflows/check-orca.yml) chạy mỗi ngày lúc 9:00 sáng (giờ Việt Nam), đối chiếu với bản release mới nhất của Orca và mở (hoặc cập nhật) một GitHub issue khi có chuỗi chưa dịch hoặc đã thay đổi. Workflow này chỉ báo, không commit và không release. Có thể chạy ngay từ tab *Actions* hoặc bằng `gh workflow run check-orca.yml`.
+Bạn không cần tự theo dõi các bản release của Orca: workflow [Check Orca release](.github/workflows/check-orca.yml) chạy mỗi ngày lúc 9:00 sáng (giờ Việt Nam), đối chiếu với tag release mới nhất và mở (hoặc cập nhật) một GitHub issue khi có chuỗi chưa dịch hoặc đã thay đổi. Workflow này chỉ báo, không commit và không release. Có thể chạy ngay từ tab *Actions* hoặc bằng `gh workflow run check-orca.yml`.
 
 ## Phát hành
 
@@ -156,6 +156,33 @@ Danh sách trên marketplace của Orca có thể chậm hơn GitHub release; ph
 ## Đóng góp
 
 Thấy bản dịch sai hoặc chưa tự nhiên? Hãy mở issue kèm ảnh chụp màn hình (hoặc tên trang) và đoạn văn bản bị ảnh hưởng.
+
+### Cách đóng góp bản dịch
+
+1. Chạy `make sync` và dịch mọi key trong `reference/todo.json` vào `locales/vi-VN.json` (xem mục *Cập nhật khi Orca ra phiên bản mới*).
+2. Chạy `make validate`; sửa mọi lỗi.
+3. Commit với thông báo Conventional Commits (xem `AGENTS.md`).
+4. Mở pull request vào `main`.
+
+## Thuật ngữ
+
+Repo giữ một số thuật ngữ tiếng Anh và chặn các cụm dịch máy thường gặp (xem `scripts/keep-english.json` và `scripts/forbidden-terms.json`):
+
+| Tiếng Anh | Dùng | Không dùng |
+| --- | --- | --- |
+| AI | AI | trí tuệ nhân tạo |
+| agent, subagent | agent, subagent | tác nhân, đặc vụ |
+| model | model | mô hình, người mẫu |
+| prompt | prompt | lời nhắc |
+| merge | merge | hợp nhất |
+| commit, push, pull, fetch, stage | commit, push, pull, fetch, stage | cam kết, đẩy, kéo, dàn dựng |
+| repository | repo, kho mã | kho lưu trữ |
+| file | tệp | tập tin |
+| rate limit | giới hạn tốc độ | giới hạn tỷ lệ |
+| workspace | không gian làm việc | workspace |
+| settings | Cài đặt | thiết lập (dùng "Cài đặt" cho tên màn hình) |
+
+Khi không chắc, hãy theo phong cách của các bản dịch hiện có cho các key tương tự.
 
 ## Giấy phép
 
