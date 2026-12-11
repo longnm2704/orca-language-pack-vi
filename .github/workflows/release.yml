@@ -27,7 +27,19 @@ jobs:
       - name: Create GitHub release
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "$GITHUB_REF_NAME" dist/*.zip --title "$GITHUB_REF_NAME" --generate-notes
+        run: |
+          version=$(node -p "require('./orca-plugin.json').version")
+          node -e '
+            const fs = require("fs");
+            const version = process.argv[1];
+            const lines = fs.readFileSync("CHANGELOG.md", "utf8").split("\n");
+            const start = lines.findIndex(l => l.startsWith("## " + version + " "));
+            if (start < 0) { console.error("No CHANGELOG entry for " + version); process.exit(1); }
+            let end = lines.findIndex((l, i) => i > start && l.startsWith("## "));
+            if (end < 0) end = lines.length;
+            fs.writeFileSync("/tmp/changelog-notes.md", lines.slice(start + 1, end).join("\n").trim() + "\n");
+          ' "$version"
+          gh release create "$GITHUB_REF_NAME" dist/*.zip --title "$GITHUB_REF_NAME" --notes-file /tmp/changelog-notes.md
       # validate passed, so every key of reference/orca.json is translated: close the
       # check-orca issues for that Orca version or older, and say so on Telegram.
       - name: Close translation issues

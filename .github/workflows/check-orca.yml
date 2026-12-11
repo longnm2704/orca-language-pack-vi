@@ -39,7 +39,7 @@ jobs:
           cat > body.md <<BODY
           Orca **${tag#v}** has **$missing** untranslated and **$changed** changed English strings.
 
-          1. \`make sync REF=$tag\`
+          1. \`make sync\` (defaults to the latest release tag)
           2. Translate the keys in \`reference/todo.json\` into \`locales/vi-VN.json\`
           3. \`make validate\`, then follow *Releasing* in the README
 
