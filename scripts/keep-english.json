@@ -48,6 +48,8 @@
     "token",
     "secret",
     "orca",
-    "emoji"
+    "emoji",
+    "model",
+    "merge"
   ]
 }

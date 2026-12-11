@@ -1,6 +1,6 @@
 VERSION := $(shell node -p "require('./orca-plugin.json').version")
 ZIP     := dist/orca-language-pack-vi-$(VERSION).zip
-REF     ?= main
+REF     ?=
 
 .PHONY: help check validate orca-validate sync todo zip package topic release clean
 
@@ -15,7 +15,7 @@ validate: ## Check translations (keys, variables, terms, lengths)
 orca-validate: ## Run Orca's own plugin validator
 	orca plugin validate . --json
 
-sync: ## Sync reference inventory from Orca (REF=<git-ref>, default main)
+sync: ## Sync reference inventory from Orca (default: latest release tag; REF=<git-ref> for another ref)
 	node scripts/sync-reference.mjs $(REF)
 
 todo: ## Count untranslated/changed keys in reference/todo.json

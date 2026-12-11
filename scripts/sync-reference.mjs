@@ -1,11 +1,10 @@
 // Sync reference/orca.json with Orca's English catalog, prune obsolete keys and list work to translate.
-// Usage: node scripts/sync-reference.mjs [git-ref]   (default: main)
+// Usage: node scripts/sync-reference.mjs [git-ref]   (default: latest release tag)
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const gitRef = process.argv[2] ?? 'main';
 const raw = file => `https://raw.githubusercontent.com/stablyai/orca/${gitRef}/${file}`;
 async function get(url, json = true) {
   const headers = { 'User-Agent': 'orca-language-pack-sync' };
@@ -26,11 +25,13 @@ function flatten(node, prefix = '', out = {}) {
   return out;
 }
 
-const [en, protectedCopy, chromeSrc, release] = await Promise.all([
+// Default to the latest release tag so the reference matches what users run.
+const release = await get('https://api.github.com/repos/stablyai/orca/releases/latest');
+const gitRef = process.argv[2] ?? release.tag_name;
+const [en, protectedCopy, chromeSrc] = await Promise.all([
   get(raw('src/renderer/src/i18n/locales/en.json')),
   get(raw('src/shared/plugins/languages/protected-copy-keys.json')),
   get(raw('src/shared/plugins/languages/plugin-translatable-chrome.ts'), false),
-  get('https://api.github.com/repos/stablyai/orca/releases/latest'),
 ]);
 
 // Mirrors isProtectedPluginTranslationPath in src/shared/plugins/artifacts/plugin-language-pack-artifact.ts.
@@ -68,14 +69,22 @@ manifest.engines = { ...manifest.engines, orca: `>=${version}` };
 writeJson('orca-plugin.json', manifest);
 
 // Work list: keys with no translation, and keys whose English text changed since the last sync.
-const missing = {}, changed = {};
+// `suggested` maps a missing key to a known translation when another key (renamed by Orca) has the same English text.
+const missing = {}, changed = {}, suggested = {};
 for (const [k, { text }] of Object.entries(entries)) {
   if (!translated[k]) missing[k] = text;
   else if (oldRef[k] && oldRef[k].text !== text) changed[k] = { old: oldRef[k].text, new: text, vi: translated[k] };
 }
-writeJson('reference/todo.json', { missing, changed });
+const removedViByText = {};
+for (const [k, vi] of Object.entries(translated)) {
+  if (!(k in entries) && oldRef[k]) removedViByText[oldRef[k].text] = vi;
+}
+for (const [k, { text }] of Object.entries(missing)) {
+  if (removedViByText[text] && !(k in suggested)) suggested[k] = removedViByText[text];
+}
+writeJson('reference/todo.json', { missing, changed, suggested });
 console.log(JSON.stringify({
   ref: gitRef, latestRelease: version, referenceKeys: Object.keys(entries).length,
   removedKeys: Object.keys(translated).filter(k => !entries[k]).length,
-  missing: Object.keys(missing).length, changed: Object.keys(changed).length, todo: 'reference/todo.json',
+  missing: Object.keys(missing).length, changed: Object.keys(changed).length, suggested: Object.keys(suggested).length, todo: 'reference/todo.json',
 }, null, 2));
