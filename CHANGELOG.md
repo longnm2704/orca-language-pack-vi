@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.5.0 — 2026-12-11
+
+- Fix 10 mistranslated strings (GitHub rate limits, gutter, probe, passive-voice rewrites, escape cancel message, token, batch commit placeholder).
+- Standardize terminology: "tập tin" → "tệp", "kho lưu trữ" → "kho mã", "hoá" → "hóa", "giới hạn tỷ lệ" → "giới hạn tốc độ", "mã thông báo" → "token", "đầu dò" → "kiểm tra", "Huỷ" → "Hủy"; add these to `forbidden-terms.json`.
+- Extend `keep-english.json` with `model`, `merge` and `merging`.
+- Rework ~140 machine-translated strings (leading "Việc", "một cái", "bề mặt", "được biết đến", passive voice) into natural Vietnamese.
+- Default `make sync` to the latest Orca release tag; add `todo.suggested` for renamed keys.
+- Fix validator gaps: backslash count check, tag literals, untranslated-string warnings, macOS policy path.
+- Remove `scripts/translate-missing.mjs`; update README/AGENTS (coverage, contributing, terminology glossary); release notes now come from CHANGELOG.
+
 ## 1.4.0 — 2026-12-11
 
 - Update translation baseline and minimum supported Orca version to 1.4.304.
