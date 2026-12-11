@@ -6,10 +6,13 @@
 
 Gói ngôn ngữ cộng đồng giúp dùng [Orca](https://github.com/stablyai/orca) bằng tiếng Việt: trò chuyện với agent, cài đặt, Git, SSH và các công việc lập trình hằng ngày.
 
-- Yêu cầu Orca **1.4.295** trở lên.
+- Yêu cầu Orca **1.4.304** trở lên.
 - Chỉ chứa nội dung: không chạy mã, không yêu cầu quyền truy cập.
 - Tên kỹ thuật, câu lệnh, URL và biến mẫu được giữ nguyên tiếng Anh.
 - Dự án cộng đồng độc lập, không phải bản dịch chính thức của Orca.
+- ✨ **Tự động đồng bộ hàng ngày** — workflow tự động kiểm tra bản release mới nhất của Orca mỗi ngày và mở issue khi có chuỗi mới, giúp bản dịch luôn cập nhật kịp thời.
+
+> ⭐ Nếu Plugin hữu ích và giúp bạn tiết kiệm thời gian, đừng quên để lại một ⭐ cho repo nhé! Sự ủng hộ của bạn là động lực để mình tiếp tục phát triển và cải thiện Plugin tốt hơn mỗi ngày.
 
 ## Cài đặt
 

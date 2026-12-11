@@ -6,10 +6,13 @@
 
 A community language pack that translates [Orca](https://github.com/stablyai/orca) into Vietnamese: chat, settings, Git, SSH and everyday development workflows.
 
-- Requires Orca **1.4.295** or later.
+- Requires Orca **1.4.304** or later.
 - Content only: no executable code, no permissions requested.
 - Technical names, commands, URLs and template variables stay in English.
 - Independent community project, not an official Orca translation.
+- ✨ **Auto-synced daily** — a scheduled workflow checks Orca's latest release every day and opens an issue when new strings appear, so translations stay current with minimal lag.
+
+> ⭐ If you find this plugin useful and it saves you time, please consider giving the repository a ⭐ on GitHub! Your support motivates me to keep maintaining and improving the plugin.
 
 ## Install
 

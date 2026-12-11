@@ -6,7 +6,7 @@
   "version": "1.4.0",
   "license": "MIT",
   "repository": "https://github.com/longnm2704/orca-language-pack-vi",
-  "description": "Dùng Orca hoàn toàn bằng tiếng Việt, code vẫn chuẩn tiếng Anh. Bản dịch cộng đồng cho chat với agent, cài đặt, Git và SSH. Không chạy mã, không cần quyền truy cập.",
+  "description": "Dùng Orca hoàn toàn bằng tiếng Việt, giữ nguyên chuẩn tiếng Anh trong mã nguồn. ✨ Bản dịch cộng đồng hỗ trợ Chat với Agent, cài đặt, Git và SSH; không thực thi mã, không yêu cầu quyền truy cập đặc biệt. 🔄 Tự động đồng bộ hằng ngày theo bản release mới nhất của Orca. ⭐ Nếu thấy hữu ích, hãy tặng repo một sao để ủng hộ và tiếp thêm động lực phát triển nhé!",
   "icon": "assets/icon.png",
   "cover": {
     "path": "assets/cover.png",
