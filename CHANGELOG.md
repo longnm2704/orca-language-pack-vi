@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.0 — 2026-12-11
+
+- Update translation baseline and minimum supported Orca version to 1.4.304.
+- Add 276 new translations for Orca 1.4.304 features: Bun AOT runtime settings, OpenCode agent launch errors, browser fit-to-width and cookie import, default worktree host setting, mobile remote pairing improvements, WSL move/offline handling, terminal predictive local echo, bot Telegram connector and ask flow, native chat notes on video frames, agent switching on usage limits, performance notices, and status bar usage chips.
+- Update 6 changed translations for bot model/permissions, WSL bridge prompt, Windows drive runtime prompt, and bot sharing link.
+
 ## 1.3.1 — 2026-12-10
 
 - Resync with the final Orca 1.4.302 catalog and drop 68 keys Orca removed.
