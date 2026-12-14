@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.6.0 — 2026-12-14
+
+- Update translation baseline and minimum supported Orca version to 1.4.309.
+- Add 1,014 new translations for Orca 1.4.305–1.4.309 features: native chat memory and notes, Telegram/Lark/Google bot connectors and access settings, browser cookie/password/sign-in import and cookie refresh, workspace cleanup, server recovery, experimental and uninstall settings, WSL offline move, and Orca profiles.
+- Update 15 changed translations (chat naming, agent CLI updates, bot permissions and paired-server access, Linux system tray, orchestration worker auto-close, Windows-drive runtime prompt).
+- Remove 302 translations for keys Orca deleted.
+- Translate "Stage all & commit" labels.
+
 ## 1.5.0 — 2026-12-11
 
 - Fix 10 mistranslated strings (GitHub rate limits, gutter, probe, passive-voice rewrites, escape cancel message, token, batch commit placeholder).
