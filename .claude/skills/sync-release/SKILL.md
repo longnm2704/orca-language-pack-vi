@@ -46,7 +46,7 @@ for(const[k,v]of Object.entries(add)){const ks=k.split(".");let o=loc;
 fs.writeFileSync(p,JSON.stringify(loc,null,2)+"\n");' /path/to/new.json
 ```
 
-Large batch: split by top-level namespace and translate chunk by chunk.
+Large batch (hundreds of keys): split `todo.missing` (sorted) into ~200-key chunk files in the scratchpad and dispatch one subagent per chunk in parallel. Each writes `outN.json`, and none of them touches the repo. Give each one the translation rules from `AGENTS.md`. Then merge all outputs and grep them for forbidden phrasing (`Việc `, `một cái`, terms in `forbidden-terms.json`).
 
 ## 3. Validate
 
@@ -54,6 +54,10 @@ Large batch: split by top-level namespace and translate chunk by chunk.
 make validate   # loop until 0 errors; "Missing:" = still untranslated
 make check      # also runs orca plugin validate
 ```
+
+`validate.mjs` also applies the protection policy of the **locally installed** Orca app. If that app is older than the baseline (`defaults read /Applications/Orca.app/Contents/Info.plist CFBundleShortVersionString`), `Protected string:` errors can be stale: compare against `src/shared/plugins/languages/protected-copy-keys.json` at the baseline tag. If the key is no longer protected there, ask the user to update Orca, or skip the local policy with `ORCA_RESOURCES=/nonexistent make validate` (also needed for `make release`).
+
+Lines like `Untranslated (identical to English)` are warnings. Templates, CSS and shell commands can stay identical; real UI text needs translating.
 
 Fix the translation, not the validator. Recurring bad term → add to `scripts/forbidden-terms.json`; term that must stay English → `scripts/keep-english.json`.
 
