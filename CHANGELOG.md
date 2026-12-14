@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.1 — 2026-12-14
+
+- Shorten the plugin description so it fits the orca.dev listing.
+
 ## 1.6.0 — 2026-12-14
 
 - Update translation baseline and minimum supported Orca version to 1.4.309.
