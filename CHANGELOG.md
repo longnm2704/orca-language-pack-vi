@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.7.0 — 2026-12-15
+
+- Update translation baseline and minimum supported Orca version to 1.4.310.
+- Add 358 new translations for Orca 1.4.310 features: multi-window workspaces, tabs and bots, AI account directory and Antigravity sign-in, usage reporting, automation run failures, WSL move, resource cleanup, relayed port forwards, and native chat attachments.
+- Update 19 changed translations (browser tab menu labels, AI accounts and Codex/Claude login prompts, browser sign-in import, Linear agent skill guide).
+- Remove 60 translations for keys Orca deleted.
+
 ## 1.6.1 — 2026-12-14
 
 - Shorten the plugin description so it fits the orca.dev listing.
