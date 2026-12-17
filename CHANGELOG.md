@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.8.0 — 2026-12-17
+
+- Update translation baseline and minimum supported Orca version to 1.4.312.
+- Add 359 new translations for Orca 1.4.311–1.4.312 features: redesigned plugins page, App rail introduction and tour, multi-repo source control, force push and diverged branches, Codex account restart, bot follow-ups and agent switching, native chat usage and uploads, Android clipboard, and WSL offline move.
+- Update 29 changed translations (remote server update help, workspace creation tour, Claude CLI subagent navigation, native chat usage, browser cookie import).
+- Remove 99 translations for keys Orca deleted.
+
 ## 1.7.0 — 2026-12-15
 
 - Update translation baseline and minimum supported Orca version to 1.4.310.
