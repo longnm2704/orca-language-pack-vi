@@ -16,7 +16,7 @@
     "name": "NGUYEN MINH LONG"
   },
   "engines": {
-    "orca": ">=1.4.310"
+    "orca": ">=1.4.312"
   },
   "contributes": {
     "languagePacks": [
