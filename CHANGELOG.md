@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.9.0 — 2026-12-18
+
+- Update translation baseline and minimum supported Orca version to 1.4.313.
+- Add 115 new translations for Orca 1.4.313 features: settings page groups and search retries, Lark bots, native chat slash commands, project folder linking, startup failure recovery, account pausing, and resource cleanup.
+- Update 454 changed translations, mostly for Orca's shorter settings copy (appearance, agents, chat names, bots, browser, terminal).
+- Remove 18 translations for keys Orca deleted.
+
 ## 1.8.0 — 2026-12-17
 
 - Update translation baseline and minimum supported Orca version to 1.4.312.
