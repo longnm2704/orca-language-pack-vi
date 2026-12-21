@@ -55,7 +55,7 @@ make validate   # loop until 0 errors; "Missing:" = still untranslated
 make check      # also runs orca plugin validate
 ```
 
-`validate.mjs` also applies the protection policy of the **locally installed** Orca app. If that app is older than the baseline (`defaults read /Applications/Orca.app/Contents/Info.plist CFBundleShortVersionString`), `Protected string:` errors can be stale: compare against `src/shared/plugins/languages/protected-copy-keys.json` at the baseline tag. If the key is no longer protected there, ask the user to update Orca, or skip the local policy with `ORCA_RESOURCES=/nonexistent make validate` (also needed for `make release`).
+`validate.mjs` also applies the protection policy of the **locally installed** Orca app. If that app is older than the baseline (`defaults read /Applications/Orca.app/Contents/Info.plist CFBundleShortVersionString`), `Protected string:` errors can be stale: compare against `src/shared/plugins/languages/protected-copy-keys.json` at the baseline tag. If the key is no longer protected there, skip the local policy with `ORCA_RESOURCES=/nonexistent make validate` (also needed for `make release`) and tell the user afterwards that updating Orca fixes it.
 
 Lines like `Untranslated (identical to English)` are warnings. Templates, CSS and shell commands can stay identical; real UI text needs translating.
 
@@ -76,7 +76,7 @@ Never commit `reference/todo.json`, `dist/`, `*.zip`.
 1. Bump `version` in `orca-plugin.json`: **minor** for a new Orca baseline or big batch, **patch** for fixes only.
 2. Add at top of `CHANGELOG.md`: `## x.y.z — YYYY-MM-DD` (today's date) with short English bullets: new baseline, count of new / updated translations, main feature areas, term changes. Match the style of previous entries.
 3. Commit: `chore(release): bump version to x.y.z`.
-4. **Ask the user before pushing.** Then `make release` (runs check, refuses dirty tree or existing tag, pushes `main` and tag `vx.y.z`).
+4. Release right away, without asking the user again: `make release` (runs check, refuses dirty tree or existing tag, pushes `main` and tag `vx.y.z`).
 5. Confirm CI: `gh run list --workflow release.yml --limit 1`, then `gh release view vx.y.z`.
 6. Close the sync issue: `gh issue close <n> --comment "Released vx.y.z"`.
 7. Tell the user orca.dev picks up the tag within ~1h: https://orca.dev/plugins/longnm2704/orca-language-pack-vi
