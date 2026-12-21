@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.10.0 — 2026-12-21
+
+- Update translation baseline and minimum supported Orca version to 1.4.316.
+- Add 358 new translations for Orca 1.4.314–1.4.316 features: threads sidebar view, native chat skills and slash commands, bot folders, browser data import, WSL drive projects and offline move, keep-screen-on and experimental settings, and Antigravity accounts.
+- Update 18 changed translations (SSH browser routing, artifact and skill publishing on older hosts, MCP server moves, MiniMax and Codex sign-in, link previews).
+- Remove 87 translations for keys Orca deleted.
+
 ## 1.9.0 — 2026-12-18
 
 - Update translation baseline and minimum supported Orca version to 1.4.313.
