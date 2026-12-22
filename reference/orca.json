@@ -1,6 +1,6 @@
 {
-  "version": "1.4.316",
-  "source": "stablyai/orca@v1.4.316 src/renderer/src/i18n/locales/en.json",
+  "version": "1.4.318",
+  "source": "stablyai/orca@v1.4.318 src/renderer/src/i18n/locales/en.json",
   "entries": {
     "queueBatch.changed": {
       "text": "The queue changed. Check the latest messages and try again."
@@ -2828,6 +2828,9 @@
     "settings.appearance.statusBar.copilotToggleDescription": {
       "text": "AI credits remaining on your Copilot CLI account."
     },
+    "settings.appearance.statusBar.mistralVibeToggleDescription": {
+      "text": "Monthly budget from the Vibe CLI."
+    },
     "settings.appearance.menuBarIcon.description": {
       "text": "Access Orca and check activity from the macOS menu bar."
     },
@@ -3295,6 +3298,9 @@
     },
     "settings.browser.passwords.removeNever": {
       "text": "Remove"
+    },
+    "settings.browser.passwords.importBlockedByTeam": {
+      "text": "Password import is turned off by your team."
     },
     "settings.browser.passwords.importFailed": {
       "text": "Could not import passwords"
@@ -5798,6 +5804,30 @@
     "settings.uninstall.detail.otherBuildUsesScripts": {
       "text": "{{otherBuild}} still uses them."
     },
+    "settings.uninstall.detail.daemonsUnverified": {
+      "text": "Could not verify which terminal daemons are running."
+    },
+    "settings.uninstall.detail.daemonStopUnconfirmed": {
+      "text": "Could not confirm that the terminal background process stopped."
+    },
+    "settings.uninstall.detail.daemonReplaced": {
+      "text": "A different terminal daemon started. Review the uninstall plan again."
+    },
+    "settings.uninstall.detail.retiredMacServiceStopUnconfirmed": {
+      "text": "Could not confirm that the retired macOS terminal service stopped."
+    },
+    "settings.uninstall.detail.daemonStillRunning": {
+      "text": "The terminal background process is still running."
+    },
+    "settings.uninstall.detail.macServicePidUnverified": {
+      "text": "Could not verify the macOS terminal service PID"
+    },
+    "settings.uninstall.detail.macServicesTooMany": {
+      "text": "Too many macOS terminal services to recover safely"
+    },
+    "settings.uninstall.detail.macServiceReleaseFailed": {
+      "text": "Could not release the macOS terminal service."
+    },
     "settings.uninstall.detail.stillInstalledUnits": {
       "text": "Still installed: {{units}}"
     },
@@ -7232,6 +7262,9 @@
     "settings.experimental.bunAotRuntime.dialog.downloadDesc": {
       "text": "Fetching the native Bun AOT helper binary for your machine. You can cancel anytime to stay on the standard runtime."
     },
+    "settings.experimental.bunAotRuntime.dialog.pausedTitle": {
+      "text": "Bun AOT runtime paused"
+    },
     "settings.experimental.bunAotRuntime.verifying": {
       "text": "Verifying checksum…"
     },
@@ -7273,6 +7306,18 @@
     },
     "settings.experimental.bunAotRuntime.kw.startup": {
       "text": "startup"
+    },
+    "settings.experimental.bunAotRuntime.bundledCopy": {
+      "text": "Run background helpers on the bundled native Bun AOT runtime for faster startup and lower memory use. Restart to apply. Turn off to switch back to Electron."
+    },
+    "settings.experimental.bunAotRuntime.killSwitched": {
+      "text": "Temporarily paused by a remote safety policy. Orca will use the standard Electron runtime."
+    },
+    "settings.experimental.bunAotRuntime.disabledAfterFailure": {
+      "text": "Automatically paused for this version after a helper startup failure. Toggle on to retry."
+    },
+    "settings.experimental.bunAotRuntime.stayOnStandard": {
+      "text": "Stay on standard runtime"
     },
     "settings.experimental.slackQuestionCards.title": {
       "text": "Slack question cards for Bots"
@@ -10967,9 +11012,6 @@
     "auto.components.GitHubItemDialog.5c1c973855": {
       "text": "Remove reviewer"
     },
-    "auto.components.GitHubItemDialog.commentTooLarge": {
-      "text": "Comment is too large to submit safely."
-    },
     "auto.components.GitHubItemDialog.timeline.someone": {
       "text": "someone"
     },
@@ -11282,9 +11324,6 @@
     "auto.components.GitLabItemDialog.4168eb2c51": {
       "text": "Resolve"
     },
-    "auto.components.GitLabItemDialog.commentTooLarge": {
-      "text": "Comment is too large to submit safely."
-    },
     "auto.components.GitLabItemDialog.gitlabActionFailed": {
       "text": "GitLab action failed."
     },
@@ -11371,9 +11410,6 @@
     },
     "auto.components.JiraIssueWorkspace.ef21405c6d": {
       "text": "Jira issue"
-    },
-    "auto.components.JiraIssueWorkspace.commentTooLarge": {
-      "text": "Comment is too large to submit safely."
     },
     "auto.components.Landing.f9eaa9e12d": {
       "text": "Add project"
@@ -11707,9 +11743,6 @@
     },
     "auto.components.LinearItemDrawer.d71cd3003e": {
       "text": "+ Assignee"
-    },
-    "auto.components.LinearItemDrawer.commentTooLarge": {
-      "text": "Comment is too large to submit safely."
     },
     "auto.components.LinearItemDrawer.openAttachedWorkspace": {
       "text": "Open workspace attached to issue"
@@ -12349,9 +12382,6 @@
     },
     "auto.components.PullRequestPage.7f964a365a": {
       "text": "Remove reviewer"
-    },
-    "auto.components.PullRequestPage.commentTooLarge": {
-      "text": "Comment is too large to submit safely."
     },
     "auto.components.PullRequestPage.checkActionRequiredHint": {
       "text": "Needs a manual action on GitHub (e.g. approving the run) to unblock merging."
@@ -14200,9 +14230,6 @@
     },
     "auto.components.github.project.slug.dialog.Comments.5f104bf855": {
       "text": "No comments yet."
-    },
-    "auto.components.github.project.slug.dialog.Comments.commentTooLarge": {
-      "text": "Comment is too large to submit safely."
     },
     "auto.components.github.project.slug.dialog.LabelsEditor.34dd57d6c8": {
       "text": "Loading…"
@@ -16913,6 +16940,9 @@
     "auto.components.status.bar.StatusBar.claudeLimitResetsAvailable_other": {
       "text": "{{count}} resets available"
     },
+    "auto.components.status.bar.StatusBar.mistralVibeUsageMenu": {
+      "text": "Mistral Vibe Usage"
+    },
     "auto.components.status.bar.StatusBarUsageEmptyCta.828c764a79": {
       "text": "Connect an account"
     },
@@ -17452,6 +17482,12 @@
     },
     "auto.components.status.bar.tooltip.remoteOwnerManagedByDesktop": {
       "text": "Accounts for {{server}} are managed by its host desktop."
+    },
+    "auto.components.status.bar.tooltip.mistralVibe.refresh.label": {
+      "text": "Run Vibe to refresh"
+    },
+    "auto.components.status.bar.tooltip.mistralVibe.refresh.message": {
+      "text": "Run vibe in a terminal on the computer running Orca and wait for it to start, then retry usage."
     },
     "auto.components.status.bar.SshTargetStatusRow.sshHost": {
       "text": "SSH Host"
@@ -29647,6 +29683,18 @@
     },
     "auto.components.settings.appearance.search.copilot.kw.aic": {
       "text": "ai credits"
+    },
+    "auto.components.settings.appearance.search.mistralVibeUsage": {
+      "text": "Mistral Vibe usage"
+    },
+    "auto.components.settings.appearance.search.mistralVibeUsageDescription": {
+      "text": "Show the Mistral Vibe monthly budget in the status bar."
+    },
+    "auto.components.settings.appearance.search.mistral": {
+      "text": "mistral"
+    },
+    "auto.components.settings.appearance.search.vibe": {
+      "text": "vibe"
     },
     "auto.components.settings.auto.rename.branch.search.0971762141": {
       "text": "kebab-case"
@@ -46154,9 +46202,6 @@
     "auto.components.diff.comments.DiffCommentPopover.c845170b3b": {
       "text": "Lines {{value0}}-{{value1}}"
     },
-    "auto.components.diff.comments.DiffCommentPopover.commentTooLarge": {
-      "text": "Comment is too large to submit safely."
-    },
     "auto.components.diff.comments.DiffCommentPopover.f6c449191e": {
       "text": "Add note for the AI"
     },
@@ -53210,6 +53255,9 @@
     "components.native-chat.resumeInNewChat.resumeFailed": {
       "text": "{{agent}} couldn't continue in chat. Check this terminal and the host connection, then try again."
     },
+    "components.native-chat.resumeInNewChat.workerTaskOpen": {
+      "text": "This terminal still has an open worker task. Try again after that task ends."
+    },
     "components.native-chat.state.loading.label": {
       "text": "Loading chat"
     },
@@ -53869,6 +53917,45 @@
     },
     "components.native-chat.contextUsage.deferredNote": {
       "text": "Loaded on demand. Not counted in the used total."
+    },
+    "components.native-chat.contextUsage.categories.systemPrompt": {
+      "text": "System prompt"
+    },
+    "components.native-chat.contextUsage.categories.systemTools": {
+      "text": "System tools"
+    },
+    "components.native-chat.contextUsage.categories.deferredSystemTools": {
+      "text": "System tools (deferred)"
+    },
+    "components.native-chat.contextUsage.categories.mcpTools": {
+      "text": "MCP tools"
+    },
+    "components.native-chat.contextUsage.categories.deferredMcpTools": {
+      "text": "MCP tools (deferred)"
+    },
+    "components.native-chat.contextUsage.categories.mcpInstructions": {
+      "text": "MCP instructions"
+    },
+    "components.native-chat.contextUsage.categories.customAgents": {
+      "text": "Custom agents"
+    },
+    "components.native-chat.contextUsage.categories.memoryFiles": {
+      "text": "Memory files"
+    },
+    "components.native-chat.contextUsage.categories.skills": {
+      "text": "Skills"
+    },
+    "components.native-chat.contextUsage.categories.messages": {
+      "text": "Messages"
+    },
+    "components.native-chat.contextUsage.categories.autocompactBuffer": {
+      "text": "Autocompact buffer"
+    },
+    "components.native-chat.contextUsage.categories.compactBuffer": {
+      "text": "Compact buffer"
+    },
+    "components.native-chat.contextUsage.categories.freeSpace": {
+      "text": "Free space"
     },
     "components.native-chat.contextMenu.copyOrcaSessionId": {
       "text": "Copy Orca Session ID"
@@ -57020,6 +57107,9 @@
     "components.native-chat.notes.closeAdds": {
       "text": "Added to your message when you close"
     },
+    "components.native-chat.notes.copyToRecover": {
+      "text": "Copy notes, paste them somewhere safe, then Discard to close."
+    },
     "components.native-chat.notes.closeAndAdd": {
       "text": "Close and add notes to message"
     },
@@ -57140,6 +57230,9 @@
     "components.native-chat.duration.hoursMinutesSeconds": {
       "text": "{{hours}}h {{minutes}}m {{seconds}}s"
     },
+    "components.native-chat.groupMember.sendInRoom": {
+      "text": "Send messages in the group chat."
+    },
     "components.tab.bar.SortableTabContextMenu.switchToTerminalView": {
       "text": "Continue in terminal"
     },
@@ -57211,6 +57304,9 @@
     },
     "components.tab.bar.chatRename.windowOnlyUnavailable": {
       "text": "Saving chat names isn't available on this host or the Orca versions are incompatible, so other windows and devices keep the old name."
+    },
+    "components.tab.bar.chatTab.newChat": {
+      "text": "New Chat"
     },
     "components.workspace.cleanup.browse.presetAll": {
       "text": "All"
@@ -57305,6 +57401,9 @@
     "components.workspace.cleanup.candidateRow.openPrBlocker": {
       "text": "Open pull request"
     },
+    "components.workspace.cleanup.candidateRow.wslStoppedBlocker": {
+      "text": "WSL distro unavailable"
+    },
     "components.workspace.cleanup.review.title": {
       "text": "Review workspaces"
     },
@@ -57367,6 +57466,9 @@
     },
     "components.workspace.cleanup.row.couldntCheck": {
       "text": "Couldn't check for changes"
+    },
+    "components.workspace.cleanup.row.wslStopped": {
+      "text": "Can't check its Git state while its WSL distro is unavailable."
     },
     "components.workspace.cleanup.selectAll.all": {
       "text": "Select all {{count}}"
@@ -58389,7 +58491,13 @@
       "text": "Could not save AI cleanup."
     },
     "components.settings.voice.cleanup.noAgent": {
-      "text": "No agent can run AI cleanup. Pick one below."
+      "text": "Choose an available agent below."
+    },
+    "components.settings.voice.cleanup.defaultUnavailable": {
+      "text": "The default agent is unavailable. Your selection is unchanged."
+    },
+    "components.settings.voice.cleanup.missingCommand": {
+      "text": "Enter a custom command or choose another agent."
     },
     "components.settings.voice.cleanup.title": {
       "text": "Cleanup"
@@ -60611,6 +60719,9 @@
     "checksPanel.pull.pending": {
       "text": "Pulling…"
     },
+    "checksPanel.summaryOnly.viewOnProvider": {
+      "text": "Detailed checks and comments are available on {{provider}}."
+    },
     "newWorkspace.memberBaseBranches.title": {
       "text": "Member base branches ({{count}})"
     },
@@ -60637,6 +60748,9 @@
     },
     "newWorkspace.memberBaseBranches.selected": {
       "text": "{{count}} of {{total}}"
+    },
+    "newWorkspace.memberOnOtherFilesystem": {
+      "text": "“{{member}}” is on {{memberPlace}}, but this workspace’s folder is on {{rootPlace}}, where its checkout would not work. Choose a workspace folder on {{memberPlace}} in this project’s settings, or leave “{{member}}” out, then try again."
     },
     "sourceControl.sectionAgentStarted": {
       "text": "Started in {{value0}}"
@@ -61124,6 +61238,12 @@
     "sourceControl.textGeneration.chooseBaseBranch": {
       "text": "Choose a base branch before generating."
     },
+    "sourceControl.textGeneration.savedDraftRepo": {
+      "text": "Saved the earlier draft for this repository."
+    },
+    "sourceControl.textGeneration.savedDraftGlobal": {
+      "text": "Saved the earlier draft as the global default."
+    },
     "sourceControl.textGeneration.savedCommitRecipeRepo": {
       "text": "Saved commit-message recipe for this repository."
     },
@@ -61376,80 +61496,11 @@
     "sourceControl.multiRepo.heading": {
       "text": "Workspace repositories ({{count}})"
     },
-    "sourceControl.multiRepo.updateHost": {
-      "text": "Update Orca on {{host}} (and on the computer it's reached through) to see all of this Task Folder's repositories here"
-    },
-    "sourceControl.multiRepo.statusReadFailed": {
-      "text": "Couldn't read this Task Folder's repositories. Commit and push are off until a refresh succeeds."
-    },
-    "sourceControl.multiRepo.otherReposUnreadable": {
-      "text": "This Task Folder's other repositories couldn't be read: {{reason}}"
-    },
     "sourceControl.multiRepo.clean": {
       "text": "Working tree clean"
     },
-    "sourceControl.multiRepo.emptyDiff": {
-      "text": "No textual diff available"
-    },
-    "sourceControl.multiRepo.includeRepo": {
-      "text": "Include {{name}} in batch"
-    },
-    "sourceControl.multiRepo.excluded": {
-      "text": "Excluded"
-    },
-    "sourceControl.multiRepo.pushPr": {
-      "text": "Push & PR"
-    },
-    "sourceControl.multiRepo.loadingDiff": {
-      "text": "Loading diff..."
-    },
-    "sourceControl.multiRepo.allRepos": {
-      "text": "All repos"
-    },
     "sourceControl.multiRepo.refresh": {
       "text": "Refresh repositories"
-    },
-    "sourceControl.multiRepo.prSummaryTooltip": {
-      "text": "Pull requests across repositories"
-    },
-    "sourceControl.multiRepo.prCountSummary": {
-      "text": "{{open}}/{{total}} PRs"
-    },
-    "sourceControl.multiRepo.prPopoverTitle": {
-      "text": "Pull requests"
-    },
-    "sourceControl.multiRepo.refreshPrs": {
-      "text": "Refresh pull requests"
-    },
-    "sourceControl.multiRepo.noPr": {
-      "text": "No PR"
-    },
-    "sourceControl.multiRepo.prRefreshFailed": {
-      "text": "Could not refresh pull request status."
-    },
-    "sourceControl.multiRepo.batchCommitted": {
-      "text": "Committed {{summary}}"
-    },
-    "sourceControl.multiRepo.batchPushed": {
-      "text": "Pushed {{repos}}"
-    },
-    "sourceControl.multiRepo.commit": {
-      "text": "Commit"
-    },
-    "sourceControl.multiRepo.batchCommit": {
-      "text": "Commit ({{count}})"
-    },
-    "sourceControl.multiRepo.commitPlaceholder": {
-      "text": "Commit message"
-    },
-    "sourceControl.multiRepo.batchPushPr": {
-      "text": "Push & PR ({{count}})"
-    },
-    "sourceControl.multiRepo.includedSummary": {
-      "text": "{{included}} of {{total}} repos included"
-    },
-    "sourceControl.multiRepo.includeAll": {
-      "text": "Include all"
     },
     "sourceControl.multiRepo.unavailable": {
       "text": "Unavailable"
@@ -61469,56 +61520,11 @@
     "sourceControl.multiRepo.loadingOverview": {
       "text": "Checking repositories…"
     },
-    "sourceControl.multiRepo.detachedHead": {
-      "text": "Detached HEAD"
+    "sourceControl.multiRepo.selectRepo": {
+      "text": "Select repository"
     },
-    "sourceControl.multiRepo.includeFile": {
-      "text": "Include {{path}} in commit"
-    },
-    "sourceControl.multiRepo.changedDraft": {
-      "text": "The files or branches changed. Review the selection before committing."
-    },
-    "sourceControl.multiRepo.reviewed": {
-      "text": "Confirm selection"
-    },
-    "sourceControl.multiRepo.selectedCount_one": {
-      "text": "1 file selected"
-    },
-    "sourceControl.multiRepo.selectedCount_other": {
-      "text": "{{count}} files selected"
-    },
-    "sourceControl.multiRepo.upgradeActions": {
-      "text": "Update Orca on the host to commit and push safely."
-    },
-    "sourceControl.multiRepo.unavailableWarning": {
-      "text": "Refresh or exclude unavailable repositories to continue."
-    },
-    "sourceControl.multiRepo.detached": {
-      "text": "Check out a branch before committing or pushing."
-    },
-    "sourceControl.multiRepo.hasConflicts": {
-      "text": "Resolve merge conflicts before committing or pushing."
-    },
-    "sourceControl.multiRepo.mixedBranches": {
-      "text": "Branches differ. Select one repository or align the branches to continue."
-    },
-    "sourceControl.multiRepo.missingCheckout": {
-      "text": "Restore the original checkout at {{path}}, then refresh."
-    },
-    "sourceControl.multiRepo.stagedCount_other": {
-      "text": "{{count}} staged only"
-    },
-    "sourceControl.multiRepo.stagedCount_one": {
-      "text": "{{count}} staged only"
-    },
-    "sourceControl.multiRepo.stagedCount": {
-      "text": "{{count}} staged only"
-    },
-    "sourceControl.multiRepo.unavailableDiff": {
-      "text": "File or checkout unavailable. Restore it or refresh the repository list."
-    },
-    "sourceControl.multiRepo.retryDiff": {
-      "text": "Retry diff"
+    "sourceControl.multiRepo.repoNotLoaded": {
+      "text": "This repository’s checkout isn’t loaded in Orca yet."
     },
     "sourceControl.projectSecrets.checkFailedTitle": {
       "text": "Could not check required secrets on this host"
@@ -63515,6 +63521,57 @@
     "accounts.usageRead.notReadInactive": {
       "text": "Updates when this account is active"
     },
+    "accounts.mistralVibe.title": {
+      "text": "Mistral Vibe"
+    },
+    "accounts.mistralVibe.description": {
+      "text": "Shows your monthly Vibe Code budget using the same sign-in as the vibe CLI."
+    },
+    "accounts.mistralVibe.docs": {
+      "text": "Vibe CLI docs"
+    },
+    "accounts.mistralVibe.loading": {
+      "text": "Loading…"
+    },
+    "accounts.mistralVibe.signedIn": {
+      "text": "Signed in"
+    },
+    "accounts.mistralVibe.disabled": {
+      "text": "Usage tracking is off. Enable Mistral Vibe and its status bar item to see usage."
+    },
+    "accounts.mistralVibe.notSignedIn": {
+      "text": "Not signed in to Mistral Vibe"
+    },
+    "accounts.mistralVibe.signInHint": {
+      "text": "Run vibe and sign in or set MISTRAL_API_KEY on the host, then refresh usage."
+    },
+    "accounts.mistralVibe.refresh": {
+      "text": "Refresh usage"
+    },
+    "accounts.mistralVibe.monthlyTitle": {
+      "text": "Monthly budget used"
+    },
+    "accounts.mistralVibe.resets": {
+      "text": "Resets {{when}}"
+    },
+    "accounts.mistralVibe.searchTitle": {
+      "text": "Mistral Vibe Usage"
+    },
+    "accounts.mistralVibe.searchDescription": {
+      "text": "Monthly Vibe Code budget from the vibe CLI sign-in or MISTRAL_API_KEY."
+    },
+    "accounts.mistralVibe.source.env": {
+      "text": "API key from MISTRAL_API_KEY"
+    },
+    "accounts.mistralVibe.source.dotenv": {
+      "text": "API key from the Vibe .env file"
+    },
+    "accounts.mistralVibe.source.keyring": {
+      "text": "API key saved by Vibe in the system keyring"
+    },
+    "accounts.mistralVibe.source.oidc": {
+      "text": "Vibe browser sign-in"
+    },
     "fileSearch.failed": {
       "text": "Search failed. Try again."
     },
@@ -65444,6 +65501,18 @@
     "wslMove.offline.driveRefusal": {
       "text": "Windows-drive projects opened through {{distro}} are offline. Open them at their Windows drive path, or remove them from Orca."
     },
+    "wslMove.offline.driveProjectRefusal": {
+      "text": "This workspace is inside {{distro}}, which Orca no longer opens from Windows. Remove it from Orca (its files stay in {{distro}}), or open it from a WSL terminal."
+    },
+    "wslMove.offline.hostRefusal": {
+      "text": "Orca on the host computer can't open this workspace while {{distro}} is offline there. Remove it from Orca on that computer."
+    },
+    "wslMove.offline.workspaceTitle": {
+      "text": "Offline: inside {{distro}}"
+    },
+    "wslMove.offline.workspaceWhy": {
+      "text": "Orca no longer opens folders inside WSL from Windows. Remove it from Orca (its files stay in WSL), or open it from a WSL terminal."
+    },
     "wslMove.offline.folderRestartWhy": {
       "text": "WSL hosts are off. Restart Orca to open these folder workspaces from Windows again, or remove them from Orca. Your files stay where they are."
     },
@@ -66537,7 +66606,10 @@
       "text": "WSL Git created these workspaces outside a Windows drive, so Git for Windows can’t use them: {{paths}}. You can remove this project from Orca. Your files stay where they are."
     },
     "wslDriveUnc.offline.projectSplit": {
-      "text": "This project also holds a repository that isn’t on a Windows drive, so Orca can’t open it at {{drivePath}}. You can remove it from Orca. Your files stay where they are."
+      "text": "This project also holds another repository Orca can’t open at {{drivePath}} together with it. You can remove the project from Orca. Your files stay where they are."
+    },
+    "wslDriveUnc.offline.projectSplitNamed": {
+      "text": "Orca can’t open this whole project at {{drivePath}}. It also holds {{paths}}, which Orca doesn’t open through {{distro}}. Remove what’s listed from Orca first to open the rest at {{drivePath}}, or remove this project. Your files stay where they are."
     },
     "wslDriveUnc.offline.mixed": {
       "text": "Some of this project’s folders are inside WSL, not on a Windows drive, so Orca can’t open it at {{drivePath}}. You can remove it from Orca. Your files stay where they are."
@@ -69376,24 +69448,6 @@
     },
     "bots.newChatWithAgent": {
       "text": "New chat with {{name}} · {{agent}}"
-    },
-    "bots.agentSwitch.title": {
-      "text": "Switch {{name}} to {{agent}}?"
-    },
-    "bots.agentSwitch.description": {
-      "text": "{{name}}'s Home Chat starts fresh on {{agent}}. The current conversation stays in history."
-    },
-    "bots.agentSwitch.kept": {
-      "text": "Kept: soul, memory, automations, connectors"
-    },
-    "bots.agentSwitch.notKept": {
-      "text": "Not kept: the current conversation"
-    },
-    "bots.agentSwitch.threads": {
-      "text": "Slack threads with an existing Orca chat keep that chat's agent"
-    },
-    "bots.agentSwitch.action": {
-      "text": "Switch to {{agent}}"
     },
     "bots.avatar.intake.tooBig": {
       "text": "That image is over 10 MB."
@@ -72641,6 +72695,9 @@
     "bots.options.sortSmartDescription": {
       "text": "Bots that need you, then most recent activity."
     },
+    "bots.options.manualSortSwitchDescription": {
+      "text": "Manual keeps bots where you drop them."
+    },
     "bots.options.hidePaused": {
       "text": "Hide paused bots"
     },
@@ -74804,9 +74861,6 @@
     "bots.items.view.showMore": {
       "text": "Show more"
     },
-    "bots.items.view.subWhere": {
-      "text": "Item {{number}} · {{chat}}"
-    },
     "bots.items.view.showEarlier": {
       "text": "Show earlier"
     },
@@ -75007,6 +75061,15 @@
     },
     "bots.items.commentTextLimit": {
       "text": "A comment takes up to {{max}} characters. Shorten it and try again."
+    },
+    "bots.items.search.label": {
+      "text": "Search items"
+    },
+    "bots.items.search.placeholder": {
+      "text": "Search items…"
+    },
+    "bots.items.search.noMatches": {
+      "text": "No items match “{{query}}”."
     },
     "bots.search.open": {
       "text": "Search bots"
@@ -76125,7 +76188,7 @@
       "text": "Switch to {{agent}}"
     },
     "bots.homeAgentSwitch.body": {
-      "text": "This chat, new chats, and automations will use {{agent}}. Other chats and Slack threads won't change."
+      "text": "Home Chat, new chats, and automations will use {{agent}}. Other chats and Slack threads won't change."
     },
     "bots.chatAgentSwitch.thisChatOnly": {
       "text": "This chat only"
@@ -78233,6 +78296,18 @@
     "projectSetup.absolutePath": {
       "text": "Project path must be an absolute path"
     },
+    "projectSetup.folderDoesNotExist": {
+      "text": "Folder does not exist: {{path}}. Choose an existing folder."
+    },
+    "projectSetup.pathNotFolder": {
+      "text": "Path is not a folder: {{path}}. Choose a folder instead."
+    },
+    "projectSetup.sourceIdentityUnconfirmed": {
+      "text": "Could not confirm the project identity on the source host."
+    },
+    "projectSetup.folderInaccessible": {
+      "text": "Cannot access folder: {{path}}. Check its permissions and try again."
+    },
     "projectSetup.folderAlreadyLinked": {
       "text": "This folder is already linked to another project."
     },
@@ -78250,6 +78325,12 @@
     },
     "projectSetup.folderLinkUpdateRequired": {
       "text": "Update Orca on this host to link folder projects."
+    },
+    "forms.commentLeadingWhitespace": {
+      "text": "Remove extra spaces or blank lines at the start of the comment."
+    },
+    "forms.positiveInteger": {
+      "text": "Enter a whole number greater than zero."
     },
     "forms.required": {
       "text": "This field is required."
@@ -78388,6 +78469,12 @@
     },
     "threads.status": {
       "text": "Status indicator"
+    },
+    "repoBaseRefPicker.wslDistroStopped": {
+      "text": "WSL distro '{{distro}}' is not running."
+    },
+    "repoBaseRefPicker.startAndRetry": {
+      "text": "Start and retry"
     }
   }
 }
