@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.11.0 — 2026-12-22
+
+- Update translation baseline and minimum supported Orca version to 1.4.318.
+- Add 83 new translations for Orca 1.4.318 features: Mistral Vibe usage tracking, native chat context usage breakdown, bundled Bun AOT runtime, terminal daemon uninstall checks, WSL offline workspaces, multi-repo source control, and bot item search.
+- Update 3 changed translations (voice cleanup agent hint, WSL drive project split, bot Home Chat agent switch).
+- Remove 54 translations for keys Orca deleted.
+
 ## 1.10.0 — 2026-12-21
 
 - Update translation baseline and minimum supported Orca version to 1.4.316.
