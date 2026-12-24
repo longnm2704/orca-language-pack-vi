@@ -3,7 +3,7 @@
   "execution": "data",
   "id": "vietnamese",
   "name": "Vietnamese for Orca",
-  "version": "1.11.0",
+  "version": "1.12.0",
   "license": "MIT",
   "repository": "https://github.com/longnm2704/orca-language-pack-vi",
   "description": "Trải nghiệm Orca bằng tiếng Việt, thuật ngữ lập trình vẫn giữ nguyên tiếng Anh. ✨ Dịch trọn vẹn hơn 25.000 chuỗi giao diện, văn phong tự nhiên dành cho developer. 🔄 Tự đồng bộ hằng ngày theo bản release mới nhất của Orca. ⭐ Thấy hữu ích thì tặng repo một sao nhé!",

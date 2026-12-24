@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.12.0 — 2026-12-24
+
+- Update translation baseline and minimum supported Orca version to 1.4.321.
+- Add 115 new translations for Orca 1.4.321 features: customizable sidebar sections, phone removal, Copilot CLI cached usage, live agent status hooks, agent CLI auto-update, Pi goals, chat draft restore, terminal pane moves, and Azure DevOps Server support.
+- Update 16 changed translations (devices renamed to phones in mobile settings, resume running agents on restart, App rail settings location, OpenCode Go auth cookie).
+- Remove 29 translations for keys Orca deleted.
+
 ## 1.11.0 — 2026-12-22
 
 - Update translation baseline and minimum supported Orca version to 1.4.318.
