@@ -515,8 +515,6 @@
     "open": "Mở",
     "updateInstructions": "Hướng dẫn cập nhật:",
     "auto": "Tự động cập nhật",
-    "invite": "Tự động cập nhật agent CLI?",
-    "keep": "Giữ nhắc nhở",
     "managed": "Do nhóm của bạn quản lý",
     "modelSectionChannelLag": "Yêu cầu {{product}} {{version}}+ (kênh v{{latest}})",
     "modelSectionRequires": "Yêu cầu {{product}} {{version}}+",
@@ -566,7 +564,15 @@
     "npmReleaseTooNew": "Cấu hình npm của bạn đặt {{settings}}, khiến npm không cài các bản phát hành quá mới, và bản phát hành {{agent}} mới nhất thuộc loại đó. Để cập nhật ngay, hãy đổi thiết lập này.",
     "unwritableInstall": "Orca không thể cập nhật {{agent}}: nó được cài trong {{directory}}, nơi tài khoản này không có quyền ghi. Hãy cập nhật bằng công cụ đã cài nó.",
     "npmDependencyTooNew": "Cấu hình npm của bạn đặt {{settings}}, khiến npm không cài các bản phát hành quá mới, và một gói cần để cập nhật {{agent}} ({{package}}) thuộc loại đó. Để cập nhật ngay, hãy thay đổi cài đặt này.",
-    "updateAvailable": "Có bản cập nhật"
+    "updateAvailable": "Có bản cập nhật",
+    "defaultOn": "Dùng model mới nhất sớm hơn",
+    "defaultOnBody": "Orca cài bản cập nhật agent khi có thể, hoặc nhắc bạn.",
+    "gotIt": "Đã hiểu",
+    "turnOff": "Tắt tự động cập nhật",
+    "turnedOff": "Đã tắt tự động cập nhật",
+    "turnedOffBody": "Bạn vẫn sẽ được nhắc khi có bản cập nhật.",
+    "latestModel": "Model mới nhất",
+    "newBadge": "Mới"
   },
   "agentLaunch": {
     "checkSettings": "Kiểm tra cài đặt khởi chạy của agent rồi thử lại.",
@@ -743,10 +749,10 @@
       "keep": "Giữ lại",
       "keepFailed": "Không thể lưu Thanh ứng dụng. Hãy thử lại.",
       "keptTitle": "Đã bật Thanh ứng dụng và Trung tâm hoạt động",
-      "keptDescription": "Bạn có thể thay đổi hoặc tắt bất cứ lúc nào trong Cài đặt › Thử nghiệm.",
+      "keptDescription": "Bạn có thể thay đổi hoặc tắt bất cứ lúc nào trong Cài đặt.",
       "openSettings": "Mở Cài đặt",
       "declinedTitle": "Thanh ứng dụng vẫn tắt",
-      "declinedDescription": "Bạn có thể bật Thanh ứng dụng bất cứ lúc nào trong Cài đặt › Thử nghiệm."
+      "declinedDescription": "Bạn có thể bật Thanh ứng dụng bất cứ lúc nào trong Cài đặt › Giao diện."
     }
   },
   "auto": {
@@ -2576,15 +2582,12 @@
           "4c22bc9913": "Đã xóa tự động hóa bên ngoài.",
           "4d7878402c": "Đã xếp hàng tự động hóa bên ngoài.",
           "64bdb2304f": "Chọn lịch trình được hỗ trợ trước khi lưu.",
-          "690b94da54": "Chúng tôi sẽ bỏ qua xác nhận này vào lần tới.",
           "77c2778945": "Tự động hóa",
           "77c518a34b": "Tự động hóa bên ngoài đã tạm dừng.",
-          "8a3226f172": "Mở Cài đặt",
           "a1bdb57008": "Đã xếp hàng chạy tự động hóa.",
           "b11170a008": "Không lưu được tự động hóa.",
           "b457436d6a": "Tạm dừng",
           "d207ab4c25": "Bắt đầu từ một mẫu",
-          "d2a01b0b6f": "Bạn có thể thay đổi điều này trong Cài đặt.",
           "e1bf9b1512": "Không gian làm việc không khả dụng.",
           "f4612e3f78": "Chỉnh sửa",
           "fullOutputUnavailable": "Không thể tải toàn bộ đầu ra.",
@@ -5553,7 +5556,7 @@
           "266c18c105": "Mở Orca Mobile để tiếp tục từ nơi bạn đã dừng lại hoặc ghép nối một thiết bị khác.",
           "27735e5f4e": "Mã QR ghép nối",
           "3241f3c26a": "Mã QR cài đặt",
-          "34f878d04f": "Thu hồi {{value0}}",
+          "34f878d04f": "Xóa {{value0}}",
           "3960f5c339": "Bước 2/2",
           "3f90dbd274": "Xong",
           "4c1df4eba7": "Không thể quét được?",
@@ -5581,7 +5584,7 @@
           "e59a252eca": "Tạo lại mã",
           "e75647ace0": "Quét mã QR tải xuống này bằng máy ảnh điện thoại của bạn. Đã có Orca Mobile? Tiếp tục đến bước 2 để ghép nối QR.",
           "ec0607bf66": "Nền tảng di động được hỗ trợ",
-          "f9cbf4bb53": "Thu hồi thiết bị",
+          "f9cbf4bb53": "Xóa điện thoại",
           "ff48d9d520": "Ghép nối thiết bị khác",
           "noPairingCode": "Không có mã ghép nối",
           "noRelayCode": "Không có mã ghép nối",
@@ -5596,10 +5599,8 @@
           "qrSignInRequired": "Đăng nhập để tạo mã ghép nối Relay"
         },
         "MobilePage": {
-          "255372e6e8": "Thiết bị đã bị thu hồi",
           "3c1f7168bb": "Đã sao chép mã ghép nối",
           "4c8bd11c1a": "Không tạo được mã ghép nối",
-          "4e1eb5d55c": "Không thu hồi được thiết bị",
           "6a66e38943": "Không sao chép được mã ghép nối",
           "baea63c445": "Không sao chép được liên kết",
           "diagnosticsCopyFailed": "Không thể sao chép chẩn đoán",
@@ -5722,32 +5723,38 @@
           "dismiss": "Bỏ",
           "revokedTitle": "Đã hủy quyền truy cập",
           "revokedOfferBody": "Liên kết ghép nối này không thể dùng được nữa.",
-          "revokedDeviceBody": "{{deviceName}} đã bị ngắt kết nối và không thể kết nối nữa.",
           "cliMobileTitle": "Đã tạo liên kết ghép nối di động",
           "cliRuntimeTitle": "Đã tạo liên kết truy cập từ xa",
-          "pairedMobileTitle": "Đã ghép điện thoại",
+          "pairedMobileTitle": "Đã kết nối điện thoại",
           "pairedRuntimeTitle": "Đã ghép nối client từ xa",
-          "cliBadge": "CLI",
-          "localBadge": "Máy tính này",
-          "relayBadge": "Relay",
           "cliBody": "Đã tạo từ dòng lệnh trên máy tính này. Hãy hủy nếu bạn không chạy <code>orca pair</code>.",
-          "pairedLoopbackBody": "{{deviceName}} đã kết nối từ máy tính này. Hủy quyền truy cập nếu bạn không dự thấy điều này.",
-          "pairedPublicBody": "{{deviceName}} đã kết nối từ một mạng bên ngoài. Hủy quyền truy cập nếu bạn không dự thấy điều này.",
           "pairedRelayBody": "{{deviceName}} đã kết nối qua Orca Relay.",
           "pairedLocalNetworkBody": "{{deviceName}} đã kết nối trên mạng cục bộ của bạn.",
           "revokeError": "Không thể hủy quyền truy cập. Mở Cài đặt để xem xét các thiết bị đã kết nối.",
           "manage": "Quản lý",
           "revoking": "Đang hủy…",
           "revoke": "Hủy",
-          "publicBadge": "Mạng bên ngoài",
           "defaultDeviceName": "Một thiết bị",
-          "tailnetBadge": "Tailnet",
           "pairedTailnetBody": "{{deviceName}} đã kết nối qua Tailnet.",
-          "okay": "OK"
+          "okay": "OK",
+          "accountPhoneBody": "{{deviceName}} đã kết nối bằng tài khoản Orca của bạn.",
+          "cliManageBody": "Được tạo từ dòng lệnh trên máy tính này. Nếu bạn không chạy <code>orca pair</code>, hãy chọn Quản lý.",
+          "loopbackManageBody": "{{deviceName}} đã kết nối từ máy tính này. Nếu bạn không mong đợi điều này, hãy chọn Quản lý.",
+          "publicManageBody": "{{deviceName}} đã kết nối từ mạng bên ngoài. Nếu bạn không mong đợi điều này, hãy chọn Quản lý."
         },
         "MobilePairingLocalPathSwitch": {
           "label": "Kết nối cục bộ",
           "relayOnly": "Chỉ Relay: ghép nối sẽ không mở máy tính này ra mạng Wi‑Fi hoặc Tailscale của bạn."
+        },
+        "phoneRemoval": {
+          "title": "Xóa {{deviceName}}?",
+          "description": "Điện thoại sẽ bị đăng xuất khỏi Orca và không thể mở các máy tính của bạn nữa.",
+          "remove": "Xóa",
+          "removedHere": "Đã xóa khỏi máy tính này",
+          "stillSignedIn": "Orca chưa thể đăng xuất điện thoại, nên nó vẫn có thể mở các máy tính khác của bạn. Orca sẽ tiếp tục thử.",
+          "pairedDescription": "Điện thoại không thể kết nối cho đến khi bạn ghép nối lại.",
+          "removed": "Đã xóa điện thoại",
+          "notRemoved": "Không thể xóa điện thoại"
         }
       },
       "native": {
@@ -7934,7 +7941,7 @@
           "316ca4e610": "Quên cookie",
           "31d24a4e87": "Cookie hết hạn khi bạn đăng xuất trên trình duyệt.",
           "33bba5ad83": "Dán cookie phiên MiniMax của bạn để fetch giới hạn tốc độ cục bộ.",
-          "37b4b4a3f7": "auth=…; __Host-console_session=…",
+          "37b4b4a3f7": "__Host-console_session=…",
           "3a30aaf526": "vừa rồi",
           "3c92b0d31c": "chung",
           "3d245ef7d9": "Codex đã báo cáo thông tin đăng nhập này đã lỗi thời",
@@ -8002,7 +8009,7 @@
           "cookieSelectedEndpoint": "Được lưu trữ cục bộ và gửi đến endpoint MiniMax đã chọn để làm mới mức sử dụng.",
           "copySelectedConsoleCookie": "Mở bảng điều khiển đã chọn, đăng nhập, sau đó sao chép tiêu đề Yêu cầu cookie từ DevTools (Mạng → Mọi yêu cầu còn lại → Cookie).",
           "credentialsNotSet": "Thông tin xác thực chưa được đặt",
-          "d5267cce63": "). Cookie xác thực vẫn bao gồm việc khám phá không gian làm việc; auth thôi là không đủ để sử dụng. OpenCode Go auth dựa trên web và được chia sẻ trên các terminal Windows và WSL.",
+          "d5267cce63": "). Chỉ cookie auth cũ thôi là không đủ. OpenCode Go auth dựa trên web và được chia sẻ giữa các terminal Windows và WSL.",
           "d70a5287a4": "Ghi đè ID không gian làm việc tùy chọn nếu tra cứu tự động không thành công.",
           "dbdb0b0bd8": "Ghi đè ID không gian làm việc",
           "e05d0ff737": "Dùng thông tin đăng nhập Claude trên {{value0}}.",
@@ -8723,8 +8730,8 @@
           "ca2219fe5e": "Hiển thị một thú cưng ở góc dưới bên phải. Dùng menu thú cưng trên thanh trạng thái để đổi, tải ảnh lên hoặc ẩn nó.",
           "dd6f0a1d45": "Thú cưng",
           "nativeChat": {
-            "resumeCopy": "Tiếp tục các cuộc trò chuyện đang chạy khi Orca thoát hoặc cập nhật.",
-            "resumeTitle": "Tiếp tục cuộc trò chuyện đang chạy khi khởi động lại",
+            "resumeCopy": "Tiếp tục các cuộc trò chuyện bị gián đoạn khi Orca khởi động lại. Sau khi máy tính này khởi động lại, Orca cũng mở lại các agent terminal được hỗ trợ và yêu cầu những agent đang làm việc tiếp tục.",
+            "resumeTitle": "Tiếp tục các agent đang chạy khi khởi động lại",
             "resumeToggleLabel": "Bật/tắt tự động tiếp tục sau khi khởi động lại",
             "shellEnvCopy": "Claude và Codex kế thừa mọi biến đã export của shell đăng nhập. Tắt để chọn biến cần chia sẻ.",
             "shellEnvNameAdd": "Thêm",
@@ -9110,17 +9117,15 @@
           "title": "Ghép nối điện thoại"
         },
         "MobilePane": {
-          "1592afcc7a": "Chưa có thiết bị nào được ghép nối. Quét mã QR bằng ứng dụng di động Orca.",
-          "1b1b70279a": "Chưa có thiết bị nào được ghép nối.",
+          "1592afcc7a": "Chưa có điện thoại nào được ghép nối. Quét mã QR bằng ứng dụng di động Orca.",
+          "1b1b70279a": "Chưa có điện thoại nào được ghép nối.",
           "254a6d09e4": "Đã ghép nối",
-          "2e3dd0bc29": "Thiết bị đã bị thu hồi",
           "310924ad2c": "Quét mã này bằng ứng dụng di động Orca. Mỗi mã tạo ra một token thiết bị duy nhất.",
-          "3939fd062c": "Thu hồi một thiết bị sẽ ngắt kết nối thiết bị đó ngay lập tức.",
+          "3939fd062c": "Xóa một điện thoại sẽ ngắt kết nối nó ngay lập tức.",
           "5e2c7a1f84": "Giữ kích thước điện thoại để tránh reflow hoặc khôi phục kích thước máy tính. Dùng Khôi phục hoặc Khôi phục tất cả trên biểu ngữ để đổi kích thước sau.",
-          "5f539ff331": "Thiết bị đã ghép nối",
+          "5f539ff331": "Điện thoại đã ghép nối",
           "6436e56546": "Mã QR để ghép nối thiết bị di động",
           "711231348f": "Không sao chép được mã ghép nối",
-          "870e1b5ca5": "Không thu hồi được thiết bị",
           "aa1263e881": "Giữ ở kích thước điện thoại (mặc định)",
           "c474aa09d8": "Sau 1 phút",
           "codeRefreshesAutomatically": "Mã tự động làm mới. Mã được sao chép có hiệu lực tối đa 10 phút.",
@@ -9150,7 +9155,9 @@
           "d4f2b65f30": "Hiển thị phím tắt Orca Mobile ở thanh bên.",
           "e7a3ae8c4e": "Di động",
           "installIntro": "Cài đặt Orca Mobile từ",
-          "installOutro": ", sau đó ghép nối bên dưới."
+          "installOutro": ", sau đó ghép nối bên dưới.",
+          "signInOutro": ", rồi đăng nhập hoặc ghép nối bên dưới.",
+          "accountAccessNote": "Điện thoại đã đăng nhập tài khoản của bạn có thể mở máy tính này."
         },
         "NotificationHostToggles": {
           "machines": "Máy",
@@ -13385,7 +13392,7 @@
                   "6154b02093": "Thông tin đăng nhập Bitbucket được định cấu hình nhưng không thể xác thực. Kiểm tra quyền của token và kho mã, sau đó khởi động lại Orca nếu các biến môi trường thay đổi.",
                   "793a06e899": "Kiểm tra lại",
                   "7bbc9c64f0": "Bộ",
-                  "7bd345e3f6": "chỉ khi Orca không thể xác định URL gốc của API từ Git remote.",
+                  "7bd345e3f6": "cho Azure DevOps Server tự lưu trữ hoặc khi Orca không thể xác định URL gốc của API từ Git remote.",
                   "b8a10b07c1": ". Đặt",
                   "ea204f5e03": "{{value0}} · Pull request và trạng thái xây dựng",
                   "f3f47dc7de": "Trạng thái Azure DevOps chưa có sẵn trong runtime này.",
@@ -16511,6 +16518,11 @@
                 "label": "Chạy Vibe để làm mới",
                 "message": "Chạy vibe trong terminal trên máy tính đang chạy Orca và chờ nó khởi động, sau đó thử lấy lại mức sử dụng."
               }
+            },
+            "copilot": {
+              "cached": {
+                "label": "Mức sử dụng đã lưu đệm"
+              }
             }
           },
           "usagePercentageLabel": {
@@ -17503,7 +17515,10 @@
             "cancelProvisioning": "Hủy",
             "dabd226118": "Bỏ qua",
             "ed2a664f8b": "Không thể tạo worktree",
-            "vmProvisioningLogEmpty": "Đang chờ đầu ra recipe…"
+            "vmProvisioningLogEmpty": "Đang chờ đầu ra recipe…",
+            "openInTerminal": "Đang mở {{agent}} trong Terminal",
+            "queueInChat": "Xếp hàng tin nhắn trong lúc chờ.",
+            "switchToChat": "Chuyển sang Chat"
           },
           "WorktreeSetupSteps": {
             "create": "Tạo worktree",
@@ -18353,7 +18368,12 @@
           "zcodeAccountChanged": "Tài khoản ZCode Coding Plan đã thay đổi trong lúc làm mới",
           "antigravityCliTooOld": "Mức sử dụng Antigravity cần agy {{minVersion}} trở lên (hiện là {{detectedVersion}}). Hãy cập nhật agy CLI để hiển thị hạn mức trên thanh trạng thái.",
           "antigravityCliVersionUnreadable": "Không có dữ liệu mức sử dụng Antigravity vì không đọc được phiên bản agy CLI. Hãy cập nhật agy lên {{minVersion}} trở lên.",
-          "antigravityUnifiedSessionCliTooOld": "Mức sử dụng Antigravity cần agy {{minVersion}} trở lên cho phiên hợp nhất đang hoạt động (hiện là {{detectedVersion}}). Chạy `agy update` để hiển thị hạn mức chính xác."
+          "antigravityUnifiedSessionCliTooOld": "Mức sử dụng Antigravity cần agy {{minVersion}} trở lên cho phiên hợp nhất đang hoạt động (hiện là {{detectedVersion}}). Chạy `agy update` để hiển thị hạn mức chính xác.",
+          "copilotCachedGhSignedOut": "Đang hiện mức sử dụng đã lưu đệm của Copilot CLI. Đăng nhập bằng `gh auth login` để làm mới.",
+          "copilotCachedGhMissing": "Đang hiện mức sử dụng đã lưu đệm của Copilot CLI. Cài GitHub CLI và đăng nhập để làm mới.",
+          "copilotCachedGhMismatch": "Đang hiện mức sử dụng đã lưu đệm của Copilot CLI cho @{{copilotLogin}}. GitHub CLI đang đăng nhập với @{{ghLogin}}.",
+          "copilotCachedRefreshFailed": "GitHub CLI không thể làm mới mức sử dụng đã lưu đệm của Copilot CLI.",
+          "copilotCachedWslGhSetup": "Đang hiện mức sử dụng đã lưu đệm của Copilot CLI từ WSL ({{distro}}). Đăng nhập GitHub CLI trên Windows với @{{login}} để làm mới."
         }
       },
       "remotePairingCopy": {
@@ -19471,7 +19491,12 @@
         "signIn": "Đăng nhập",
         "signInAgent": "Đăng nhập vào {{agent}}",
         "setupAgents": "Thiết lập Codex, Grok hoặc Antigravity để tạo ảnh.",
-        "signInForPicture": "Đăng nhập để tạo ảnh"
+        "signInForPicture": "Đăng nhập để tạo ảnh",
+        "tryAgain": "Thử lại",
+        "discard": "Bỏ",
+        "unsaved": "Ảnh mới, chưa lưu: {{description}}",
+        "readyFor": "Ảnh mới đã sẵn sàng cho {{name}}",
+        "checking": "Đang kiểm tra…"
       },
       "intake": {
         "drop": "Thả để dùng",
@@ -19507,7 +19532,8 @@
       "mentionPaused": "Đã tạm dừng",
       "mentionPlaceholder": "Hỏi bất cứ điều gì, @ hoặc /",
       "mentionStateTitle": "{{name}}: {{why}}",
-      "nothingToReport": "Không có gì để báo cáo"
+      "nothingToReport": "Không có gì để báo cáo",
+      "mentionUnreachable": "Không thể truy cập"
     },
     "chatOpen": {
       "homeDidNotLoad": "Trang chủ của bot không tải được."
@@ -19828,7 +19854,7 @@
       "groupRemoteUnreachable": "Không thể kết nối với {{host}}. {{detail}}",
       "groupRemoteUnreachableRetry": "Không thể kết nối với {{host}}. {{detail}} Hãy đăng lại để thử lại.",
       "groupReplierGone": "Hãy chọn một thành viên hiện tại trong phần trả lời của Phòng.",
-      "groupReplierNotMember": "Hãy chọn một thành viên hiện tại của phòng trong phần trả lời của Phòng.",
+      "groupReplierNotMember": "Trước tiên, hãy chọn một thành viên của phòng trong mục Phản hồi:.",
       "groupRequestUnverifiable": "Không thể xác minh yêu cầu nhóm ban đầu trong hàng đợi.",
       "groupTurnInactive": "Yêu cầu nhóm hoặc thành viên này không còn hoạt động.",
       "lookAsleep": "Lần kiểm tra gần nhất đã bị bỏ lỡ vì máy tính này ở chế độ ngủ.",
@@ -19882,7 +19908,8 @@
       "toolValueMissing": "Nhập giá trị cho từng hàng hoặc xóa hàng.",
       "toolValuesUnmoved": "Một công cụ vẫn giữ các giá trị đã lưu. Hãy mở lại phần công cụ của bot để di chuyển chúng.",
       "itemsReadOnly": "Orca này cũ hơn Orca lần cuối đã thay đổi các mục của bạn. Hãy cập nhật Orca để chỉnh sửa chúng.",
-      "groupRelayedWslHost": "Bot trên máy chủ WSL của máy tính khác chỉ có thể ở cùng nhóm với bot trên cùng máy chủ đó."
+      "groupRelayedWslHost": "Bot trên máy chủ WSL của máy tính khác chỉ có thể ở cùng nhóm với bot trên cùng máy chủ đó.",
+      "groupRemoteCompact": "{{name}} chạy trên {{host}}, nên không thể nén từ đây."
     },
     "files": {
       "tab": "Tệp"
@@ -20685,6 +20712,13 @@
         "label": "Tìm mục",
         "placeholder": "Tìm mục…",
         "noMatches": "Không có mục nào khớp với “{{query}}”."
+      },
+      "commentWait": {
+        "working": "Đang xử lý…",
+        "busy": "Đang hoàn tất việc khác…",
+        "compacting": "Đang nén cuộc trò chuyện…",
+        "starting": "Đang khởi động…",
+        "attention": "Đang chờ bạn trong chat"
       }
     },
     "linear": {
@@ -20921,9 +20955,7 @@
     "page": {
       "serverDownBody": "Kiểm tra xem Orca có đang chạy trên {{host}} không, rồi kết nối lại.",
       "serverDownTitle": "Không thể kết nối với {{host}}",
-      "serverReconnect": "Kết nối lại",
-      "serverReconnectingBody": "Kết nối đến máy chủ đã bị ngắt. Orca đang tự động thử lại.",
-      "serverReconnectingTitle": "Đang kết nối lại với {{host}}"
+      "serverReconnect": "Kết nối lại"
     },
     "palette": {
       "chip": "Bot",
@@ -21765,9 +21797,6 @@
       "lookedYesterday": "Đã kiểm tra hôm qua {{time}}",
       "lookingShort": "Đang kiểm tra",
       "newCount": "{{count}} mục mới",
-      "newSuggestions": "{{count}} đề xuất mới · nhấp để xem",
-      "newSuggestions_one": "{{count}} đề xuất mới · nhấp để xem",
-      "newSuggestions_other": "{{count}} đề xuất mới · nhấp để xem",
       "start": "Bắt đầu",
       "startFailed": "Đề xuất đó không còn trong danh sách.",
       "title": "Đề xuất"
@@ -22032,9 +22061,6 @@
       "hideBotWorkspaces": "Ẩn không gian làm việc của bot",
       "hideBotWorkspacesAria": "Chỉ liệt kê các không gian làm việc do bot tạo hoặc tiếp quản bên dưới bot, không liệt kê trong dự án của bot",
       "madeBy": "Do {{name}} tạo",
-      "moreAgents": "Thêm {{count}} agent",
-      "moreAgents_one": "Thêm {{count}} agent",
-      "moreAgents_other": "Thêm {{count}} agent",
       "moveToProject": "Chuyển vào dự án",
       "showFewer": "Hiển thị ít hơn",
       "showMore": "Hiển thị thêm {{count}}"
@@ -22182,7 +22208,9 @@
         "noMatchWithGroups": "Không có nhóm hoặc người nào khớp “{{query}}”",
         "noMatchWithGroupsDetail": "Các nhóm {{name}} tham gia và những người nó đã thấy trong {{org}} sẽ hiện ở đây.",
         "outsidersWithGroups": "Mọi người khác trong {{org}} ngoài {{groups}} sẽ được báo rằng chỉ chủ sở hữu hoặc người được mời mới có thể hỏi.",
-        "searchInWithGroups": "Tìm nhóm hoặc người trong {{org}}"
+        "searchInWithGroups": "Tìm nhóm hoặc người trong {{org}}",
+        "hearAppsFeishu": "Để nghe {{names}}, hãy bật “Nhận lượt nhắc từ các bot và người dùng khác” trong <permissions>quyền Feishu</permissions>",
+        "hearAppsLark": "Để nghe {{names}}, hãy bật “Nhận lượt nhắc từ các bot và người dùng khác” trong <permissions>quyền Lark</permissions>"
       }
     },
     "sharedAgents": {
@@ -24444,7 +24472,8 @@
         "changedAt": "Đã thay đổi · {{when}}",
         "changedFromCli": "Đã thay đổi từ dòng lệnh · {{when}}",
         "changedInChat": "Đã thay đổi trong chat này · {{when}}",
-        "continuedInNewHome": "Đã tiếp tục trong Home Chat mới."
+        "continuedInNewHome": "Đã tiếp tục trong Home Chat mới.",
+        "dshSandboxKept": "Cuộc trò chuyện này được lưu khi sandbox DeepSeek Harness đang bật, nên các lệnh và thay đổi tệp bắt đầu trong sandbox. Với Toàn quyền truy cập, Orca tự động chấp thuận các yêu cầu chạy bên ngoài sandbox. Để làm việc không có sandbox, hãy bắt đầu cuộc trò chuyện mới."
       },
       "offerCard": {
         "dismiss": "Bỏ qua",
@@ -25630,6 +25659,22 @@
       },
       "groupMember": {
         "sendInRoom": "Gửi tin nhắn trong cuộc trò chuyện nhóm."
+      },
+      "piGoal": {
+        "label": "Mục tiêu",
+        "statusLabel": "Trạng thái",
+        "objectiveLabel": "Mục tiêu",
+        "usageLabel": "Mức sử dụng",
+        "tokenUsage": "{{used}} / {{budget}} token",
+        "status": {
+          "active": "đang hoạt động",
+          "continuation": "đang tiếp tục",
+          "paused": "đã tạm dừng",
+          "resumed": "đã tiếp tục",
+          "cleared": "đã xóa",
+          "budgetLimited": "đã chạm ngân sách",
+          "complete": "đã đạt"
+        }
       }
     },
     "newWorkspace": {
@@ -26529,7 +26574,13 @@
       },
       "paste": {
         "clipboardUnpastable": "Không thể dán tệp đã sao chép. Hãy thử kéo tệp vào terminal."
-      }
+      },
+      "draftRestored": "Đã khôi phục bản nháp chưa gửi trong chat",
+      "draftChanged": "Khung hoặc bản nháp đã thay đổi. Mở lại menu để thử lại.",
+      "restoreDraft": "Khôi phục bản nháp chat trước đó",
+      "draftCopied": "Đã sao chép nội dung bản nháp và các tham chiếu tệp",
+      "draftCopyFailed": "Không thể sao chép bản nháp",
+      "copyPreviousDraft": "Sao chép bản nháp chat trước đó"
     },
     "toastFallbacks": {
       "baseBranchLookupFailedHelp": "Hãy thử lại hoặc chọn một nhánh cơ sở trong Tạo từ.",
@@ -29382,7 +29433,8 @@
         "running": "Đóng cuộc trò chuyện hoặc terminal đang chạy",
         "runningHelp": "Hỏi trước khi dừng agent hoặc lệnh vẫn đang chạy.",
         "title": "Xác nhận",
-        "workspace": "Xóa một không gian làm việc"
+        "workspace": "Xóa một không gian làm việc",
+        "phone": "Xóa một điện thoại"
       },
       "editor": {
         "description": "Các tùy chọn lưu, trình soạn thảo, diff và Markdown",
@@ -29675,8 +29727,7 @@
       },
       "yours": "Của bạn",
       "status": {
-        "ready": "Kết nối đã xác thực",
-        "notChecked": "Chưa kiểm tra"
+        "ready": "Kết nối đã xác thực"
       },
       "refresh": "Làm mới",
       "retry": "Thử lại",
@@ -30180,6 +30231,9 @@
         "remoteHostUnsupported": "Cập nhật Orca trên máy chủ này hoặc đặt <baseUrlEnv>{{baseUrlEnv}}</baseUrlEnv> để định cấu hình URL máy chủ Gitea.",
         "loadFailed": "Không thể tải URL máy chủ Gitea đã lưu cho máy chủ này.",
         "retryLoad": "Thử lại"
+      },
+      "azureDevOps": {
+        "selfHostedBaseUrlHint": "Với Azure DevOps Server tự lưu trữ, hãy đặt thêm ORCA_AZURE_DEVOPS_API_BASE_URL."
       }
     },
     "deleteAccount": {
@@ -30473,10 +30527,6 @@
           "slack": "slack"
         },
         "title": "Thẻ câu hỏi Slack cho Bot"
-      },
-      "threadsView": {
-        "description": "Hiển thị các cuộc hội thoại của agent trên các không gian làm việc ở thanh bên.",
-        "title": "Chế độ xem thread"
       }
     },
     "recoverServer": {
@@ -30548,6 +30598,27 @@
     "openIn": {
       "commandRequired": "Nhập lệnh terminal để lưu ứng dụng này.",
       "labelRequired": "Nhập nhãn menu để lưu ứng dụng này."
+    },
+    "sidebarSections": {
+      "title": "Các mục trên thanh bên",
+      "hide": "Ẩn mục này",
+      "customize": "Tùy chỉnh thanh bên",
+      "open": "Cài đặt thanh bên",
+      "intro": {
+        "title": "Tùy biến thanh bên theo ý bạn",
+        "body": "Chỉ hiện những mục bạn dùng: Dự án, Bot hoặc chế độ xem Thread mới.",
+        "notNow": "Để sau",
+        "preview": "Thử ngay",
+        "previewTitle": "Chọn các mục của bạn",
+        "previewBody": "Thanh bên cập nhật ngay khi bạn chuyển đổi. Quay lại để hoàn tác thay đổi.",
+        "failed": "Không thể lưu cài đặt thanh bên. Hãy thử lại.",
+        "laterTitle": "Thanh bên được giữ nguyên",
+        "laterDescription": "Bạn có thể hiện hoặc ẩn các mục bất cứ lúc nào trong Cài đặt › Giao diện.",
+        "keptTitle": "Đã lưu các mục trên thanh bên",
+        "keptDescription": "Bạn có thể thay đổi bất cứ lúc nào trong Cài đặt › Giao diện."
+      },
+      "description": "Giữ ít nhất một mục hiển thị.",
+      "botsUnavailable": "Bot đang bị tắt."
     }
   },
   "setupScriptPrompt": {
@@ -30698,12 +30769,13 @@
     "revealCurrent": {
       "archived": "Không gian làm việc đã lưu trữ không xuất hiện trong thanh bên",
       "botHidden": "Bot này đã tạm dừng và bị ẩn bởi Tùy chọn bot",
-      "botsOff": "Bot đang bị tắt nên bot này không xuất hiện",
+      "botsOff": "Bot không hiển thị trên thanh bên nên bot này không xuất hiện",
       "fullPageView": "Trang này không có hàng trong thanh bên",
       "label": "Hiển thị mục hiện tại",
       "noWorkspace": "Không có gì đang mở",
       "renameBotPage": "Trang của bot hoặc nhóm không phải là worktree. Để đổi tên, hãy dùng Đổi tên trong menu của hàng tương ứng.",
-      "renameUnlisted": "Không gian làm việc này hiện không xuất hiện trong thanh bên nên không thể đổi tên tại đó."
+      "renameUnlisted": "Không gian làm việc này hiện không xuất hiện trong thanh bên nên không thể đổi tên tại đó.",
+      "projectsHidden": "Hiện Dự án để thấy không gian làm việc này"
     },
     "revealFiltered": {
       "cancel": "Giữ bộ lọc",
@@ -30943,7 +31015,9 @@
       "signInHintGitea": "Thiết lập ORCA_GITEA_TOKEN và URL máy chủ Gitea trong Cài đặt > Tích hợp",
       "needsForcePush": "force push nhánh đã rebase của bạn trước, rồi tạo {{reviewLabel}}.",
       "needsPull": "pull các commit mới nhất trước, rồi tạo {{reviewLabel}}.",
-      "baseAndTitleRequired": "Cần có nhánh gốc và tiêu đề."
+      "baseAndTitleRequired": "Cần có nhánh gốc và tiêu đề.",
+      "authRequiredAzureDevOps": "Azure DevOps chưa được xác thực. Bước tiếp theo: đặt ORCA_AZURE_DEVOPS_TOKEN trong môi trường này (và ORCA_AZURE_DEVOPS_API_BASE_URL cho máy chủ tự lưu trữ).",
+      "signInHintAzureDevOps": "Đặt ORCA_AZURE_DEVOPS_TOKEN (và ORCA_AZURE_DEVOPS_API_BASE_URL cho máy chủ tự lưu trữ)"
     },
     "model": {
       "auto": "Tự động",
@@ -31445,7 +31519,11 @@
       "tryAgain": "Thử lại"
     },
     "paneMove": {
-      "failed": "Không thể di chuyển ngăn sang tab mới."
+      "failed": "Không thể di chuyển ngăn sang tab mới.",
+      "pending": "Đang di chuyển khung… Tạm dừng nhập liệu.",
+      "toTabFailed": "Không thể di chuyển khung vào tab này.",
+      "unconfirmed": "Orca không thể xác nhận việc di chuyển khung. Hãy kiểm tra các tab trước khi thử lại.",
+      "draftsUnavailable": "Chỉ có thể di chuyển khung này sau khi Orca tải xong các bản nháp chat đã lưu."
     },
     "paneTopBanner": {
       "dismiss": "Bỏ qua",
@@ -32698,7 +32776,6 @@
     "host": "Home không khả dụng trên host này. Hãy bắt đầu trong một không gian làm việc đang mở.",
     "loading": "Hãy chờ cài đặt tải xong rồi thử lại.",
     "location": "Thread mới trong…",
-    "markDone": "Đánh dấu là xong",
     "missing": "Cuộc hội thoại này không khả dụng trong Lịch sử phiên.",
     "moved": "Host của không gian làm việc đã thay đổi. Hãy thử lại.",
     "new": "Thread mới",
@@ -32717,10 +32794,37 @@
     "title": "Thread",
     "unavailable": "Không gian làm việc đó không khả dụng. Hãy chọn không gian làm việc khác.",
     "untitled": "Thread mới",
-    "workspaceName": "Tên không gian làm việc"
+    "workspaceName": "Tên không gian làm việc",
+    "moveToDone": "Chuyển sang Xong",
+    "finished": "Agent đã xong",
+    "finishedUnread": "Agent đã xong · Chưa đọc"
   },
   "repoBaseRefPicker": {
     "wslDistroStopped": "Distro WSL '{{distro}}' không chạy.",
     "startAndRetry": "Khởi động và thử lại"
+  },
+  "agentHooks": {
+    "removeFailedTitle": "Không thể xóa hook CLI của {{agent}}",
+    "removeFailedTitleCount": "Không thể xóa hook CLI của {{n}} agent",
+    "tryAgain": "Thử lại",
+    "copyPath": "Sao chép đường dẫn",
+    "copyPaths": "Sao chép các đường dẫn",
+    "liveStatusFailedTitle": "Không thể bật trạng thái trực tiếp cho {{agent}}",
+    "liveStatusFailedTitleCount": "Không thể bật trạng thái trực tiếp cho {{n}} agent",
+    "liveStatusFailedBody": "Sửa lỗi cú pháp trong <file>tệp cài đặt của {{agent}}</file>, rồi thử lại.",
+    "liveStatusFailedBodyMany": "Sửa lỗi cú pháp trong <file>các tệp cài đặt</file> của chúng, rồi thử lại.",
+    "failedPermission": "Orca không có quyền thay đổi <file>tệp cài đặt của {{agent}}</file>.",
+    "failedPermissionMany": "Orca không có quyền thay đổi <file>các tệp cài đặt</file> của chúng.",
+    "failedRead": "Orca không thể đọc <file>tệp cài đặt của {{agent}}</file>.",
+    "failedReadMany": "Orca không thể đọc <file>các tệp cài đặt</file> của chúng.",
+    "failedDiskFull": "Ổ đĩa của bạn đã đầy.",
+    "failedNotFound": "Orca không tìm thấy {{agent}} trên máy tính này.",
+    "failedVersion": "Phiên bản {{agent}} này không hỗ trợ trạng thái trực tiếp.",
+    "failedSave": "Orca không thể lưu cài đặt của bạn.",
+    "noticeTitle": "Trạng thái agent trực tiếp đã bật",
+    "noticeBody": "Orca đã thiết lập hook CLI để bạn thấy khi nào agent đang làm việc, đang chờ bạn nhập hoặc đã xong.",
+    "noticeSettingsLink": "Cài đặt › Agent",
+    "turnOff": "Tắt",
+    "gotIt": "Đã hiểu"
   }
 }
