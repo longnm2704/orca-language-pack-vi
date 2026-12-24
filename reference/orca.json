@@ -1,6 +1,6 @@
 {
-  "version": "1.4.318",
-  "source": "stablyai/orca@v1.4.318 src/renderer/src/i18n/locales/en.json",
+  "version": "1.4.321",
+  "source": "stablyai/orca@v1.4.321 src/renderer/src/i18n/locales/en.json",
   "entries": {
     "queueBatch.changed": {
       "text": "The queue changed. Check the latest messages and try again."
@@ -375,7 +375,10 @@
       "text": "Archived workspaces aren’t listed in the sidebar"
     },
     "sidebar.revealCurrent.botsOff": {
-      "text": "Bots are turned off, so this bot isn’t listed"
+      "text": "Bots aren’t shown in the sidebar, so this bot isn’t listed"
+    },
+    "sidebar.revealCurrent.projectsHidden": {
+      "text": "Show Projects to reveal this workspace"
     },
     "sidebar.revealCurrent.botHidden": {
       "text": "This bot is paused and hidden by Bot options"
@@ -2522,6 +2525,57 @@
     "githubChecks.refreshingDetails": {
       "text": "Refreshing check details…"
     },
+    "settings.sidebarSections.title": {
+      "text": "Sidebar sections"
+    },
+    "settings.sidebarSections.hide": {
+      "text": "Hide this section"
+    },
+    "settings.sidebarSections.customize": {
+      "text": "Customize sidebar"
+    },
+    "settings.sidebarSections.open": {
+      "text": "Sidebar settings"
+    },
+    "settings.sidebarSections.intro.title": {
+      "text": "Make the sidebar yours"
+    },
+    "settings.sidebarSections.intro.body": {
+      "text": "Show only the sections you use: Projects, Bots, or the new Threads view."
+    },
+    "settings.sidebarSections.intro.notNow": {
+      "text": "Not now"
+    },
+    "settings.sidebarSections.intro.preview": {
+      "text": "Try it"
+    },
+    "settings.sidebarSections.intro.previewTitle": {
+      "text": "Choose your sections"
+    },
+    "settings.sidebarSections.intro.previewBody": {
+      "text": "The sidebar updates as you switch. Go back to undo your changes."
+    },
+    "settings.sidebarSections.intro.failed": {
+      "text": "Could not save sidebar settings. Try again."
+    },
+    "settings.sidebarSections.intro.laterTitle": {
+      "text": "Sidebar left as it was"
+    },
+    "settings.sidebarSections.intro.laterDescription": {
+      "text": "You can show or hide sections anytime in Settings › Appearance."
+    },
+    "settings.sidebarSections.intro.keptTitle": {
+      "text": "Sidebar sections saved"
+    },
+    "settings.sidebarSections.intro.keptDescription": {
+      "text": "You can change them anytime in Settings › Appearance."
+    },
+    "settings.sidebarSections.description": {
+      "text": "Keep at least one section visible."
+    },
+    "settings.sidebarSections.botsUnavailable": {
+      "text": "Bots are turned off."
+    },
     "settings.chat.permissionsAgentsLink": {
       "text": "Settings → Agents"
     },
@@ -4150,6 +4204,9 @@
     },
     "settings.general.confirmations.chat": {
       "text": "Deleting a chat"
+    },
+    "settings.general.confirmations.phone": {
+      "text": "Removing a phone"
     },
     "settings.general.pages.folder": {
       "text": "Workspace folder"
@@ -6158,9 +6215,6 @@
     "settings.mcpServers.status.ready": {
       "text": "Connection verified"
     },
-    "settings.mcpServers.status.notChecked": {
-      "text": "Not checked yet"
-    },
     "settings.mcpServers.signIn": {
       "text": "Sign in"
     },
@@ -6655,6 +6709,9 @@
     },
     "settings.integrations.gitea.retryLoad": {
       "text": "Retry"
+    },
+    "settings.integrations.azureDevOps.selfHostedBaseUrlHint": {
+      "text": "For self-hosted Azure DevOps Server, also set ORCA_AZURE_DEVOPS_API_BASE_URL."
     },
     "settings.deleteAccount.groupTitle": {
       "text": "Orca account"
@@ -7339,12 +7396,6 @@
     },
     "settings.experimental.slackQuestionCards.kw.items": {
       "text": "items"
-    },
-    "settings.experimental.threadsView.title": {
-      "text": "Threads view"
-    },
-    "settings.experimental.threadsView.description": {
-      "text": "Show agent conversations across workspaces in the sidebar."
     },
     "settings.recoverServer.errors.busy": {
       "text": "An update, rollback or recovery holds this host; try again when it finishes."
@@ -9901,6 +9952,21 @@
     },
     "auto.lib.rateLimits.errors.copilotCreditsNotReadYet": {
       "text": "Copilot CLI login found, but AI credits could not be read yet. Run a Copilot CLI command or sign in to the same account with `gh auth login`."
+    },
+    "auto.lib.rateLimits.errors.copilotCachedGhSignedOut": {
+      "text": "Showing Copilot CLI's cached usage. Sign in with `gh auth login` to refresh."
+    },
+    "auto.lib.rateLimits.errors.copilotCachedGhMissing": {
+      "text": "Showing Copilot CLI's cached usage. Install GitHub CLI and sign in to refresh."
+    },
+    "auto.lib.rateLimits.errors.copilotCachedGhMismatch": {
+      "text": "Showing Copilot CLI's cached usage for @{{copilotLogin}}. GitHub CLI is signed in as @{{ghLogin}}."
+    },
+    "auto.lib.rateLimits.errors.copilotCachedRefreshFailed": {
+      "text": "GitHub CLI could not refresh Copilot CLI's cached usage."
+    },
+    "auto.lib.rateLimits.errors.copilotCachedWslGhSetup": {
+      "text": "Showing Copilot CLI's cached usage from WSL ({{distro}}). Sign in the Windows GitHub CLI as @{{login}} to refresh."
     },
     "auto.lib.rateLimits.errors.grokRefreshCancelled": {
       "text": "Grok usage refresh was cancelled."
@@ -14783,6 +14849,15 @@
     "auto.components.notification.sound.options.017abebfa6": {
       "text": "System Default"
     },
+    "auto.components.worktree.creation.WorktreeCreationPanel.openInTerminal": {
+      "text": "Opening {{agent}} in Terminal"
+    },
+    "auto.components.worktree.creation.WorktreeCreationPanel.queueInChat": {
+      "text": "Queue messages while you wait."
+    },
+    "auto.components.worktree.creation.WorktreeCreationPanel.switchToChat": {
+      "text": "Switch to Chat"
+    },
     "auto.components.worktree.creation.WorktreeCreationPanel.dabd226118": {
       "text": "Dismiss"
     },
@@ -17482,6 +17557,9 @@
     },
     "auto.components.status.bar.tooltip.remoteOwnerManagedByDesktop": {
       "text": "Accounts for {{server}} are managed by its host desktop."
+    },
+    "auto.components.status.bar.tooltip.copilot.cached.label": {
+      "text": "Cached usage"
     },
     "auto.components.status.bar.tooltip.mistralVibe.refresh.label": {
       "text": "Run Vibe to refresh"
@@ -23322,13 +23400,13 @@
       "text": "Optional workspace ID override if the automatic lookup fails."
     },
     "auto.components.settings.AccountsPane.d5267cce63": {
-      "text": "). The auth cookie still covers workspace discovery; auth alone is not enough for usage. OpenCode Go auth is web-based and shared across Windows and WSL terminals."
+      "text": "). The older auth cookie alone is not enough. OpenCode Go auth is web-based and shared across Windows and WSL terminals."
     },
     "auto.components.settings.AccountsPane.62ab430f94": {
       "text": "Paste the full Cookie header from your browser's DevTools → Network → any opencode.ai request, including __Host-console_session (e.g."
     },
     "auto.components.settings.AccountsPane.37b4b4a3f7": {
-      "text": "auth=…; __Host-console_session=…"
+      "text": "__Host-console_session=…"
     },
     "auto.components.settings.AccountsPane.67e3c33670": {
       "text": "OpenCode Go session cookie"
@@ -24669,10 +24747,10 @@
       "text": "Floating animated pet in the bottom-right corner."
     },
     "auto.components.settings.ExperimentalPane.nativeChat.resumeTitle": {
-      "text": "Resume running chats on restart"
+      "text": "Resume running agents on restart"
     },
     "auto.components.settings.ExperimentalPane.nativeChat.resumeCopy": {
-      "text": "Resume chats that were working when Orca quit or updated."
+      "text": "Continue interrupted chats when Orca restarts. After this computer reboots, also reopen supported terminal agents and ask those that were working to continue."
     },
     "auto.components.settings.ExperimentalPane.nativeChat.resumeToggleLabel": {
       "text": "Toggle automatic resume after a restart"
@@ -25569,7 +25647,7 @@
       "text": "Terminal size after leaving mobile"
     },
     "auto.components.settings.MobilePane.3939fd062c": {
-      "text": "Revoking a device disconnects it immediately."
+      "text": "Removing a phone disconnects it immediately."
     },
     "auto.components.settings.MobilePane.254a6d09e4": {
       "text": "Paired"
@@ -25579,12 +25657,6 @@
     },
     "auto.components.settings.MobilePane.310924ad2c": {
       "text": "Scan this code with the Orca mobile app. Each code creates a unique device token."
-    },
-    "auto.components.settings.MobilePane.870e1b5ca5": {
-      "text": "Failed to revoke device"
-    },
-    "auto.components.settings.MobilePane.2e3dd0bc29": {
-      "text": "Device revoked"
     },
     "auto.components.settings.MobilePane.711231348f": {
       "text": "Failed to copy pairing code"
@@ -25611,10 +25683,10 @@
       "text": "QR Code for mobile pairing"
     },
     "auto.components.settings.MobilePane.1b1b70279a": {
-      "text": "No devices paired yet."
+      "text": "No phones paired yet."
     },
     "auto.components.settings.MobilePane.1592afcc7a": {
-      "text": "No devices paired yet. Scan the QR code with the Orca mobile app."
+      "text": "No phones paired yet. Scan the QR code with the Orca mobile app."
     },
     "auto.components.settings.MobilePane.pairingQrError": {
       "text": "This pairing code couldn’t be rendered as a QR code. Copy it into Orca Mobile instead."
@@ -25641,7 +25713,7 @@
       "text": "Uses an older pairing method. Update the Orca app on this phone."
     },
     "auto.components.settings.MobilePane.5f539ff331": {
-      "text": "Paired devices"
+      "text": "Paired phones"
     },
     "auto.components.settings.MobileSettingsPane.b5a2ed83ff": {
       "text": "App Store"
@@ -25669,6 +25741,12 @@
     },
     "auto.components.settings.MobileSettingsPane.49089c92b3": {
       "text": "Show Orca Mobile button"
+    },
+    "auto.components.settings.MobileSettingsPane.signInOutro": {
+      "text": ", then sign in or pair below."
+    },
+    "auto.components.settings.MobileSettingsPane.accountAccessNote": {
+      "text": "Phones signed in to your account can open this computer."
     },
     "auto.components.settings.NotificationsPane.2772d2f257": {
       "text": "Skip notifications when the triggering worktree is already visible."
@@ -33729,7 +33807,7 @@
       "text": "Azure DevOps credentials are configured but could not authenticate. Check the token, API base URL, and repository permissions, then restart Orca if environment variables changed."
     },
     "auto.components.settings.token.source.control.integration.cards.7bd345e3f6": {
-      "text": "only when Orca cannot derive the API base URL from the git remote."
+      "text": "for self-hosted Azure DevOps Server or when Orca cannot derive the API base URL from the git remote."
     },
     "auto.components.settings.token.source.control.integration.cards.186a6689df": {
       "text": "ORCA_AZURE_DEVOPS_API_BASE_URL"
@@ -42702,10 +42780,10 @@
       "text": "Pair another device"
     },
     "auto.components.mobile.MobileHero.f9cbf4bb53": {
-      "text": "Revoke device"
+      "text": "Remove phone"
     },
     "auto.components.mobile.MobileHero.34f878d04f": {
-      "text": "Revoke {{value0}}"
+      "text": "Remove {{value0}}"
     },
     "auto.components.mobile.MobileHero.94829abdb1": {
       "text": "Paired"
@@ -42802,12 +42880,6 @@
     },
     "auto.components.mobile.MobilePage.4c8bd11c1a": {
       "text": "Failed to generate pairing code"
-    },
-    "auto.components.mobile.MobilePage.4e1eb5d55c": {
-      "text": "Failed to revoke device"
-    },
-    "auto.components.mobile.MobilePage.255372e6e8": {
-      "text": "Device revoked"
     },
     "auto.components.mobile.MobilePage.diagnosticsCopyFailed": {
       "text": "Failed to copy diagnostics"
@@ -43109,9 +43181,6 @@
     "auto.components.mobile.DesktopPairingNotificationToast.revokedOfferBody": {
       "text": "This pairing link can no longer be used."
     },
-    "auto.components.mobile.DesktopPairingNotificationToast.revokedDeviceBody": {
-      "text": "{{deviceName}} has been disconnected and can no longer connect."
-    },
     "auto.components.mobile.DesktopPairingNotificationToast.cliMobileTitle": {
       "text": "Mobile pairing link created"
     },
@@ -43119,28 +43188,13 @@
       "text": "Remote access link created"
     },
     "auto.components.mobile.DesktopPairingNotificationToast.pairedMobileTitle": {
-      "text": "Phone paired"
+      "text": "Phone connected"
     },
     "auto.components.mobile.DesktopPairingNotificationToast.pairedRuntimeTitle": {
       "text": "Remote client paired"
     },
-    "auto.components.mobile.DesktopPairingNotificationToast.cliBadge": {
-      "text": "CLI"
-    },
-    "auto.components.mobile.DesktopPairingNotificationToast.localBadge": {
-      "text": "This computer"
-    },
-    "auto.components.mobile.DesktopPairingNotificationToast.relayBadge": {
-      "text": "Relay"
-    },
     "auto.components.mobile.DesktopPairingNotificationToast.cliBody": {
       "text": "Created from the command line on this computer. Revoke it if you did not run <code>orca pair</code>."
-    },
-    "auto.components.mobile.DesktopPairingNotificationToast.pairedLoopbackBody": {
-      "text": "{{deviceName}} connected from this computer. Revoke access if you did not expect this."
-    },
-    "auto.components.mobile.DesktopPairingNotificationToast.pairedPublicBody": {
-      "text": "{{deviceName}} connected from an external network. Revoke access if you did not expect this."
     },
     "auto.components.mobile.DesktopPairingNotificationToast.pairedRelayBody": {
       "text": "{{deviceName}} connected via Orca Relay."
@@ -43160,20 +43214,50 @@
     "auto.components.mobile.DesktopPairingNotificationToast.revoke": {
       "text": "Revoke"
     },
-    "auto.components.mobile.DesktopPairingNotificationToast.publicBadge": {
-      "text": "External network"
-    },
     "auto.components.mobile.DesktopPairingNotificationToast.defaultDeviceName": {
       "text": "A device"
-    },
-    "auto.components.mobile.DesktopPairingNotificationToast.tailnetBadge": {
-      "text": "Tailnet"
     },
     "auto.components.mobile.DesktopPairingNotificationToast.pairedTailnetBody": {
       "text": "{{deviceName}} connected over Tailnet."
     },
     "auto.components.mobile.DesktopPairingNotificationToast.okay": {
       "text": "Okay"
+    },
+    "auto.components.mobile.DesktopPairingNotificationToast.accountPhoneBody": {
+      "text": "{{deviceName}} connected using your Orca account."
+    },
+    "auto.components.mobile.DesktopPairingNotificationToast.cliManageBody": {
+      "text": "Created from the command line on this computer. If you did not run <code>orca pair</code>, choose Manage."
+    },
+    "auto.components.mobile.DesktopPairingNotificationToast.loopbackManageBody": {
+      "text": "{{deviceName}} connected from this computer. If you did not expect this, choose Manage."
+    },
+    "auto.components.mobile.DesktopPairingNotificationToast.publicManageBody": {
+      "text": "{{deviceName}} connected from an external network. If you did not expect this, choose Manage."
+    },
+    "auto.components.mobile.phoneRemoval.title": {
+      "text": "Remove {{deviceName}}?"
+    },
+    "auto.components.mobile.phoneRemoval.description": {
+      "text": "It will be signed out of Orca and can’t open your computers anymore."
+    },
+    "auto.components.mobile.phoneRemoval.remove": {
+      "text": "Remove"
+    },
+    "auto.components.mobile.phoneRemoval.removedHere": {
+      "text": "Removed from this computer"
+    },
+    "auto.components.mobile.phoneRemoval.stillSignedIn": {
+      "text": "Orca couldn’t sign the phone out yet, so it can still open your other computers. Orca will keep trying."
+    },
+    "auto.components.mobile.phoneRemoval.pairedDescription": {
+      "text": "It can’t connect until you pair it again."
+    },
+    "auto.components.mobile.phoneRemoval.removed": {
+      "text": "Phone removed"
+    },
+    "auto.components.mobile.phoneRemoval.notRemoved": {
+      "text": "Couldn’t remove the phone"
     },
     "auto.components.gitlab.gitlab.rate.limit.display.ebc0e8ecf1": {
       "text": "Loading GitLab API budget..."
@@ -47636,15 +47720,6 @@
     "auto.components.automations.AutomationsPage.a1bdb57008": {
       "text": "Automation run queued."
     },
-    "auto.components.automations.AutomationsPage.8a3226f172": {
-      "text": "Open Settings"
-    },
-    "auto.components.automations.AutomationsPage.d2a01b0b6f": {
-      "text": "You can change this in Settings."
-    },
-    "auto.components.automations.AutomationsPage.690b94da54": {
-      "text": "We'll skip this confirmation next time."
-    },
     "auto.components.automations.AutomationsPage.b11170a008": {
       "text": "Failed to save automation."
     },
@@ -52076,6 +52151,9 @@
     "components.native-chat.notices.antigravityOutdated": {
       "text": "Your Antigravity CLI is older than 1.5.15. A background subagent can be stopped when this chat goes idle, and a finished background command may not show until your next message. Run \"agy update\", then start a new chat."
     },
+    "components.native-chat.notices.dshSandboxKept": {
+      "text": "This chat was saved with the DeepSeek Harness sandbox on, so commands and file changes start in the sandbox. With Full access, Orca automatically approves requests to run outside it. To work without the sandbox, start a new chat."
+    },
     "components.native-chat.notices.antigravityUpdated": {
       "text": "Antigravity CLI updated. Start a new chat to use the new version."
     },
@@ -53887,6 +53965,42 @@
     },
     "components.native-chat.goal.last-check": {
       "text": "Last goal check"
+    },
+    "components.native-chat.piGoal.label": {
+      "text": "Goal"
+    },
+    "components.native-chat.piGoal.statusLabel": {
+      "text": "Status"
+    },
+    "components.native-chat.piGoal.objectiveLabel": {
+      "text": "Goal"
+    },
+    "components.native-chat.piGoal.usageLabel": {
+      "text": "Usage"
+    },
+    "components.native-chat.piGoal.tokenUsage": {
+      "text": "{{used}} / {{budget}} tokens"
+    },
+    "components.native-chat.piGoal.status.active": {
+      "text": "active"
+    },
+    "components.native-chat.piGoal.status.continuation": {
+      "text": "continuing"
+    },
+    "components.native-chat.piGoal.status.paused": {
+      "text": "paused"
+    },
+    "components.native-chat.piGoal.status.resumed": {
+      "text": "resumed"
+    },
+    "components.native-chat.piGoal.status.cleared": {
+      "text": "cleared"
+    },
+    "components.native-chat.piGoal.status.budgetLimited": {
+      "text": "budget reached"
+    },
+    "components.native-chat.piGoal.status.complete": {
+      "text": "achieved"
     },
     "components.native-chat.fileLinks.notFound": {
       "text": "File not found: {{value0}}"
@@ -57701,6 +57815,24 @@
     "components.terminalPane.paste.clipboardUnpastable": {
       "text": "Couldn't paste the copied file. Try dragging it into the terminal."
     },
+    "components.terminalPane.draftRestored": {
+      "text": "Unsent draft restored in chat"
+    },
+    "components.terminalPane.draftChanged": {
+      "text": "The pane or draft changed. Reopen the menu to try again."
+    },
+    "components.terminalPane.restoreDraft": {
+      "text": "Restore Previous Chat Draft"
+    },
+    "components.terminalPane.draftCopied": {
+      "text": "Copied draft text and any file references"
+    },
+    "components.terminalPane.draftCopyFailed": {
+      "text": "Couldn't copy the draft"
+    },
+    "components.terminalPane.copyPreviousDraft": {
+      "text": "Copy Previous Chat Draft"
+    },
     "components.settings.TerminalRendering.boldBrightTitle": {
       "text": "Bold text in bright colors"
     },
@@ -60911,6 +61043,12 @@
     "sourceControl.createReviewFailure.baseAndTitleRequired": {
       "text": "base branch and title are required."
     },
+    "sourceControl.createReviewFailure.authRequiredAzureDevOps": {
+      "text": "Azure DevOps is not authenticated. Next step: set ORCA_AZURE_DEVOPS_TOKEN in this environment (and ORCA_AZURE_DEVOPS_API_BASE_URL for self-hosted servers)."
+    },
+    "sourceControl.createReviewFailure.signInHintAzureDevOps": {
+      "text": "Set ORCA_AZURE_DEVOPS_TOKEN (and ORCA_AZURE_DEVOPS_API_BASE_URL for self-hosted servers)"
+    },
     "sourceControl.variables.basePrompt": {
       "text": "Orca’s built-in prompt for this action, including the context Orca knows how to gather safely."
     },
@@ -62143,6 +62281,18 @@
     },
     "terminal.paneMove.failed": {
       "text": "Couldn't move the pane to a new tab."
+    },
+    "terminal.paneMove.pending": {
+      "text": "Moving pane… Input is paused."
+    },
+    "terminal.paneMove.toTabFailed": {
+      "text": "Couldn't move the pane into this tab."
+    },
+    "terminal.paneMove.unconfirmed": {
+      "text": "Orca couldn't confirm the pane move. Check your tabs before trying again."
+    },
+    "terminal.paneMove.draftsUnavailable": {
+      "text": "This pane can only move once Orca has loaded saved chat drafts."
     },
     "terminal.claudeOldTerminalBanner.title": {
       "text": "This terminal was opened before Orca's Claude account update, so claude here uses System default's login."
@@ -69251,12 +69401,6 @@
     "bots.workspaces.showFewer": {
       "text": "Show fewer"
     },
-    "bots.workspaces.moreAgents_one": {
-      "text": "{{count}} more agent"
-    },
-    "bots.workspaces.moreAgents_other": {
-      "text": "{{count}} more agents"
-    },
     "bots.workspaces.hideBotWorkspaces": {
       "text": "Hide bot workspaces"
     },
@@ -69271,9 +69415,6 @@
     },
     "bots.workspaces.moveToProject": {
       "text": "Move to Project"
-    },
-    "bots.workspaces.moreAgents": {
-      "text": "{{count}} more agents"
     },
     "bots.workspaces.heading": {
       "text": "Workspaces · {{total}}"
@@ -69382,6 +69523,9 @@
     },
     "bots.chat.mentionPaused": {
       "text": "Paused"
+    },
+    "bots.chat.mentionUnreachable": {
+      "text": "Unreachable"
     },
     "bots.chat.mentionPlaceholder": {
       "text": "Ask anything, @ or /"
@@ -69494,6 +69638,18 @@
     "bots.avatar.generate.cancelRunning": {
       "text": "Cancel generating"
     },
+    "bots.avatar.generate.tryAgain": {
+      "text": "Try again"
+    },
+    "bots.avatar.generate.discard": {
+      "text": "Discard"
+    },
+    "bots.avatar.generate.unsaved": {
+      "text": "New picture, not saved yet: {{description}}"
+    },
+    "bots.avatar.generate.readyFor": {
+      "text": "New picture ready for {{name}}"
+    },
     "bots.avatar.generate.signedOut": {
       "text": "{{agent}} isn't signed in. Sign in to it, then try again."
     },
@@ -69529,6 +69685,9 @@
     },
     "bots.avatar.generate.signInForPicture": {
       "text": "Sign in to generate a picture"
+    },
+    "bots.avatar.generate.checking": {
+      "text": "Checking…"
     },
     "bots.linear.connection.unlinked": {
       "text": "Finish setup to link your Linear account in {{workspace}}."
@@ -70412,17 +70571,8 @@
     "bots.upNext.startFailed": {
       "text": "That suggestion is no longer listed."
     },
-    "bots.upNext.newSuggestions_one": {
-      "text": "{{count}} new suggestion · click to see"
-    },
-    "bots.upNext.newSuggestions_other": {
-      "text": "{{count}} new suggestions · click to see"
-    },
     "bots.upNext.newCount": {
       "text": "{{count}} new"
-    },
-    "bots.upNext.newSuggestions": {
-      "text": "{{count}} new suggestions · click to see"
     },
     "bots.upNext.lookingShort": {
       "text": "Looking around"
@@ -73829,14 +73979,8 @@
     "bots.page.serverDownTitle": {
       "text": "Can’t reach {{host}}"
     },
-    "bots.page.serverReconnectingTitle": {
-      "text": "Reconnecting to {{host}}"
-    },
     "bots.page.serverDownBody": {
       "text": "Check that Orca is running on {{host}}, then reconnect."
-    },
-    "bots.page.serverReconnectingBody": {
-      "text": "The connection to the server dropped. Orca is retrying automatically."
     },
     "bots.page.serverReconnect": {
       "text": "Reconnect"
@@ -75071,6 +75215,21 @@
     "bots.items.search.noMatches": {
       "text": "No items match “{{query}}”."
     },
+    "bots.items.commentWait.working": {
+      "text": "Working on this…"
+    },
+    "bots.items.commentWait.busy": {
+      "text": "Finishing something else…"
+    },
+    "bots.items.commentWait.compacting": {
+      "text": "Compacting the chat…"
+    },
+    "bots.items.commentWait.starting": {
+      "text": "Starting up…"
+    },
+    "bots.items.commentWait.attention": {
+      "text": "Waiting for you in the chat"
+    },
     "bots.search.open": {
       "text": "Search bots"
     },
@@ -75438,10 +75597,13 @@
       "text": "Correct the unavailable or ambiguous bot mention before sending."
     },
     "bots.failures.groupReplierNotMember": {
-      "text": "Choose a current room member in Room replies."
+      "text": "Choose a room member under Replies: first."
     },
     "bots.failures.groupMailNeverStarted": {
       "text": "This mail never started a turn."
+    },
+    "bots.failures.groupRemoteCompact": {
+      "text": "{{name}} runs on {{host}}, so it can't be compacted from here."
     },
     "bots.failures.groupRemoteUnreachable": {
       "text": "Couldn't reach {{host}}. {{detail}}"
@@ -76081,6 +76243,12 @@
     },
     "bots.lark.whoCanAsk.groupNoteMany": {
       "text": "Everyone in {{groups}} can ask by @mentioning {{name}} in those groups. They can’t message it directly or approve actions."
+    },
+    "bots.lark.whoCanAsk.hearAppsFeishu": {
+      "text": "To hear {{names}}, turn on “Receive mentions from other bots and users” in <permissions>Feishu permissions</permissions>"
+    },
+    "bots.lark.whoCanAsk.hearAppsLark": {
+      "text": "To hear {{names}}, turn on “Receive mentions from other bots and users” in <permissions>Lark permissions</permissions>"
     },
     "bots.lark.connection.diagnosticsCopied": {
       "text": "Diagnostics copied to clipboard"
@@ -77093,11 +77261,29 @@
     "agentCliUpdate.policy": {
       "text": "Your team manages updates"
     },
-    "agentCliUpdate.invite": {
-      "text": "Auto-update agent CLIs?"
+    "agentCliUpdate.defaultOn": {
+      "text": "Get the latest models sooner"
     },
-    "agentCliUpdate.keep": {
-      "text": "Keep reminders"
+    "agentCliUpdate.defaultOnBody": {
+      "text": "Orca installs agent updates where it can, or reminds you."
+    },
+    "agentCliUpdate.gotIt": {
+      "text": "Got it"
+    },
+    "agentCliUpdate.turnOff": {
+      "text": "Turn off auto-update"
+    },
+    "agentCliUpdate.turnedOff": {
+      "text": "Auto-update is off"
+    },
+    "agentCliUpdate.turnedOffBody": {
+      "text": "You’ll still get update reminders."
+    },
+    "agentCliUpdate.latestModel": {
+      "text": "Latest model"
+    },
+    "agentCliUpdate.newBadge": {
+      "text": "New"
     },
     "agentCliUpdate.updating": {
       "text": "Updating…"
@@ -77490,7 +77676,7 @@
       "text": "App rail and Activity Center are on"
     },
     "appRail.intro.keptDescription": {
-      "text": "You can change or turn them off anytime in Settings › Experimental."
+      "text": "You can change or turn them off anytime in Settings."
     },
     "appRail.intro.openSettings": {
       "text": "Open Settings"
@@ -77499,7 +77685,7 @@
       "text": "App rail stays off"
     },
     "appRail.intro.declinedDescription": {
-      "text": "You can turn on App rail anytime in Settings › Experimental."
+      "text": "You can turn on App rail anytime in Settings › Appearance."
     },
     "chats.delete.updateHost": {
       "text": "Update {{host}} to delete chats"
@@ -78362,8 +78548,14 @@
     "threads.reopen": {
       "text": "Reopen thread"
     },
-    "threads.markDone": {
-      "text": "Mark as done"
+    "threads.moveToDone": {
+      "text": "Move to Done"
+    },
+    "threads.finished": {
+      "text": "Agent finished"
+    },
+    "threads.finishedUnread": {
+      "text": "Agent finished · Unread"
     },
     "threads.delete": {
       "text": "Delete thread"
@@ -78475,6 +78667,72 @@
     },
     "repoBaseRefPicker.startAndRetry": {
       "text": "Start and retry"
+    },
+    "agentHooks.removeFailedTitle": {
+      "text": "Couldn’t remove CLI hooks for {{agent}}"
+    },
+    "agentHooks.removeFailedTitleCount": {
+      "text": "Couldn’t remove CLI hooks for {{n}} agents"
+    },
+    "agentHooks.tryAgain": {
+      "text": "Try again"
+    },
+    "agentHooks.copyPath": {
+      "text": "Copy path"
+    },
+    "agentHooks.copyPaths": {
+      "text": "Copy paths"
+    },
+    "agentHooks.liveStatusFailedTitle": {
+      "text": "Couldn’t turn on live status for {{agent}}"
+    },
+    "agentHooks.liveStatusFailedTitleCount": {
+      "text": "Couldn’t turn on live status for {{n}} agents"
+    },
+    "agentHooks.liveStatusFailedBody": {
+      "text": "Fix the syntax error in the <file>{{agent}} settings file</file>, then try again."
+    },
+    "agentHooks.liveStatusFailedBodyMany": {
+      "text": "Fix the syntax errors in their <file>settings files</file>, then try again."
+    },
+    "agentHooks.failedPermission": {
+      "text": "Orca doesn’t have permission to change the <file>{{agent}} settings file</file>."
+    },
+    "agentHooks.failedPermissionMany": {
+      "text": "Orca doesn’t have permission to change their <file>settings files</file>."
+    },
+    "agentHooks.failedRead": {
+      "text": "Orca couldn’t read the <file>{{agent}} settings file</file>."
+    },
+    "agentHooks.failedReadMany": {
+      "text": "Orca couldn’t read their <file>settings files</file>."
+    },
+    "agentHooks.failedDiskFull": {
+      "text": "Your disk is full."
+    },
+    "agentHooks.failedNotFound": {
+      "text": "Orca couldn’t find {{agent}} on this computer."
+    },
+    "agentHooks.failedVersion": {
+      "text": "This {{agent}} version doesn’t support live status."
+    },
+    "agentHooks.failedSave": {
+      "text": "Orca couldn’t save your settings."
+    },
+    "agentHooks.noticeTitle": {
+      "text": "Live agent status is on"
+    },
+    "agentHooks.noticeBody": {
+      "text": "Orca set up CLI hooks so you can see when agents are working, waiting for your input, or done."
+    },
+    "agentHooks.noticeSettingsLink": {
+      "text": "Settings › Agents"
+    },
+    "agentHooks.turnOff": {
+      "text": "Turn off"
+    },
+    "agentHooks.gotIt": {
+      "text": "Got it"
     }
   }
 }
