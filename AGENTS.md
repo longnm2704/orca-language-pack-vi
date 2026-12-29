@@ -12,7 +12,7 @@ How to work on this repo: Vietnamese language pack (`vi-VN`) for [Orca](https://
 | `orca-plugin.json` | Manifest: `version` and `engines.orca` | `version` by hand; `engines.orca` via `make sync` |
 | `scripts/keep-english.json` | Terms that must stay in English | Add terms when needed |
 | `scripts/forbidden-terms.json` | Bad translations, mapped to the term to use instead | Add terms when needed |
-| `scripts/validate.mjs`, `scripts/sync-reference.mjs` | Tooling | Rarely |
+| `scripts/validate.mjs`, `scripts/sync-reference.mjs`, `scripts/check-listing.mjs` | Tooling | Rarely |
 | `CHANGELOG.md` | Release notes | Every release |
 | `README.md`, `README.vi.md` | English and Vietnamese READMEs with the same structure | Change both together |
 
@@ -38,7 +38,12 @@ make package         # check, then build dist/orca-language-pack-vi-<version>.zi
 
 `locales/vi-VN.json` holds more than 20k keys. Don't rewrite it by hand: write the new translations to a temporary JSON file of flat keys, then merge it in with a short Node script that sets each nested key. Keep 2-space indent and a trailing newline.
 
-A daily workflow (`.github/workflows/check-orca.yml`) syncs against Orca's latest release and opens a GitHub issue titled `Orca X.Y.Z: translations need an update` when `missing` or `changed` is not empty. It never commits or releases. Check open issues first when picking up work; close the issue once the release is published.
+A workflow that runs three times a day (`.github/workflows/check-orca.yml`) syncs against Orca's latest release and opens a GitHub issue titled `Orca X.Y.Z: translations need an update` when `missing` or `changed` is not empty. It never commits these translations. Check open issues first when picking up work; close the issue once the release is published.
+
+The same workflow runs `scripts/check-listing.mjs` on the newest tag, against Orca's latest release and `main`. When Orca changes the English, a published translation can break an orca.dev rule (too long, or an extra line break), and one bad string removes the pack from the listing. The workflow then runs the script with `--fix`: it retranslates only those strings with free OpenRouter models (`OPENROUTER_API_KEY` secret), falls back to English when no answer passes `validate.mjs`, updates their English in `reference/orca.json`, and publishes a patch release.
+
+- `Review the automatic fix in vX.Y.Z`: a patch was published. Read the strings, translate any left in English, then close the issue.
+- `Urgent: orca.dev will drop the published pack`: the fix failed or `main` has unreleased changes. Fix the listed strings and publish a patch release right away; the workflow closes the issue on its next run.
 
 ## Translation rules
 

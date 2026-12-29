@@ -6,6 +6,7 @@ name: Release
 on:
   push:
     tags: ['v*.*.*']
+  workflow_dispatch: # check-orca.yml runs this on the tag it pushed
 
 permissions:
   contents: write

@@ -71,7 +71,7 @@ make clean      # xoá dist/
 2. Dịch các key trong `reference/todo.json` vào `locales/vi-VN.json`.
 3. `make validate` phải báo 0 lỗi, sau đó làm theo mục [Phát hành](#phát-hành).
 
-Bạn không cần tự theo dõi các bản release của Orca: workflow [Check Orca release](.github/workflows/check-orca.yml) chạy mỗi ngày lúc 9:00 sáng (giờ Việt Nam), đối chiếu với tag release mới nhất và mở (hoặc cập nhật) một GitHub issue khi có chuỗi chưa dịch hoặc đã thay đổi. Workflow này chỉ báo, không commit và không release. Có thể chạy ngay từ tab *Actions* hoặc bằng `gh workflow run check-orca.yml`.
+Bạn không cần tự theo dõi các bản release của Orca: workflow [Check Orca release](.github/workflows/check-orca.yml) chạy 3 lần mỗi ngày (khoảng 9:17, 17:17 và 1:17 giờ Việt Nam), đối chiếu với tag release mới nhất và mở (hoặc cập nhật) một GitHub issue khi có chuỗi chưa dịch hoặc đã thay đổi. Workflow không tự commit bản dịch cho phiên bản Orca mới. Nó chỉ tự sửa một trường hợp: chuỗi đã phát hành vi phạm quy tắc của orca.dev và làm gói bị gỡ khỏi danh sách. Khi đó workflow dịch lại chuỗi bằng model miễn phí trên OpenRouter (hoặc tạm dùng tiếng Anh), phát hành bản vá và mở một issue để bạn đọc lại. Có thể chạy ngay từ tab *Actions* hoặc bằng `gh workflow run check-orca.yml`.
 
 ## Phát hành
 

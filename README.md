@@ -10,7 +10,7 @@ A community language pack that translates [Orca](https://github.com/stablyai/orc
 - Content only: no executable code, no permissions requested.
 - Technical names, commands, URLs and template variables stay in English.
 - Independent community project, not an official Orca translation.
-- ✨ **Auto-synced daily** — a scheduled workflow checks Orca's latest release every day and opens an issue when new strings appear, so translations stay current with minimal lag.
+- ✨ **Auto-synced daily** — a scheduled workflow checks Orca's latest release three times a day and opens an issue when new strings appear, so translations stay current with minimal lag.
 
 > ⭐ If you find this plugin useful and it saves you time, please consider giving the repository a ⭐ on GitHub! Your support motivates me to keep maintaining and improving the plugin.
 
@@ -71,7 +71,7 @@ Key coverage, interpolation and template variables, inline code, URLs, markup ta
 2. Translate the keys listed in `reference/todo.json` into `locales/vi-VN.json`.
 3. `make validate` must report 0 errors, then follow [Releasing](#releasing).
 
-You do not need to watch Orca's releases: the [Check Orca release](.github/workflows/check-orca.yml) workflow runs daily, syncs against the latest release tag and opens (or updates) a GitHub issue when strings are untranslated or changed. It only reports; it never commits or releases. Run it on demand from the *Actions* tab or with `gh workflow run check-orca.yml`.
+You do not need to watch Orca's releases: the [Check Orca release](.github/workflows/check-orca.yml) workflow runs three times a day, syncs against the latest release tag and opens (or updates) a GitHub issue when strings are untranslated or changed. It never commits translations for a new Orca version. The one thing it fixes on its own is a published string that breaks an orca.dev rule and would remove the pack from the listing: it retranslates that string with a free OpenRouter model (or falls back to English), publishes a patch release and opens an issue to review the change. Run it on demand from the *Actions* tab or with `gh workflow run check-orca.yml`.
 
 ## Releasing
 

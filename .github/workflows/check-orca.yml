@@ -1,15 +1,19 @@
-# Daily: sync against Orca's latest release and open an issue when strings need translating.
-# Nothing is committed or released here; see README "Updating to a new Orca version".
+# Three times a day: sync against Orca's latest release and open an issue when strings need translating.
+# Translations are never committed here; see README "Updating to a new Orca version".
+# The one exception: when the published pack breaks an orca.dev rule, which would remove it from the
+# listing, fix only those strings, publish a patch release and open an issue to review them.
 name: Check Orca release
 
 on:
   schedule:
-    - cron: '0 2 * * *' # 09:00 Asia/Ho_Chi_Minh (UTC+7)
+    # 09:17, 17:17 and 01:17 Asia/Ho_Chi_Minh (UTC+7); off the hour because GitHub delays busy slots
+    - cron: '17 2,10,18 * * *'
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write # push the automatic patch release
   issues: write
+  actions: write # start release.yml
 
 jobs:
   check:
@@ -57,3 +61,67 @@ jobs:
             --data-urlencode "chat_id=$TELEGRAM_CHAT_ID" \
             --data-urlencode "text=Orca ${tag#v}: $missing missing, $changed changed strings to translate
           $url" > /dev/null
+      - name: Check that orca.dev still accepts the published pack
+        run: |
+          git checkout -q -- . # drop the sync above
+          git fetch -q --depth 1 origin 'refs/tags/v*:refs/tags/v*'
+          pack=$(git tag --list 'v*.*.*' --sort=-v:refname | head -n 1)
+          git show "$pack:locales/vi-VN.json" > published.json
+          node scripts/check-listing.mjs published.json "$tag" main > problems.md
+          echo "pack=$pack" >> "$GITHUB_ENV"
+          echo "problems=$(wc -l < problems.md | tr -d ' ')" >> "$GITHUB_ENV"
+          cat problems.md
+      - name: Fix the strings and publish a patch release
+        id: fix
+        if: env.problems != '0' && github.ref == 'refs/heads/main'
+        continue-on-error: true # the next step reports the problem either way
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: |
+          # Never publish work on main that has not been released by hand yet.
+          git diff --quiet "$pack" HEAD -- locales reference orca-plugin.json assets || { echo "main has unreleased changes"; exit 1; }
+          node scripts/check-listing.mjs --fix "$tag" main > fixed.md
+          version=$(node -p "require('./orca-plugin.json').version")
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -q -m "fix(locale): update strings that orca.dev rejects" -- locales/vi-VN.json reference/orca.json
+          git commit -q -m "chore(release): bump version to $version" -- orca-plugin.json CHANGELOG.md
+          git tag -a "v$version" -m "v$version"
+          git push -q --atomic origin HEAD:main "v$version"
+          echo "fixed=v$version" >> "$GITHUB_ENV"
+          # A tag pushed with GITHUB_TOKEN does not trigger release.yml, so start it here.
+          gh workflow run release.yml --ref "v$version" || printf '\nThe GitHub release was not created: run `release.yml` on the tag `%s`.\n' "v$version" >> fixed.md
+      - name: Report the listing problem
+        run: |
+          title="Urgent: orca.dev will drop the published pack"
+          n=$(gh issue list --state open --search "\"$title\" in:title" --json number -q '.[0].number')
+          if [ "$problems" = 0 ]; then
+            echo "$pack passes against Orca $tag and main"
+            if [ -n "$n" ]; then gh issue close "$n" --comment "$pack passes."; fi
+            exit 0
+          fi
+          if [ -n "$fixed" ]; then
+            title="Review the automatic fix in $fixed"
+            intro="Orca changed its English, so **$pack** broke orca.dev's rules. **$fixed** was published automatically with the changes below. Nobody has read them yet: correct any bad translation, then close this issue."
+            list=fixed.md
+          else
+            intro="**$pack** breaks orca.dev's rules because Orca changed its English. One bad string removes the whole pack from the listing. The automatic fix failed, see the run. Fix these strings in \`locales/vi-VN.json\` and publish a patch release; a full sync is not needed."
+            list=problems.md
+          fi
+          { echo "$intro"; echo; head -n 200 "$list"; echo; echo "Found by [this run]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)."; } > listing.md
+          if [ -n "$n" ]; then
+            gh issue edit "$n" --title "$title" --body-file listing.md
+            [ -n "$fixed" ] || exit 0
+            url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/issues/$n"
+          else
+            url=$(gh issue create --title "$title" --body-file listing.md --assignee "$GITHUB_REPOSITORY_OWNER")
+          fi
+          echo "listing_url=$url" >> "$GITHUB_ENV"
+          echo "listing_title=$title" >> "$GITHUB_ENV"
+      - name: Notify on Telegram about the listing
+        if: env.listing_url != '' && env.TELEGRAM_BOT_TOKEN != ''
+        run: |
+          curl -fsS "https://api.telegram.org/bot$TELEGRAM_BOT_TOKEN/sendMessage" \
+            --data-urlencode "chat_id=$TELEGRAM_CHAT_ID" \
+            --data-urlencode "text=$listing_title ($problems strings)
+          $listing_url" > /dev/null
