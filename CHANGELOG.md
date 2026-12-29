@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.13.0 — 2026-12-29
+
+- Update translation baseline and minimum supported Orca version to 1.4.326.
+- Add 995 new translations for Orca 1.4.322–1.4.326 features: start page, unified sidebar and threads, pull request reviews, emulator controls and file drop, WSL hosts and project moves, native chat workflow runs and prompt suggestions, Telegram and Feishu / Lark automations, settings file, and shallow clone maintenance.
+- Update 71 changed translations (terminal splits renamed to panes, signed-out account notices, supported `orca.yaml` keys, managed server updates, offline WSL projects, Gitea setup).
+- Remove 227 translations for keys Orca deleted.
+
 ## 1.12.0 — 2026-12-24
 
 - Update translation baseline and minimum supported Orca version to 1.4.321.
