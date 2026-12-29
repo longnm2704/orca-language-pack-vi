@@ -15,3 +15,6 @@ reference/todo.json
 
 # Build output
 dist/
+
+# Environment variables
+.env
