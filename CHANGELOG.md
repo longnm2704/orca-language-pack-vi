@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.14.0 — 2026-12-31
+
+- Update translation baseline and minimum supported Orca version to 1.4.328.
+- Add 412 new translations for Orca 1.4.327–1.4.328 features: Microsoft Teams bots and automations, chat app plugins for bots, optional bot worker agents, custom ACP and CLI agents, host updates from the start page, thread snooze, moving tabs between workspaces, stopping agents with Esc, MCP tool apps, and WSL move limits.
+- Update 20 changed translations (chat restart notices, Antigravity conversations, voice input, sidebar sections, outdated server message).
+- Remove 204 translations for keys Orca deleted.
+
 ## 1.13.0 — 2026-12-29
 
 - Update translation baseline and minimum supported Orca version to 1.4.326.
