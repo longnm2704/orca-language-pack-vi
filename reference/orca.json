@@ -1,6 +1,6 @@
 {
-  "version": "1.4.326",
-  "source": "stablyai/orca@v1.4.326 src/renderer/src/i18n/locales/en.json",
+  "version": "1.4.328",
+  "source": "stablyai/orca@v1.4.328 src/renderer/src/i18n/locales/en.json",
   "entries": {
     "queueBatch.changed": {
       "text": "The queue changed. Check the latest messages and try again."
@@ -378,7 +378,7 @@
       "text": "Bots aren’t shown in the sidebar, so this bot isn’t listed"
     },
     "sidebar.revealCurrent.projectsHidden": {
-      "text": "Show Projects to reveal this workspace"
+      "text": "Show {{section}} to reveal this workspace"
     },
     "sidebar.revealCurrent.botHidden": {
       "text": "This bot is paused and hidden by Bot options"
@@ -1157,6 +1157,48 @@
     "sidebar.unified.closedThreads": {
       "text": "Closed threads"
     },
+    "sidebar.unified.intro.title": {
+      "text": "Start anywhere, follow in Threads"
+    },
+    "sidebar.unified.intro.body": {
+      "text": "Type a task and pick where it runs. The new Threads view lists your chats from every workspace."
+    },
+    "sidebar.unified.intro.task": {
+      "text": "Fix the checkout bug"
+    },
+    "sidebar.unified.intro.workspace": {
+      "text": "checkout-fix"
+    },
+    "sidebar.unified.intro.otherTask": {
+      "text": "Show the cart count"
+    },
+    "sidebar.unified.intro.otherWorkspace": {
+      "text": "cart-badge"
+    },
+    "sidebar.unified.intro.threadsTitle": {
+      "text": "New: Threads view"
+    },
+    "sidebar.unified.intro.threadsBody": {
+      "text": "All your chats in one list."
+    },
+    "sidebar.unified.intro.seeThreads": {
+      "text": "Show threads"
+    },
+    "sidebar.unified.intro.backTitle": {
+      "text": "Switch back anytime"
+    },
+    "sidebar.unified.intro.settingPath": {
+      "text": "Settings › Experimental › Unified sidebar"
+    },
+    "sidebar.unified.intro.close": {
+      "text": "Close"
+    },
+    "sidebar.unified.intro.failed": {
+      "text": "Could not save the new sidebar. Try again."
+    },
+    "sidebar.unified.intro.laterTitle": {
+      "text": "Try Threads view anytime"
+    },
     "app.saving.delayedTitle": {
       "text": "Profile storage is taking longer than usual"
     },
@@ -1445,6 +1487,18 @@
     "browser.request.pairedServerWorkspace": {
       "text": "This workspace runs on a paired server. Use that server's browser tabs."
     },
+    "browser.request.pairedServerWorkspaceCreate": {
+      "text": "This workspace runs on a paired server. Use that server's browser tabs, or pass --on-this-device to open the page on this computer's network."
+    },
+    "browser.request.wslHostNotRunning": {
+      "text": "This workspace's WSL host is not running. Open the workspace in Orca to start it."
+    },
+    "browser.request.notOnThisDevice": {
+      "text": "This workspace cannot open a tab on this device. Leave out --on-this-device to use its own browser setting."
+    },
+    "browser.request.noWorkspaceForWslFolder": {
+      "text": "Orca lists no workspace that contains {{folder}}. Pass --worktree to name one."
+    },
     "browser.request.floatingWorkspaceDisabled": {
       "text": "Floating Workspace is disabled on this desktop."
     },
@@ -1690,9 +1744,6 @@
     },
     "browser.cookieImport.errors.noRefreshSource": {
       "text": "There is no browser import to refresh for this profile."
-    },
-    "browser.cookieImport.errors.blockedByTeamPolicy": {
-      "text": "Cookie import is turned off by your team."
     },
     "browser.cookieImport.notice.failed": {
       "text": "Cookie import failed: {{reason}}"
@@ -2126,86 +2177,8 @@
     "browser.import.menuItem": {
       "text": "Import browser data…"
     },
-    "browser.import.fileImported_one": {
-      "text": "Imported {{count}} cookie from file."
-    },
-    "browser.import.fileImported_other": {
-      "text": "Imported {{count}} cookies from file."
-    },
-    "browser.import.category.passwords": {
-      "text": "Saved passwords"
-    },
-    "browser.import.category.cookies": {
-      "text": "Cookies"
-    },
-    "browser.import.category.history": {
-      "text": "Browsing history"
-    },
-    "browser.import.category.extensions": {
-      "text": "Extensions"
-    },
-    "browser.import.completeTitle": {
-      "text": "Import complete"
-    },
-    "browser.import.retry": {
-      "text": "Retry"
-    },
-    "browser.import.done": {
-      "text": "Done"
-    },
-    "browser.import.title": {
-      "text": "Import from your browser"
-    },
-    "browser.import.subtitle": {
-      "text": "Choose data to bring over to the built-in browser"
-    },
     "browser.import.fromLabel": {
       "text": "From"
-    },
-    "browser.import.noBrowsers": {
-      "text": "No supported browsers found on this device."
-    },
-    "browser.import.detectingBrowsers": {
-      "text": "Looking for installed browsers…"
-    },
-    "browser.import.chromiumOnly": {
-      "text": "Chromium browsers only"
-    },
-    "browser.import.fromFile": {
-      "text": "Cookie file…"
-    },
-    "browser.import.cancel": {
-      "text": "Cancel"
-    },
-    "browser.import.importing": {
-      "text": "Importing…"
-    },
-    "browser.import.submit": {
-      "text": "Import"
-    },
-    "browser.import.result.passwordsCount_one": {
-      "text": "{{count}} password added"
-    },
-    "browser.import.result.passwordsCount_other": {
-      "text": "{{count}} passwords added"
-    },
-    "browser.import.result.cookiesCount_one": {
-      "text": "{{count}} cookie imported"
-    },
-    "browser.import.result.cookiesCount_other": {
-      "text": "{{count}} cookies imported"
-    },
-    "browser.import.result.historyCount_one": {
-      "text": "{{count}} page imported"
-    },
-    "browser.import.result.historyCount_other": {
-      "text": "{{count}} pages imported"
-    },
-    "browser.import.result.extensionsCount": {
-      "text": "{{count}} installed"
-    },
-    "browser.import.result.extensionsAlready": {
-      "text": "{{count}} already installed"
     },
     "browser.import.cookieWarning.undecryptable": {
       "text": "{{count}} cookies couldn't be decrypted. Try closing the browser or importing a cookie file."
@@ -2236,27 +2209,6 @@
     },
     "browser.import.actionShort": {
       "text": "Import"
-    },
-    "browser.import.completeSubtitle": {
-      "text": "Summary for {{browser}}"
-    },
-    "browser.import.completeSubtitleGeneric": {
-      "text": "Review the import results below"
-    },
-    "browser.import.localProfilesOnly": {
-      "text": "Local profiles only"
-    },
-    "browser.import.cookiesHost": {
-      "text": "Imports into {{host}}"
-    },
-    "browser.import.status.success": {
-      "text": "Imported"
-    },
-    "browser.import.status.warning": {
-      "text": "Imported with warnings"
-    },
-    "browser.import.status.error": {
-      "text": "Failed"
     },
     "browser.import.canceled": {
       "text": "Import was canceled."
@@ -2324,6 +2276,9 @@
     "browser.import.extensions.turnedOff": {
       "text": "Browser extensions are turned off in Settings."
     },
+    "browser.import.extensions.alreadyDisabled": {
+      "text": "Already installed. Enable it in Extensions."
+    },
     "browser.import.historyNotFound": {
       "text": "No browsing history found in {{browser}}."
     },
@@ -2356,9 +2311,6 @@
     },
     "browser.import.sites.label": {
       "text": "Sites"
-    },
-    "browser.import.sites.all": {
-      "text": "All sites"
     },
     "browser.import.sites.chosen": {
       "text": "Choose…"
@@ -2399,8 +2351,8 @@
     "browser.import.sites.cookieCount_other": {
       "text": "{{count}} cookies"
     },
-    "browser.import.detectFailed": {
-      "text": "Couldn't look for installed browsers."
+    "browser.import.files.expired": {
+      "text": "Choose the exported file again to continue."
     },
     "browser.docPreview.permissionRequired": {
       "text": "This file needs permission before the preview can read it."
@@ -2470,12 +2422,6 @@
     },
     "browser.cookieRefresh.rowAllSites": {
       "text": "all sites"
-    },
-    "browser.cookieRefresh.rowSiteCount_one": {
-      "text": "{{count}} site"
-    },
-    "browser.cookieRefresh.rowSiteCount_other": {
-      "text": "{{count}} sites"
     },
     "browser.cookieRefresh.justNow": {
       "text": "just now"
@@ -2563,6 +2509,18 @@
     },
     "editor.richMarkdown.openAnyway": {
       "text": "Open anyway"
+    },
+    "editor.richMarkdown.tableCellCheckbox.label": {
+      "text": "Toggle checkbox"
+    },
+    "editor.richMarkdown.toolbar.insert": {
+      "text": "Insert"
+    },
+    "editor.richMarkdown.toolbar.codeBlock": {
+      "text": "Code block"
+    },
+    "editor.richMarkdown.toolbar.math": {
+      "text": "Math"
     },
     "editor.markdownPreview.tooLarge": {
       "text": "File is larger than the {{limit}} preview limit. Open the file to view its source."
@@ -2702,6 +2660,15 @@
     "editor.notebook.errors.timedOut": {
       "text": "Timed out."
     },
+    "editor.panelHeader.copyAsMarkdownCopied": {
+      "text": "Copied Markdown"
+    },
+    "editor.panelHeader.copyAsMarkdownFailed": {
+      "text": "Couldn't copy Markdown."
+    },
+    "editor.panelHeader.copyAsMarkdown": {
+      "text": "Copy as Markdown"
+    },
     "githubChecks.retrying": {
       "text": "Retrying…"
     },
@@ -2742,10 +2709,10 @@
       "text": "Make the sidebar yours"
     },
     "settings.sidebarSections.intro.body": {
-      "text": "Show only the sections you use: Projects, Bots, or the new Threads view."
+      "text": "Show only the sections you use. Try the new Threads view."
     },
     "settings.sidebarSections.intro.bodyWithoutThreads": {
-      "text": "Show only the sections you use: Projects or Bots."
+      "text": "Show only the sections you use."
     },
     "settings.sidebarSections.intro.notNow": {
       "text": "Not now"
@@ -2899,6 +2866,117 @@
     },
     "settings.chat.launch.toggle": {
       "text": "Use Chat UI by default"
+    },
+    "settings.chat.customAcp.title": {
+      "text": "Custom ACP agents"
+    },
+    "settings.chat.customAcp.description": {
+      "text": "Add agents from the Official ACP Registry or define your own stdio ACP connectors for Chat UI."
+    },
+    "settings.chat.customAcp.searchAcp": {
+      "text": "acp"
+    },
+    "settings.chat.customAcp.searchRegistry": {
+      "text": "registry"
+    },
+    "settings.chat.customAcp.searchCustom": {
+      "text": "custom"
+    },
+    "settings.chat.customAcp.searchConnector": {
+      "text": "connector"
+    },
+    "settings.chat.customAcp.searchBringYourOwn": {
+      "text": "bring your own"
+    },
+    "settings.chat.customAcp.loadFailed": {
+      "text": "Could not load custom ACP agents from {{host}}."
+    },
+    "settings.chat.customAcp.loading": {
+      "text": "Loading custom ACP agents…"
+    },
+    "settings.chat.customAcp.empty": {
+      "text": "No custom ACP agents configured. Add one from the Official ACP Registry or connect any local ACP CLI to use it in Chat UI."
+    },
+    "settings.chat.customAcp.addedSubsection": {
+      "text": "Added via ACP · Chat UI"
+    },
+    "settings.chat.customAcp.statusReady": {
+      "text": "Ready"
+    },
+    "settings.chat.customAcp.statusNotFound": {
+      "text": "Not found"
+    },
+    "settings.chat.customAcp.editAria": {
+      "text": "Edit {{name}}"
+    },
+    "settings.chat.customAcp.editTooltip": {
+      "text": "Edit"
+    },
+    "settings.chat.customAcp.removeAria": {
+      "text": "Remove {{name}}"
+    },
+    "settings.chat.customAcp.removeTooltip": {
+      "text": "Remove"
+    },
+    "settings.chat.acpRegistry.rowManaged": {
+      "text": "Managed · v{{version}}"
+    },
+    "settings.chat.acpRegistry.updateTo": {
+      "text": "Update to v{{version}}"
+    },
+    "settings.chat.acpRegistry.updatedToast": {
+      "text": "Updated {{name}} to v{{version}}."
+    },
+    "settings.chat.acpRegistry.updateFailed": {
+      "text": "Could not update {{name}}."
+    },
+    "settings.chat.customCli.badgeOsc": {
+      "text": "OSC 7501"
+    },
+    "settings.chat.customCli.badgeHttpStatus": {
+      "text": "HTTP webhook"
+    },
+    "settings.chat.customCli.badgeClaudeHooks": {
+      "text": "Claude hooks"
+    },
+    "settings.chat.customCli.badgePiExtension": {
+      "text": "Pi extension"
+    },
+    "settings.chat.customCli.addedSubsection": {
+      "text": "Custom CLI · Terminal"
+    },
+    "settings.chat.customCli.terminalBadge": {
+      "text": "Terminal"
+    },
+    "settings.chat.customCli.removed": {
+      "text": "Removed {{name}}"
+    },
+    "settings.chat.customCli.removeFailed": {
+      "text": "Failed to remove {{name}}"
+    },
+    "settings.chat.customCli.title": {
+      "text": "Custom CLI agents"
+    },
+    "settings.chat.customCli.description": {
+      "text": "Configure custom terminal CLI/TUI agents with optional OSC 7501, Claude hook, or Pi extension status reporting."
+    },
+    "settings.chat.customCli.searchCli": {
+      "text": "cli"
+    },
+    "settings.chat.customCli.searchTui": {
+      "text": "tui"
+    },
+    "settings.chat.customCli.searchTerminal": {
+      "text": "terminal"
+    },
+    "settings.chat.customCli.searchCustom": {
+      "text": "custom"
+    },
+    "settings.chat.customCli.searchHooks": {
+      "text": "hooks"
+    },
+    "settings.chat.customCli.searchOsc": {
+      "text": "osc 7501"
     },
     "settings.terminal.optionLayoutAlt": {
       "text": "ABC or U.S. — Option sends Alt/Esc sequences"
@@ -4072,6 +4150,12 @@
     },
     "settings.agents.runtimeWhere": {
       "text": "Choose where Orca looks for agents and starts them."
+    },
+    "settings.agents.readyCount": {
+      "text": "ready"
+    },
+    "settings.agents.otherBuiltInClis": {
+      "text": "Other built-in CLIs not detected"
     },
     "settings.followSymlinkedDirectoriesKeywords.symlink": {
       "text": "symlink"
@@ -5714,6 +5798,24 @@
     "settings.bots.queueFollowUpsDescription": {
       "text": "Wait until the bot finishes. When off, it reads follow-ups at its next step. Slack is unaffected."
     },
+    "settings.bots.useWorkers": {
+      "text": "Use worker agents"
+    },
+    "settings.bots.useWorkersDescription": {
+      "text": "Bots hand code work to other agents, so several tasks can run at once. When off, they do it themselves."
+    },
+    "settings.bots.trackTasks": {
+      "text": "Track tasks and questions"
+    },
+    "settings.bots.defaultSaveFailed": {
+      "text": "Couldn’t save this setting for your bots."
+    },
+    "settings.bots.trackTasksDescription": {
+      "text": "Bots list them under Needs you and In progress. When off, they are only in the chat."
+    },
+    "settings.bots.onlyForBot": {
+      "text": "Only for {{name}}"
+    },
     "settings.windowMaterial.description": {
       "text": "What shows behind translucent terminals. Requires restart."
     },
@@ -6286,6 +6388,15 @@
     },
     "settings.mobile.teamDisabledRelay": {
       "text": "Orca Relay is turned off by your team. Use LAN."
+    },
+    "settings.mobile.viewsBanner.title": {
+      "text": "Threads are coming to mobile soon"
+    },
+    "settings.mobile.viewsBanner.body": {
+      "text": "Workspaces and Bots work on mobile today. Threads arrives in the next app update."
+    },
+    "settings.mobile.viewsBanner.eta": {
+      "text": "ETA {{date}}"
     },
     "settings.computerUse.teamDisabled": {
       "text": "Computer Use is turned off by your team."
@@ -6923,9 +7034,6 @@
     "settings.linkedAccounts.anotherAccount": {
       "text": "Another account"
     },
-    "settings.linkedAccounts.link": {
-      "text": "Link"
-    },
     "settings.linkedAccounts.waiting": {
       "text": "Waiting for {{service}}…"
     },
@@ -6956,17 +7064,23 @@
     "settings.linkedAccounts.unlinkTitle": {
       "text": "Unlink {{name}} on {{service}}?"
     },
+    "settings.linkedAccounts.unlinkNoteTeams": {
+      "text": "Bots shared with you won’t know it’s you there, and your own bots there stop answering until you sign in to Microsoft again."
+    },
     "settings.linkedAccounts.unlinkNoteWorkspace": {
       "text": "Bots shared with you won’t know it’s you in that workspace."
     },
     "settings.linkedAccounts.unlinkNote": {
       "text": "Bots shared with you won’t know it’s you on {{service}}."
     },
-    "settings.linkedAccounts.slackOff": {
-      "text": "Linking Slack isn’t available yet."
-    },
     "settings.linkedAccounts.unlinkTitleIn": {
       "text": "Unlink {{name}} in {{workspace}}?"
+    },
+    "settings.linkedAccounts.unlinkTitleService": {
+      "text": "Unlink {{service}}?"
+    },
+    "settings.linkedAccounts.linkedOn": {
+      "text": "Linked {{date}}"
     },
     "settings.integrations.gitea.invalidServerUrl": {
       "text": "Enter a valid http:// or https:// Gitea server URL."
@@ -7667,27 +7781,6 @@
     "settings.experimental.bunAotRuntime.stayOnStandard": {
       "text": "Stay on standard runtime"
     },
-    "settings.experimental.slackQuestionCards.title": {
-      "text": "Slack question cards for Bots"
-    },
-    "settings.experimental.slackQuestionCards.description": {
-      "text": "Bots ask in Slack with a card when an item needs your answer."
-    },
-    "settings.experimental.slackQuestionCards.kw.slack": {
-      "text": "slack"
-    },
-    "settings.experimental.slackQuestionCards.kw.question": {
-      "text": "question"
-    },
-    "settings.experimental.slackQuestionCards.kw.cards": {
-      "text": "cards"
-    },
-    "settings.experimental.slackQuestionCards.kw.bots": {
-      "text": "bots"
-    },
-    "settings.experimental.slackQuestionCards.kw.items": {
-      "text": "items"
-    },
     "settings.experimental.shallowCloneRepack.title": {
       "text": "Tidy Git storage in shallow clones"
     },
@@ -7753,6 +7846,24 @@
     },
     "settings.experimental.unifiedSidebar.kw.archive": {
       "text": "archive"
+    },
+    "settings.experimental.newAgentLoader.title": {
+      "text": "New agent loader"
+    },
+    "settings.experimental.newAgentLoader.description": {
+      "text": "Show moving dots instead of a spinning ring while an agent works."
+    },
+    "settings.experimental.newAgentLoader.kw.loader": {
+      "text": "loader"
+    },
+    "settings.experimental.newAgentLoader.kw.spinner": {
+      "text": "spinner"
+    },
+    "settings.experimental.newAgentLoader.kw.animation": {
+      "text": "animation"
+    },
+    "settings.experimental.newAgentLoader.kw.working": {
+      "text": "working"
     },
     "settings.recoverServer.errors.busy": {
       "text": "An update, rollback or recovery holds this host; try again when it finishes."
@@ -9821,6 +9932,9 @@
     "auto.lib.composerCreateHandoff.needsInput": {
       "text": "Worktree was not created because it needs more input."
     },
+    "auto.lib.composerCreateHandoff.needsSetupChoice": {
+      "text": "No workspace was made for {{project}}. Pick it again and choose whether to run its setup."
+    },
     "auto.lib.pendingWorktreeCreation.checkingOutFiles": {
       "text": "Checking out files… {{percent}}%"
     },
@@ -9832,6 +9946,9 @@
     },
     "auto.lib.pendingWorktreeCreation.preparingWorkspace": {
       "text": "Preparing workspace…"
+    },
+    "auto.lib.pendingWorktreeCreation.creatingNewWorkspace": {
+      "text": "Creating new workspace"
     },
     "auto.lib.pendingWorktreeCreation.creatingWorktree": {
       "text": "Creating worktree…"
@@ -10585,6 +10702,9 @@
     },
     "auto.hooks.useComposerState.startFromResetHint.pr": {
       "text": "was PR #{{number}}"
+    },
+    "auto.hooks.useComposerState.setupChangedDuringCreate": {
+      "text": "The setup script or its run setting was changed elsewhere. Check it, then create again."
     },
     "auto.hooks.useGlobalFileDrop.38c9f034ff": {
       "text": "Failed to upload dropped files."
@@ -11716,9 +11836,6 @@
     },
     "auto.components.GitLabItemDialog.ffdd9a78e1": {
       "text": "MR diff refs are unavailable for inline comments."
-    },
-    "auto.components.GitLabItemDialog.00d0d25825": {
-      "text": "File, line, and comment are required."
     },
     "auto.components.GitLabItemDialog.ceaf7c30c7": {
       "text": "Reviewer id is unavailable for this GitLab user."
@@ -13277,6 +13394,9 @@
     "auto.components.TaskPage.606a85c774": {
       "text": "Open"
     },
+    "auto.components.TaskPage.openAction": {
+      "text": "Open"
+    },
     "auto.components.TaskPage.592a55611b": {
       "text": "Try selecting more teams or refreshing; team filters apply to the current fetched issue set."
     },
@@ -13311,6 +13431,9 @@
       "text": "Grouping"
     },
     "auto.components.TaskPage.9c57663908": {
+      "text": "View"
+    },
+    "auto.components.TaskPage.viewNoun": {
       "text": "View"
     },
     "auto.components.TaskPage.af377b13b1": {
@@ -15794,6 +15917,9 @@
     "auto.components.terminal.pane.TerminalErrorToast.retryRunningElsewhere": {
       "text": "This agent session is already running in another tab."
     },
+    "auto.components.terminal.pane.TerminalErrorToast.hostStoppedIdle": {
+      "text": "This host stopped while idle. Open its workspace or start a terminal to start it again."
+    },
     "auto.components.terminal.pane.TerminalProcessExitOverlay.capacityTitle": {
       "text": "Git Bash console limit reached"
     },
@@ -16235,101 +16361,17 @@
     "auto.components.terminal.pane.legacyRelayBridge.unreachable": {
       "text": "This terminal is still running on the host under an older version of Orca. Reconnecting to it…"
     },
-    "auto.components.terminal.pane.linkOpenHints.fileMac": {
-      "text": "⌘+click to open, or ⇧⌘+click for default app"
-    },
-    "auto.components.terminal.pane.linkOpenHints.fileMacActions": {
-      "text": "Click for actions, ⌘+click to open, or ⇧⌘+click for default app"
-    },
-    "auto.components.terminal.pane.linkOpenHints.fileOther": {
-      "text": "Ctrl+click to open, or Shift+Ctrl+click for default app"
-    },
-    "auto.components.terminal.pane.linkOpenHints.fileOtherActions": {
-      "text": "Click for actions, Ctrl+click to open, or Shift+Ctrl+click for default app"
-    },
-    "auto.components.terminal.pane.linkOpenHints.handleMac": {
-      "text": "⌘+click to switch terminal"
-    },
-    "auto.components.terminal.pane.linkOpenHints.handleMacActions": {
-      "text": "Click for actions or ⌘+click to switch terminal"
-    },
-    "auto.components.terminal.pane.linkOpenHints.handleOther": {
-      "text": "Ctrl+click to switch terminal"
-    },
-    "auto.components.terminal.pane.linkOpenHints.handleOtherActions": {
-      "text": "Click for actions or Ctrl+click to switch terminal"
-    },
-    "auto.components.terminal.pane.linkOpenHints.orcaFileMac": {
-      "text": "⌘+click to open in Orca"
-    },
-    "auto.components.terminal.pane.linkOpenHints.orcaFileMacActions": {
-      "text": "Click for actions or ⌘+click to open in Orca"
-    },
-    "auto.components.terminal.pane.linkOpenHints.orcaFileOther": {
-      "text": "Ctrl+click to open in Orca"
-    },
-    "auto.components.terminal.pane.linkOpenHints.orcaFileOtherActions": {
-      "text": "Click for actions or Ctrl+click to open in Orca"
-    },
-    "auto.components.terminal.pane.linkOpenHints.urlInvertOrcaMac": {
-      "text": "⌘+click to open, or ⇧⌘+click to open in Orca"
-    },
-    "auto.components.terminal.pane.linkOpenHints.urlInvertOrcaMacActions": {
-      "text": "Click for actions, ⌘+click to open, or ⇧⌘+click to open in Orca"
-    },
-    "auto.components.terminal.pane.linkOpenHints.urlInvertOrcaOther": {
-      "text": "Ctrl+click to open, or Shift+Ctrl+click to open in Orca"
-    },
-    "auto.components.terminal.pane.linkOpenHints.urlInvertOrcaOtherActions": {
-      "text": "Click for actions, Ctrl+click to open, or Shift+Ctrl+click to open in Orca"
-    },
     "auto.components.terminal.pane.linkOpenHints.urlOrcaOnlyMac": {
       "text": "⇧⌘+click to open in Orca"
     },
     "auto.components.terminal.pane.linkOpenHints.urlOrcaOnlyOther": {
       "text": "Shift+Ctrl+click to open in Orca"
     },
-    "auto.components.terminal.pane.linkOpenHints.urlSystemMac": {
-      "text": "⌘+click to open, or ⇧⌘+click for system browser"
-    },
-    "auto.components.terminal.pane.linkOpenHints.urlSystemMacActions": {
-      "text": "Click for actions, ⌘+click to open, or ⇧⌘+click for system browser"
-    },
     "auto.components.terminal.pane.linkOpenHints.urlSystemOnlyMac": {
       "text": "⇧⌘+click for system browser"
     },
     "auto.components.terminal.pane.linkOpenHints.urlSystemOnlyOther": {
       "text": "Shift+Ctrl+click for system browser"
-    },
-    "auto.components.terminal.pane.linkOpenHints.urlSystemOther": {
-      "text": "Ctrl+click to open, or Shift+Ctrl+click for system browser"
-    },
-    "auto.components.terminal.pane.linkOpenHints.urlSystemOtherActions": {
-      "text": "Click for actions, Ctrl+click to open, or Shift+Ctrl+click for system browser"
-    },
-    "auto.components.terminal.pane.linkOpenHints.worktreeFinderMac": {
-      "text": "⌘+click to switch workspace, or ⇧⌘+click to open in Finder"
-    },
-    "auto.components.terminal.pane.linkOpenHints.worktreeFinderMacActions": {
-      "text": "Click for actions, ⌘+click to switch workspace, or ⇧⌘+click to open in Finder"
-    },
-    "auto.components.terminal.pane.linkOpenHints.worktreeFolderOther": {
-      "text": "Ctrl+click to switch workspace, or Shift+Ctrl+click to open folder"
-    },
-    "auto.components.terminal.pane.linkOpenHints.worktreeFolderOtherActions": {
-      "text": "Click for actions, Ctrl+click to switch workspace, or Shift+Ctrl+click to open folder"
-    },
-    "auto.components.terminal.pane.linkOpenHints.worktreeMac": {
-      "text": "⌘+click to switch workspace"
-    },
-    "auto.components.terminal.pane.linkOpenHints.worktreeMacActions": {
-      "text": "Click for actions or ⌘+click to switch workspace"
-    },
-    "auto.components.terminal.pane.linkOpenHints.worktreeOther": {
-      "text": "Ctrl+click to switch workspace"
-    },
-    "auto.components.terminal.pane.linkOpenHints.worktreeOtherActions": {
-      "text": "Click for actions or Ctrl+click to switch workspace"
     },
     "auto.components.terminal.pane.pasteErrors.imagePasteFailed": {
       "text": "Image paste failed: {{detail}}"
@@ -17924,21 +17966,6 @@
     "auto.components.status.bar.usagePercentageLabel.bare": {
       "text": "{{value0}}%"
     },
-    "auto.components.status.bar.UsagePercentageDisplayChangeNotice.title": {
-      "text": "Usage now shows % used"
-    },
-    "auto.components.status.bar.UsagePercentageDisplayChangeNotice.body": {
-      "text": "Prefer remaining? Change it in Settings."
-    },
-    "auto.components.status.bar.UsagePercentageDisplayChangeNotice.dismiss": {
-      "text": "Dismiss"
-    },
-    "auto.components.status.bar.UsagePercentageDisplayChangeNotice.openSettings": {
-      "text": "Open Settings"
-    },
-    "auto.components.status.bar.UsagePercentageDisplayChangeNotice.gotIt": {
-      "text": "Got it"
-    },
     "auto.components.status.bar.UsageRosterPanel.wslUsageNotShown": {
       "text": "WSL usage isn't shown yet"
     },
@@ -18178,12 +18205,6 @@
     },
     "auto.components.status.bar.NativeChatResumeStatusSegment.labelCount_other": {
       "text": "{{count}} agents to resume"
-    },
-    "auto.components.status.bar.StatusBarUsageChangeNotices.compactTitle": {
-      "text": "Usage display is now compact"
-    },
-    "auto.components.status.bar.StatusBarUsageChangeNotices.compactBody": {
-      "text": "One headline metric per provider. Choose <detailed>Detailed</detailed> in the Usage menu to show more limits."
     },
     "auto.components.status.bar.usageUnitLabel.used": {
       "text": "Used"
@@ -21002,12 +21023,6 @@
     "auto.components.sidebar.SleepTwinWorkspaceDialog.confirm": {
       "text": "Sleep"
     },
-    "auto.components.sidebar.SetupGuideSidebarEntry.b0a7bfc34c": {
-      "text": "Hide from sidebar"
-    },
-    "auto.components.sidebar.SetupGuideSidebarEntry.88d402b71d": {
-      "text": "Onboarding checklist"
-    },
     "auto.components.sidebar.SetupScriptCodeBlock.showLess": {
       "text": "Show less"
     },
@@ -21263,9 +21278,6 @@
     "auto.components.sidebar.SidebarNav.0c3395fd32": {
       "text": "Search worktrees and browser tabs"
     },
-    "auto.components.sidebar.SidebarNav.c86d83b5c3": {
-      "text": "New"
-    },
     "auto.components.sidebar.SidebarNav.1b5c41caee": {
       "text": "Orca Mobile"
     },
@@ -21373,9 +21385,6 @@
     },
     "auto.components.sidebar.SidebarSettingsHelpMenu.c4f8e1b72a": {
       "text": "X"
-    },
-    "auto.components.sidebar.SidebarToolbar.87d0064026": {
-      "text": "Workspace board moved to the bottom bar"
     },
     "auto.components.sidebar.SidebarToolbar.a30e34eb5c": {
       "text": "Close workspace board"
@@ -22429,6 +22438,9 @@
     },
     "auto.components.sidebar.sleep.worktree.flow.legacy.unverified": {
       "text": "The older host runtime could not confirm terminal shutdown. The workspace was kept open; update the host and try again."
+    },
+    "auto.components.sidebar.sleep.worktree.flow.output.unsaved": {
+      "text": "Some terminal output couldn't be saved to disk, so the workspace was kept open. Make sure the disk has free space and Orca can access its data folder, then try again."
     },
     "auto.components.sidebar.sleep.worktree.flow.twin.unattributed": {
       "text": "Orca couldn't tell which host runs this workspace's terminals, so the workspace was kept open. Reconnect its hosts and try again."
@@ -23749,9 +23761,6 @@
     },
     "auto.components.setup.guide.SetupGuideModal.48a9e5ef2d": {
       "text": "Getting started"
-    },
-    "auto.components.setup.guide.SetupGuideModal.f3b5ffb2a6": {
-      "text": "Hide checklist"
     },
     "auto.components.setup.guide.SetupGuideProgressRing.dac3a4724a": {
       "text": "{{value0}} of {{value1}} setup steps complete"
@@ -40160,9 +40169,6 @@
     "auto.components.right.sidebar.checks.panel.content.755be805f6": {
       "text": "No comments"
     },
-    "auto.components.right.sidebar.checks.panel.content.751f7c6e5c": {
-      "text": "Showing first 100 comments per source"
-    },
     "auto.components.right.sidebar.checks.panel.content.94557d68e2": {
       "text": "Comments"
     },
@@ -40204,9 +40210,6 @@
     },
     "auto.components.right.sidebar.checks.panel.content.74c6885b8a": {
       "text": "More comment actions"
-    },
-    "auto.components.right.sidebar.checks.panel.content.cbcc4ab3db": {
-      "text": "Showing first 100 checks"
     },
     "auto.components.right.sidebar.checks.panel.content.0dca6bfab5": {
       "text": "Open check details"
@@ -42248,11 +42251,8 @@
     "auto.components.right.sidebar.AiVaultScanProgressStrip.databaseCount_other": {
       "text": "{{value0}} databases"
     },
-    "auto.components.right.sidebar.AiVaultScanProgressStrip.scanning": {
-      "text": "Scanning {{value0}}"
-    },
-    "auto.components.right.sidebar.AiVaultScanProgressStrip.checking": {
-      "text": "Checking {{value0}}"
+    "auto.components.right.sidebar.AiVaultScanProgressStrip.loadingSessions": {
+      "text": "Loading sessions: {{value0}}"
     },
     "auto.components.right.sidebar.AiVaultScanProgressStrip.agentCheckedCount_one": {
       "text": "{{agent}}: {{settled}} of {{total}} history candidate checked"
@@ -43954,9 +43954,6 @@
     },
     "auto.components.feature.wall.FeatureWallModal.3567e147c8": {
       "text": "Get to know Orca"
-    },
-    "auto.components.feature.wall.FeatureWallPreview.a666384798": {
-      "text": "Also in this workflow"
     },
     "auto.components.feature.wall.FeatureWallRail.69ea857689": {
       "text": "Completed"
@@ -45764,12 +45761,6 @@
     "auto.components.editor.RichMarkdownToolbar.b462641ed2": {
       "text": "Body text"
     },
-    "auto.components.editor.RichMarkdownToolbar.91a843fb43": {
-      "text": "More blocks"
-    },
-    "auto.components.editor.RichMarkdownToolbar.2cd9e0bbb3": {
-      "text": "Headings"
-    },
     "auto.components.editor.RichMarkdownToolbar.b05e14620d": {
       "text": "Heading 4"
     },
@@ -46817,12 +46808,6 @@
     "auto.components.dashboard.DashboardAgentRow.a41fb5376e": {
       "text": "Collapse details"
     },
-    "auto.components.dashboard.DashboardAgentRow.5ae84475cc": {
-      "text": "Dismiss"
-    },
-    "auto.components.dashboard.DashboardAgentRow.b06e13fcf7": {
-      "text": "Dismiss agent"
-    },
     "auto.components.dashboard.DashboardAgentRow.0272969e28": {
       "text": "Send to this agent"
     },
@@ -47536,18 +47521,6 @@
     },
     "auto.components.browser.pane.BrowserToolbarMenu.bf648471c5": {
       "text": "Creating…"
-    },
-    "auto.components.browser.pane.BrowserToolbarMenu.c5f0e4d3b2a1_one": {
-      "text": "Imported {{value0}} cookie from {{value1}} ({{value2}})."
-    },
-    "auto.components.browser.pane.BrowserToolbarMenu.c5f0e4d3b2a1_other": {
-      "text": "Imported {{value0}} cookies from {{value1}} ({{value2}})."
-    },
-    "auto.components.browser.pane.BrowserToolbarMenu.d6a1f5e4c3b2_one": {
-      "text": "Imported {{value0}} cookie from {{value1}}."
-    },
-    "auto.components.browser.pane.BrowserToolbarMenu.d6a1f5e4c3b2_other": {
-      "text": "Imported {{value0}} cookies from {{value1}}."
     },
     "auto.components.browser.pane.BrowserToolbarMenu.zoom": {
       "text": "Zoom"
@@ -50948,6 +50921,9 @@
     "auto.components.NativeChatResumeToast.untitled": {
       "text": "Untitled agent"
     },
+    "auto.components.NativeChatResumeToast.dismiss": {
+      "text": "Dismiss"
+    },
     "auto.components.NativeChatResumeToast.dismissAll": {
       "text": "Dismiss all"
     },
@@ -51145,9 +51121,6 @@
     },
     "auto.runtime.errors.linearFilterUpdateRequired": {
       "text": "This remote runtime must be updated to filter Linear issues."
-    },
-    "auto.runtime.errors.quickOpenUpdateRequired": {
-      "text": "Quick Open search requires a newer paired Orca host. Update the remote host and reconnect."
     },
     "auto.runtime.errors.remoteDownloadUpdateRequired": {
       "text": "Remote file download requires a newer Orca server. Update the headless server and try again."
@@ -51605,6 +51578,45 @@
     "components.native-chat.failureWords.couldNotRestart": {
       "text": "{{agent}} couldn't restart."
     },
+    "components.native-chat.failureWords.startProgramMissing": {
+      "text": "A program it needs wasn't found on the computer running this chat."
+    },
+    "components.native-chat.failureWords.startProgramMissingStep": {
+      "text": "Check that {{agent}} starts in a terminal there, then send your message again."
+    },
+    "components.native-chat.failureWords.startNotAllowed": {
+      "text": "Orca wasn't allowed to run a program or use a folder on the computer running this chat."
+    },
+    "components.native-chat.failureWords.startNotAllowedStep": {
+      "text": "Check the permissions there, then send your message again."
+    },
+    "components.native-chat.failureWords.startStorageFull": {
+      "text": "Orca has no storage space left on the computer running this chat."
+    },
+    "components.native-chat.failureWords.startStorageFullStep": {
+      "text": "Free some up, then send your message again."
+    },
+    "components.native-chat.failureWords.startFolderNotPrivate": {
+      "text": "The {{folder}} folder in Orca's data folder isn't private."
+    },
+    "components.native-chat.failureWords.startFolderNotPrivateStep": {
+      "text": "Let only the user who runs Orca own and open it, then send your message again."
+    },
+    "components.native-chat.failureWords.startNoAnswer": {
+      "text": "The computer running this chat took too long."
+    },
+    "components.native-chat.failureWords.startNoAnswerStep": {
+      "text": "Check whether it is overloaded, then send your message again."
+    },
+    "components.native-chat.failureWords.startNoAnswerHint": {
+      "text": "On Linux, its user service (systemd) may not be answering."
+    },
+    "components.native-chat.failureWords.startServiceRestarted": {
+      "text": "Orca's background service restarted while this chat was starting."
+    },
+    "components.native-chat.failureWords.startServerLog": {
+      "text": "The server's log has more: logs/orcad.trace.ndjson in Orca's data folder on that computer."
+    },
     "components.native-chat.failureWords.mcpServerFailed": {
       "text": "The {{server}} MCP server failed to connect. Reconnect it or remove it."
     },
@@ -51764,6 +51776,12 @@
     "components.native-chat.failureWords.providerSafetyStopped": {
       "text": "{{agent}} stopped this response after a safety check. Review your request and send again."
     },
+    "components.native-chat.failureWords.providerSafetyStoppedInChat": {
+      "text": "{{agent}} stopped this response after a safety check. Rephrase your message. If it keeps happening, send /clear to start fresh."
+    },
+    "components.native-chat.failureWords.providerSafetyStoppedInGroup": {
+      "text": "{{agent}} stopped this response after a safety check. Rephrase your message. If it keeps happening, start a new thread."
+    },
     "components.native-chat.failureWords.providerResponseFailed": {
       "text": "{{agent}} couldn't finish this response. Open Details for more information."
     },
@@ -51834,7 +51852,7 @@
       "text": "The chat closed before this message was sent."
     },
     "components.native-chat.failureWords.hostRestarted": {
-      "text": "Orca restarted before this message was sent."
+      "text": "The app restarted before this message was sent."
     },
     "components.native-chat.failureWords.unconfirmed": {
       "text": "Couldn't confirm whether this was sent. It hasn't been resent."
@@ -51962,8 +51980,17 @@
     "components.native-chat.failureWords.previousExitUnverifiable": {
       "text": "Couldn't stop {{agent}} from before."
     },
+    "components.native-chat.failureWords.sessionSignInChanged": {
+      "text": "The sign-in setting changed, so this chat continues in a new Antigravity conversation."
+    },
+    "components.native-chat.failureWords.sessionModels": {
+      "text": "Antigravity's available models didn't match this chat's previous conversation, so it continues in a new one."
+    },
+    "components.native-chat.failureWords.sessionUnreadable": {
+      "text": "Orca couldn't read its saved record of this Antigravity conversation, so this chat continues in a new one."
+    },
     "components.native-chat.failureWords.sessionBackendChanged": {
-      "text": "Antigravity is signed in differently now, so this chat continues in a new conversation that includes its earlier messages."
+      "text": "This chat continues in a new Antigravity conversation."
     },
     "components.native-chat.failureWords.sessionReplacedForMcpServers": {
       "text": "This chat's saved conversation may have an outdated MCP server setup, so it continues in a new conversation with its earlier messages."
@@ -52433,18 +52460,6 @@
     "components.native-chat.notices.copyError": {
       "text": "Copy error"
     },
-    "components.native-chat.notices.orcaStopUpdate": {
-      "text": "Orca on {{machine}} restarted for an update while this response was in progress."
-    },
-    "components.native-chat.notices.orcaStopQuit": {
-      "text": "Orca on {{machine}} was closed while this response was in progress."
-    },
-    "components.native-chat.notices.orcaStopCrash": {
-      "text": "Orca on {{machine}} stopped unexpectedly while this response was in progress."
-    },
-    "components.native-chat.notices.orcaStopRemote": {
-      "text": "Orca on {{machine}} stopped while this response was in progress."
-    },
     "components.native-chat.notices.orcaStopCanContinue": {
       "text": "You can continue in this conversation."
     },
@@ -52452,16 +52467,16 @@
       "text": "the remote server"
     },
     "components.native-chat.notices.restartContinued": {
-      "text": "Orca asked the agent to continue after the restart."
+      "text": "The agent was asked to continue after the restart."
     },
     "components.native-chat.notices.restartContinueRefused": {
-      "text": "Orca couldn't continue this chat after the restart. Send a message to continue it."
+      "text": "This chat couldn't continue after the restart. Send a message to continue it."
     },
     "components.native-chat.notices.restartContinueUnconfirmed": {
-      "text": "Orca asked this agent to continue after the restart but couldn't confirm it did. Check its latest reply before sending another message."
+      "text": "This agent was asked to continue after the restart, but there's no confirmation that it did. Check its latest reply before sending another message."
     },
     "components.native-chat.notices.restartNotConnected": {
-      "text": "Orca couldn't reconnect this chat after the restart, so it didn't ask the agent to continue."
+      "text": "This chat couldn't reconnect after the restart, so the agent wasn't asked to continue."
     },
     "components.native-chat.notices.permissionDenied": {
       "text": "{{agent}} denied permission. View details."
@@ -52548,16 +52563,10 @@
       "text": "Your Antigravity CLI is older than 1.5.15. A background subagent can be stopped when this chat goes idle, and a finished background command may not show until your next message. Run \"agy update\", then start a new chat."
     },
     "components.native-chat.notices.dshSandboxKept": {
-      "text": "This chat was saved with the DeepSeek Harness sandbox on, so commands and file changes start in the sandbox. With Full access, Orca automatically approves requests to run outside it. To work without the sandbox, start a new chat."
+      "text": "This chat was saved with the DeepSeek Harness sandbox on, so commands and file changes start in the sandbox. With Full access, requests to run outside it are approved automatically. To work without the sandbox, start a new chat."
     },
     "components.native-chat.notices.antigravityUpdated": {
       "text": "Antigravity CLI updated. Start a new chat to use the new version."
-    },
-    "components.native-chat.notices.orcaStopReboot": {
-      "text": "{{machine}} restarted while this response was in progress."
-    },
-    "components.native-chat.notices.orcaStopRebootUnnamed": {
-      "text": "The remote server restarted while this response was in progress."
     },
     "components.native-chat.notices.harnessSwitched": {
       "text": "Switched from {{from}} to {{to}}"
@@ -52580,6 +52589,33 @@
     "components.native-chat.notices.compactionTokensAfter": {
       "text": "now {{after}} tokens"
     },
+    "components.native-chat.notices.stopTitleUpdate": {
+      "text": "Restarted for an update"
+    },
+    "components.native-chat.notices.stopTitleInterrupted": {
+      "text": "Response interrupted"
+    },
+    "components.native-chat.notices.stopDetailRestarted": {
+      "text": "The app restarted on {{machine}}."
+    },
+    "components.native-chat.notices.stopTitleServerReboot": {
+      "text": "The remote server restarted"
+    },
+    "components.native-chat.notices.stopTitleReboot": {
+      "text": "Your computer restarted"
+    },
+    "components.native-chat.notices.stopDetailStopped": {
+      "text": "The app stopped on {{machine}}."
+    },
+    "components.native-chat.notices.stopDetailClosed": {
+      "text": "The app was closed on {{machine}}."
+    },
+    "components.native-chat.notices.stopDetail": {
+      "text": "This response was interrupted on {{machine}}."
+    },
+    "components.native-chat.notices.stopDetailContinued": {
+      "text": "The agent was asked to continue."
+    },
     "components.native-chat.composer.send": {
       "text": "Send"
     },
@@ -52594,6 +52630,9 @@
     },
     "components.native-chat.composer.alternateSteerHint": {
       "text": "{{shortcut}} to steer"
+    },
+    "components.native-chat.composer.escapeAgainToStop": {
+      "text": "Press Esc again to stop"
     },
     "components.native-chat.composer.alternateInterruptHint": {
       "text": "{{shortcut}} to interrupt & send"
@@ -52650,7 +52689,7 @@
       "text": "Attach file"
     },
     "components.native-chat.composer.startDictation": {
-      "text": "Start dictation"
+      "text": "Start voice input"
     },
     "components.native-chat.composer.stopDictation": {
       "text": "Stop dictation"
@@ -52828,6 +52867,9 @@
     },
     "components.native-chat.composer.toggleOption": {
       "text": "Toggle {{value0}}"
+    },
+    "components.native-chat.composer.answeringModel": {
+      "text": "Answering model: {{model}}"
     },
     "components.native-chat.composer.sentNotConfirmed": {
       "text": "Sent to the agent — not confirmed"
@@ -54102,7 +54144,7 @@
       "text": "Orca couldn't check where this drive leads. Nothing was changed. Try again. If this keeps happening, restart or update Orca."
     },
     "components.native-chat.rewind.folderChanged": {
-      "text": "Orca can't confirm this drive letter still leads to the folder the snapshot was taken in. Nothing was changed."
+      "text": "Orca can't confirm this path still leads to the folder the snapshot was taken in. Nothing was changed."
     },
     "components.native-chat.rewind.checkpointUnavailable": {
       "text": "The file snapshot for this message is no longer available. Nothing was changed."
@@ -54132,13 +54174,16 @@
       "text": "Orca couldn't check where this drive leads. Try again. If this keeps happening, restart or update Orca."
     },
     "components.native-chat.rewind.unavailableFolderChanged": {
-      "text": "Orca can't confirm this drive letter still leads to the folder the snapshot was taken in."
+      "text": "Orca can't confirm this path still leads to the folder the snapshot was taken in."
     },
     "components.native-chat.rewind.unavailableExpired": {
       "text": "The file snapshot for this message is no longer available."
     },
     "components.native-chat.rewind.filesRestoreFailedAfterRewind": {
       "text": "Chat was rewound, but workspace files could not be restored. File changes on disk were kept."
+    },
+    "components.native-chat.rewind.filesKeptAfterRewind": {
+      "text": "Some files were kept because Orca couldn't tell whether they were there before this message."
     },
     "components.native-chat.rewind.filesPartlyRestored": {
       "text": "Chat was rewound, but the files in {{folder}} may be only partly restored. A backup of your previous files was kept in {{backupDir}}."
@@ -54314,9 +54359,6 @@
     "components.native-chat.goal.limited": {
       "text": "Goal limited"
     },
-    "components.native-chat.goal.attachmentsUnsupported": {
-      "text": "Remove attachments before setting a goal."
-    },
     "components.native-chat.goal.checks_one": {
       "text": "{{count}} check"
     },
@@ -54395,8 +54437,8 @@
     "components.native-chat.contextUsage.estimated": {
       "text": "Estimated from the last response."
     },
-    "components.native-chat.contextUsage.deferredNote": {
-      "text": "Loaded on demand. Not counted in the used total."
+    "components.native-chat.contextUsage.onDemand": {
+      "text": "On demand, not counted"
     },
     "components.native-chat.contextUsage.categories.systemPrompt": {
       "text": "System prompt"
@@ -54404,14 +54446,8 @@
     "components.native-chat.contextUsage.categories.systemTools": {
       "text": "System tools"
     },
-    "components.native-chat.contextUsage.categories.deferredSystemTools": {
-      "text": "System tools (deferred)"
-    },
     "components.native-chat.contextUsage.categories.mcpTools": {
       "text": "MCP tools"
-    },
-    "components.native-chat.contextUsage.categories.deferredMcpTools": {
-      "text": "MCP tools (deferred)"
     },
     "components.native-chat.contextUsage.categories.mcpInstructions": {
       "text": "MCP instructions"
@@ -55295,9 +55331,6 @@
     "components.native-chat.transcript.imageFallback": {
       "text": "Image"
     },
-    "components.native-chat.transcript.viewedFile": {
-      "text": "Viewed {{name}}"
-    },
     "components.native-chat.commandMarker.ran": {
       "text": "Ran {{command}}"
     },
@@ -55342,6 +55375,12 @@
     },
     "components.native-chat.sessionOptionErrors.toggleValueKnown": {
       "text": "This option has a known value; choose On or Off instead."
+    },
+    "components.native-chat.sessionOptionErrors.unsentTerminalText": {
+      "text": "The terminal has unsent text that this would erase. Send or clear it, then change effort."
+    },
+    "components.native-chat.sessionOptionErrors.unreadableTerminalInput": {
+      "text": "Changing effort here could erase unsent text in the terminal. Change it in the terminal instead."
     },
     "components.native-chat.composerErrors.goalObjectiveMissing": {
       "text": "Describe the goal after /goal."
@@ -56084,11 +56123,26 @@
     "components.native-chat.usage.noQuota": {
       "text": "Quota isn't available for this account."
     },
+    "components.native-chat.mcpApp.hide": {
+      "text": "Hide app"
+    },
+    "components.native-chat.mcpApp.hideServer": {
+      "text": "Hide {{server}} app"
+    },
+    "components.native-chat.mcpApp.hideServerEverywhere": {
+      "text": "Hide {{server}} apps in every chat"
+    },
     "components.native-chat.mcpApp.loading": {
       "text": "Loading the {{server}} app"
     },
     "components.native-chat.mcpApp.retry": {
       "text": "Try again"
+    },
+    "components.native-chat.mcpApp.serverHidden": {
+      "text": "{{server}} apps now stay hidden"
+    },
+    "components.native-chat.mcpApp.showServer": {
+      "text": "Show {{server}} app"
     },
     "components.native-chat.mcpApp.unavailable": {
       "text": "The {{server}} app is unavailable"
@@ -56329,6 +56383,9 @@
     },
     "components.native-chat.sideChat.questionUnconfirmedDetail": {
       "text": "Check the side chat before asking again. Your question is still in this chat."
+    },
+    "components.native-chat.sideChat.pendingSwitch": {
+      "text": "Side chats use {{target}}. Switch back or send a regular message to change agents first."
     },
     "components.native-chat.offerCard.notNow": {
       "text": "Not now"
@@ -56666,6 +56723,12 @@
     "components.native-chat.automationRun.what.telegram.message": {
       "text": "Message"
     },
+    "components.native-chat.automationRun.what.teams.mentioned": {
+      "text": "Mention"
+    },
+    "components.native-chat.automationRun.what.teams.message": {
+      "text": "Message"
+    },
     "components.native-chat.automationRun.afterThirtyDays": {
       "text": "After 30 days"
     },
@@ -56734,6 +56797,9 @@
     },
     "components.native-chat.automationRun.telegram": {
       "text": "Telegram"
+    },
+    "components.native-chat.automationRun.teams": {
+      "text": "Microsoft Teams"
     },
     "components.native-chat.slackMirror.ownDm": {
       "text": "Also posts to your DM with {{bot}}"
@@ -56886,7 +56952,7 @@
       "text": "{{agent}} isn't signed in on {{host}}."
     },
     "components.native-chat.signInNotice.switchedAccountNotSignedIn": {
-      "text": "Orca switched this chat to {{account}}, which is signed out."
+      "text": "This chat switched to {{account}}, which is signed out."
     },
     "components.native-chat.signInNotice.opensAntigravitySettings": {
       "text": "Opens Settings → Accounts → Antigravity"
@@ -56958,7 +57024,7 @@
       "text": "Use the Gemini API key found in your environment instead?"
     },
     "components.native-chat.antigravityAuth.askApiKeySaved": {
-      "text": "Use the Gemini API key saved in Orca instead?"
+      "text": "Use your saved Gemini API key instead?"
     },
     "components.native-chat.antigravityAuth.askGcloud": {
       "text": "Use your gcloud login (project {{project}}) instead?"
@@ -57074,8 +57140,23 @@
     "components.native-chat.workerDock.commandOutputPending": {
       "text": "No output yet."
     },
+    "components.native-chat.workerDock.commandUnavailable": {
+      "text": "Command unavailable"
+    },
     "components.native-chat.workerDock.copyCommand": {
       "text": "Copy command"
+    },
+    "components.native-chat.workerDock.copyFailed": {
+      "text": "Couldn't copy"
+    },
+    "components.native-chat.workerDock.loadingCommand": {
+      "text": "Loading command"
+    },
+    "components.native-chat.workerDock.output": {
+      "text": "Output"
+    },
+    "components.native-chat.workerDock.preview": {
+      "text": "Preview"
     },
     "components.native-chat.workerDock.retry": {
       "text": "Retry"
@@ -57407,6 +57488,15 @@
     "components.native-chat.harnessSwitch.hostUnreachable": {
       "text": "Can't reach {{host}}, so agents can't be switched right now"
     },
+    "components.native-chat.harnessSwitch.clearUnconfirmed": {
+      "text": "Orca couldn't confirm the pending agent switch was cleared. Check the chat."
+    },
+    "components.native-chat.harnessSwitch.clearFailed": {
+      "text": "The pending agent switch wasn't cleared."
+    },
+    "components.native-chat.harnessSwitch.saveFailed": {
+      "text": "Couldn't save the agent switch. Try again."
+    },
     "components.native-chat.sharedHeld.waiting": {
       "text": "Waiting for {{owner}}’s computer"
     },
@@ -57671,9 +57761,6 @@
     "components.native-chat.notes.videoControls": {
       "text": "Video controls"
     },
-    "components.native-chat.notes.videoNotLocal": {
-      "text": "Notes on video frames work for videos in workspaces on this computer, not on SSH hosts or paired servers."
-    },
     "components.native-chat.notes.zoomWhileAnnotating": {
       "text": "Notes go on the whole frame"
     },
@@ -57710,12 +57797,6 @@
     "components.native-chat.notes.notSeekable": {
       "text": "Notes need a seekable video."
     },
-    "components.native-chat.notes.videoNeedsDesktop": {
-      "text": "Notes on video frames work in the desktop app."
-    },
-    "components.native-chat.notes.videoAttached": {
-      "text": "Notes on frames aren’t available for attached videos."
-    },
     "components.native-chat.notes.openInEditorAddsNotes": {
       "text": "Open in editor and add notes to message"
     },
@@ -57736,6 +57817,9 @@
     },
     "components.native-chat.media.loadRemoteImage": {
       "text": "Load image"
+    },
+    "components.native-chat.media.loadingImage": {
+      "text": "Loading image: {{name}}"
     },
     "components.native-chat.media.openRemoteImageInBrowser": {
       "text": "Open in browser"
@@ -57811,6 +57895,9 @@
     },
     "components.native-chat.movedProjectChat.open": {
       "text": "New chat there"
+    },
+    "components.native-chat.loadingLatestMessages": {
+      "text": "Loading latest messages…"
     },
     "components.tab.bar.SortableTabContextMenu.openTerminalCopy": {
       "text": "Open a copy in terminal"
@@ -58350,7 +58437,10 @@
       "text": "Could not turn off equal terminal splits."
     },
     "components.settings.TerminalInteraction.equalizeSplitsNotice": {
-      "text": "Terminal splits now share space equally."
+      "text": "Panes now share space equally"
+    },
+    "components.settings.TerminalInteraction.equalizeSplitsNoticeBody": {
+      "text": "Split or close one and the rest adjust."
     },
     "components.settings.TerminalInteraction.turnOff": {
       "text": "Turn off"
@@ -58535,6 +58625,33 @@
     "components.settings.nativeChat.sendShortcutSearchShortcut": {
       "text": "keyboard shortcut"
     },
+    "components.settings.nativeChat.escapeToStopTitle": {
+      "text": "Stop with Esc"
+    },
+    "components.settings.nativeChat.escapeToStopCopy": {
+      "text": "How many times to press Esc in the message box to stop the agent. The Stop button always takes one click."
+    },
+    "components.settings.nativeChat.escapeToStopOptionStop": {
+      "text": "Press once"
+    },
+    "components.settings.nativeChat.escapeToStopOptionConfirm": {
+      "text": "Press twice"
+    },
+    "components.settings.nativeChat.escapeToStopOptionIgnore": {
+      "text": "Do nothing"
+    },
+    "components.settings.nativeChat.escapeToStopSearchEscape": {
+      "text": "escape"
+    },
+    "components.settings.nativeChat.escapeToStopSearchStop": {
+      "text": "stop"
+    },
+    "components.settings.nativeChat.escapeToStopSearchTwice": {
+      "text": "press twice"
+    },
+    "components.settings.nativeChat.escapeToStopSearchNothing": {
+      "text": "do nothing"
+    },
     "components.settings.nativeChat.followUpBehaviorCopy": {
       "text": "Hold messages and images until the turn ends. Cmd/Ctrl+Enter reverses this for one message. With an empty box, it sends the first queued message now."
     },
@@ -58676,6 +58793,27 @@
     "components.settings.nativeChat.openedPullRequestsSearchCard": {
       "text": "pull request card"
     },
+    "components.settings.nativeChat.hiddenMcpApp": {
+      "text": "{{server}} apps are hidden"
+    },
+    "components.settings.nativeChat.mcpAppsCopy": {
+      "text": "Open the interactive apps some tools return. When off, choose Show app on a tool call to open one."
+    },
+    "components.settings.nativeChat.mcpAppsSearchCard": {
+      "text": "app card"
+    },
+    "components.settings.nativeChat.mcpAppsSearchMcp": {
+      "text": "MCP Apps"
+    },
+    "components.settings.nativeChat.mcpAppsTitle": {
+      "text": "Tool apps"
+    },
+    "components.settings.nativeChat.showMcpApp": {
+      "text": "Show"
+    },
+    "components.settings.nativeChat.showMcpAppLabel": {
+      "text": "Show {{server}} apps"
+    },
     "components.settings.nativeChat.ciResultLinesTitle": {
       "text": "CI results"
     },
@@ -58810,6 +58948,9 @@
     },
     "components.settings.nativeChat.bareGitHubReferencesSearchPreview": {
       "text": "preview"
+    },
+    "components.settings.voice.setupFailed": {
+      "text": "Could not set up dictation."
     },
     "components.settings.voice.dictationLanguage.unsupported": {
       "text": "{{model}} doesn't support {{language}}, so it detects the language itself."
@@ -58990,6 +59131,9 @@
     },
     "components.settings.voice.models.about.parakeetUnifiedEn": {
       "text": "English only. Words appear as you speak."
+    },
+    "components.settings.voice.models.about.qwen3Asr": {
+      "text": "Automatically detects {{languages}} languages, including Cantonese and Hindi."
     },
     "components.settings.voice.models.about.whisperTiny": {
       "text": "Smallest download. Good for trying dictation out."
@@ -59290,6 +59434,9 @@
     },
     "components.settings.repositoryHooks.availableEnvVars": {
       "text": "Available environment variables"
+    },
+    "components.settings.repositoryHooks.saveFailed": {
+      "text": "The hook settings for {{name}} may not have been saved. Check them and try again."
     },
     "components.settings.RepositoryHooksSection.folderRunPolicyDescription": {
       "text": "Default behavior when a new workspace is created."
@@ -59729,9 +59876,6 @@
     "components.settings.workspaceCleanup.manual.title": {
       "text": "Manual cleanup"
     },
-    "components.settings.workspaceCleanup.manual.label": {
-      "text": "Delete workspaces you pick"
-    },
     "components.settings.workspaceCleanup.automatic.offDetail": {
       "text": "Turn on a rule to remove workspaces on a schedule."
     },
@@ -60146,6 +60290,9 @@
     "components.RepositoryBrowserProfileSection.deleted": {
       "text": "The profile picked for this project was deleted, so new tabs follow the Browser setting."
     },
+    "components.RepositoryBrowserProfileSection.loadFailed": {
+      "text": "Couldn't load browser profiles from this project's host."
+    },
     "components.RepositoryBrowserProfileSection.saveFailed": {
       "text": "Couldn't save the browser profile. The Orca on this project's host may need an update."
     },
@@ -60431,6 +60578,30 @@
     "components.contextualTours.appRail.hide.action": {
       "text": "Done"
     },
+    "components.contextualTours.unifiedSidebar.view.title": {
+      "text": "Pick your sidebar view"
+    },
+    "components.contextualTours.unifiedSidebar.view.threads": {
+      "text": "Flattened agent list"
+    },
+    "components.contextualTours.unifiedSidebar.view.workspaces": {
+      "text": "Agents grouped by git worktree"
+    },
+    "components.contextualTours.unifiedSidebar.view.example": {
+      "text": "Example"
+    },
+    "components.contextualTours.unifiedSidebar.view.exampleRedirectTask": {
+      "text": "Fix the redirect loop"
+    },
+    "components.contextualTours.unifiedSidebar.view.exampleTestsTask": {
+      "text": "Add login tests"
+    },
+    "components.contextualTours.unifiedSidebar.view.exampleThemeTask": {
+      "text": "Update the theme colors"
+    },
+    "components.contextualTours.unifiedSidebar.view.done": {
+      "text": "Done"
+    },
     "components.tabGroup.splitPaneLanding.agents": {
       "text": "Agents"
     },
@@ -60526,6 +60697,9 @@
     },
     "components.toastFallbacks.fileOwnerResolveFailed": {
       "text": "Failed to resolve file owner."
+    },
+    "components.agentNotes.customCliUnavailable": {
+      "text": "Your notes are still editable. Choose a built-in agent if available."
     },
     "components.agentNotes.targetSelected": {
       "text": "selected"
@@ -60727,6 +60901,18 @@
     },
     "components.emulatorPane.drop.addedCount_other": {
       "text": "Added {{count}} files"
+    },
+    "components.dashboard.agentRow.close": {
+      "text": "Close"
+    },
+    "components.dashboard.agentRow.closeAgent": {
+      "text": "Close agent"
+    },
+    "components.paneHeader.split": {
+      "text": "Split"
+    },
+    "components.paneHeader.buttons": {
+      "text": "Header buttons"
     },
     "dashboardPopout.recoverableError.title": {
       "text": "Orca dashboard hit an error."
@@ -62336,15 +62522,6 @@
     "sourceControl.projectSecrets.configure": {
       "text": "Configure"
     },
-    "agentsSidebarIntro.migrated.title": {
-      "text": "Agents are easier to find"
-    },
-    "agentsSidebarIntro.migrated.description": {
-      "text": "Your Agents view is now a dedicated sidebar tab. Your activity and filters are preserved."
-    },
-    "agentsSidebarIntro.migrated.dismiss": {
-      "text": "Got it"
-    },
     "notifications.agentStatus.needsInput": {
       "text": "needs input"
     },
@@ -62425,6 +62602,9 @@
     },
     "sessionSearch.panel.titleOnly": {
       "text": "Full-text search is off on this computer, so only session titles are matched."
+    },
+    "sessionSearch.panel.listIncomplete": {
+      "text": "Session list loading; results may be incomplete."
     },
     "sessionSearch.panel.notReady": {
       "text": "The search index is not ready yet. Try again shortly."
@@ -62858,6 +63038,12 @@
     "common.back": {
       "text": "Back"
     },
+    "common.edit": {
+      "text": "Edit"
+    },
+    "common.remove": {
+      "text": "Remove"
+    },
     "terminal.codexRestart.sharedWindowsHistory": {
       "text": "Orca can’t safely restart Codex on the selected account. Try Restart again, or open a new Codex pane."
     },
@@ -62866,6 +63052,21 @@
     },
     "terminal.codexRestart.keepOld": {
       "text": "Keep old"
+    },
+    "terminal.codexRestart.unavailable": {
+      "text": "Restart isn’t available here. To use the new account, open a new terminal and start Codex there. Choose {{keepOld}} to continue in this one."
+    },
+    "terminal.codexRestart.heldProgram": {
+      "text": "{{program}} is running in its terminal in {{workspace}}. Nothing was stopped."
+    },
+    "terminal.codexRestart.heldShell": {
+      "text": "Another program or shell is still running in its terminal in {{workspace}}. Nothing was stopped."
+    },
+    "terminal.codexRestart.heldTitleMany": {
+      "text": "{{count}} terminals weren't restarted"
+    },
+    "terminal.codexRestart.heldMany": {
+      "text": "Other programs or shells are still running in them. Nothing was stopped."
     },
     "terminal.codexRestart.cancel": {
       "text": "Cancel"
@@ -63113,15 +63314,6 @@
     "terminal.attentionDeprecated.badge": {
       "text": "Experimental"
     },
-    "terminal.attentionDeprecated.title": {
-      "text": "Terminal attention deprecated"
-    },
-    "terminal.attentionDeprecated.body": {
-      "text": "Tab and notification alerts still work."
-    },
-    "terminal.attentionDeprecated.gotIt": {
-      "text": "Got it"
-    },
     "terminal.windowsFontWeight.title": {
       "text": "Terminal text on Windows is now lighter"
     },
@@ -63139,12 +63331,6 @@
     },
     "terminal.claudeThemeSyncOffer.accept": {
       "text": "Match theme"
-    },
-    "terminal.claudeThemeSyncOffer.accepted": {
-      "text": "Claude Code theme sync is on"
-    },
-    "terminal.claudeThemeSyncOffer.acceptedDescription": {
-      "text": "New Claude Code sessions on this computer use your Orca theme."
     },
     "terminal.claudeThemeSyncOffer.decline": {
       "text": "No thanks"
@@ -63287,6 +63473,15 @@
     "fileExplorer.combinedSearch.matchOption": {
       "text": "Line {{line}}: {{preview}}"
     },
+    "fileExplorer.permanentDelete.directory": {
+      "text": "This permanently deletes the directory and its contents. This cannot be undone."
+    },
+    "fileExplorer.permanentDelete.file": {
+      "text": "This permanently deletes the file. This cannot be undone."
+    },
+    "fileExplorer.permanentDelete.items": {
+      "text": "This permanently deletes the selected items and any directory contents. This cannot be undone."
+    },
     "sparsePreset.name": {
       "text": "Name"
     },
@@ -63344,9 +63539,6 @@
     "sparsePreset.fullShort": {
       "text": "Full"
     },
-    "sparsePreset.checkoutPreset": {
-      "text": "Checkout preset"
-    },
     "sparsePreset.search": {
       "text": "Find a preset…"
     },
@@ -63397,6 +63589,9 @@
     },
     "accounts.heldForUnsentText.description": {
       "text": "Its prompt in {{workspace}} may have unsent text."
+    },
+    "accounts.heldForUnsentText.descriptionUnnamed": {
+      "text": "Its prompt may have unsent text."
     },
     "accounts.directory.selected": {
       "text": "Current accounts"
@@ -63485,9 +63680,6 @@
     "accounts.directory.signInCodex": {
       "text": "Sign in with Codex"
     },
-    "accounts.directory.reapply": {
-      "text": "Reapply account"
-    },
     "accounts.directory.openBrowser": {
       "text": "Open browser"
     },
@@ -63526,9 +63718,6 @@
     },
     "accounts.automaticSwitchReason.staysOnProfile": {
       "text": "This chat stays on {{from}}. New chats use {{to}}."
-    },
-    "accounts.automaticSwitchReason.onwardMoved": {
-      "text": "{{from}} isn't signed in. Switched to {{to}}."
     },
     "accounts.automaticSwitchReason.onwardStopped": {
       "text": "{{from}} is signed out, and no other {{agent}} account is ready. Sign in to {{from}} to continue."
@@ -64565,6 +64754,12 @@
     "worktree.setupTrust.changedAgain": {
       "text": "Setup didn't run: this workspace's orca.yaml changed again since you reviewed it."
     },
+    "worktree.setupTrust.checkFailed": {
+      "text": "Setup didn't run: Orca couldn't check the setup for {{repo}}."
+    },
+    "worktree.setupTrust.unreadable": {
+      "text": "Setup from orca.yaml didn't run for {{repo}}: the file is broken or can't be read."
+    },
     "worktree.setupTrust.hostUnsupported": {
       "text": "Approved. Update Orca on the workspace host to run setup for an existing workspace."
     },
@@ -65273,6 +65468,9 @@
     "tabHoverCard.namingFailure.errors.chatNameEmptyAfterSanitization": {
       "text": "Generated chat name was empty after sanitization."
     },
+    "updates.ready.cliBusy": {
+      "text": "Waiting for local agent CLI update to finish"
+    },
     "updates.installBlock.instancesLabel": {
       "text": "Instances using Orca"
     },
@@ -65425,9 +65623,6 @@
     },
     "updates.failure.serveUpdateIncomplete": {
       "text": "The server update did not complete: {{reason}}"
-    },
-    "updates.automatic.downloading": {
-      "text": "Downloading Orca {{version}}…"
     },
     "updates.automatic.installing": {
       "text": "Installing Orca {{version}}…"
@@ -65822,6 +66017,9 @@
     "wslMove.blockers.skipMany": {
       "text": "Skip {{n}} projects"
     },
+    "wslMove.blockers.usableUntilRestart": {
+      "text": "You can use these projects until Orca restarts. Once this work has ended, choose Move again."
+    },
     "wslMove.repair.action": {
       "text": "Repair"
     },
@@ -66185,6 +66383,33 @@
     "wslMove.refusal.distroUnverified": {
       "text": "Orca couldn't check with Windows whether {{distro}} is still the same distro, so nothing was moved. Try again."
     },
+    "wslMove.refusal.tooLargeRunHistory": {
+      "text": "The automation run history of these projects is too large to move in one step ({{size}}, limit {{limit}})."
+    },
+    "wslMove.refusal.tooLargeProjects_one": {
+      "text": "The saved state of this project is too large to move in one step ({{size}}, limit {{limit}})."
+    },
+    "wslMove.refusal.tooLargeProjects_other": {
+      "text": "The saved state of these {{count}} projects is too large to move in one step ({{size}}, limit {{limit}})."
+    },
+    "wslMove.refusal.tooLargeMostlyRunHistory": {
+      "text": "Most of it is automation run history."
+    },
+    "wslMove.refusal.tooLargeRunHistoryStep": {
+      "text": "Move fewer projects at a time, or delete automations you no longer need: their run history goes with them."
+    },
+    "wslMove.refusal.tooLargeDetailsStep": {
+      "text": "Most of it is workspace details, such as notes and review comments. Move fewer projects at a time, or delete workspaces you no longer need first."
+    },
+    "wslMove.refusal.tooLargeTabsStep": {
+      "text": "Move fewer projects at a time, or close unused tabs and clear old terminal history first."
+    },
+    "wslMove.refusal.tooLargeStep": {
+      "text": "Move fewer projects at a time."
+    },
+    "wslMove.refusal.notMainWindow": {
+      "text": "Moves to a WSL host start in Orca’s main window. If this project is open in its own window, move it back there first."
+    },
     "wslMove.step.preparing": {
       "text": "Preparing"
     },
@@ -66263,6 +66488,9 @@
     "wslMove.blockerHint.agentWorking": {
       "text": "Let it finish, or stop it in its terminal, then check again."
     },
+    "wslMove.blockerHint.openCodeService": {
+      "text": "OpenCode is still running in the background. Run `opencode service stop` in this terminal to stop it. This also stops OpenCode's work in other terminals."
+    },
     "wslMove.blockerHint.processRunning": {
       "text": "Stop the program (for example a dev server or editor), then check again."
     },
@@ -66271,6 +66499,15 @@
     },
     "wslMove.blockerHint.unverifiable": {
       "text": "Wait a moment, then check again. Nothing is stopped to make the move happen."
+    },
+    "wslMove.blockerHint.closeTerminal": {
+      "text": "Close this terminal, then check again."
+    },
+    "wslMove.blockerHint.closeTerminals": {
+      "text": "Close these terminals, then check again."
+    },
+    "wslMove.blockerHint.endTerminalsNoTab": {
+      "text": "Open Resource Manager in the status bar and end the terminals of these projects that have no tab, then check again."
     },
     "wslMove.blockerHint.wait": {
       "text": "Wait for it to finish, then check again."
@@ -66497,6 +66734,24 @@
     "wslMove.orchestrator.distroReplacedOrImported": {
       "text": "{{distro}} was replaced, restored or imported again since Orca last used it. If it is the distro you want, choose Move to host and your projects go on there. If not, remove the host from Orca. Nothing in the distro is deleted."
     },
+    "wslMove.orchestrator.autoMovedNoticeChats_one": {
+      "text": "Your open chat is still on this computer. Find it in the sidebar under Moved to WSL hosts."
+    },
+    "wslMove.orchestrator.autoMovedNoticeChats_other": {
+      "text": "Your open chats are still on this computer. Find them in the sidebar under Moved to WSL hosts."
+    },
+    "wslMove.orchestrator.showChats_one": {
+      "text": "Show chat"
+    },
+    "wslMove.orchestrator.showChats_other": {
+      "text": "Show chats"
+    },
+    "wslMove.orchestrator.unlistedWorkspaces_one": {
+      "text": "Git no longer lists this workspace, so the {{distro}} host doesn’t show it: {{names}}. Its folder is still in the distro."
+    },
+    "wslMove.orchestrator.unlistedWorkspaces_other": {
+      "text": "Git no longer lists these workspaces, so the {{distro}} host doesn’t show them: {{names}}. Their folders are still in the distro."
+    },
     "wslMove.bridgePrompt.label": {
       "text": "Move projects to the {{distro}} host"
     },
@@ -66691,6 +66946,21 @@
     },
     "wslMove.offline.workspaceMoveInSettings": {
       "text": "Orca no longer opens folders inside WSL from Windows. To keep using this workspace, move it to your Windows drive in the project’s settings, under “Project runtime”. You can also open the folder in a WSL terminal, or remove it from Orca (its files stay in WSL)."
+    },
+    "wslMove.offline.mainWindowWhy": {
+      "text": "Orca no longer opens WSL projects from Windows, and moves to the {{distro}} host start in the main window. Choose “{{action}}” first. Your files stay where they are."
+    },
+    "wslMove.offline.notInstalledWhy": {
+      "text": "WSL no longer lists {{distro}} as installed, so Orca can’t open projects in it. If you install it again under the same name, choose Check again. Otherwise, you can remove this from Orca."
+    },
+    "wslMove.offline.driveProjectRefusalPaired": {
+      "text": "This workspace is inside {{distro}} on another computer, where Orca no longer opens it from Windows. On that computer, remove it from Orca (its files stay in {{distro}}), or open it from a WSL terminal."
+    },
+    "wslMove.offline.driveRefusalPaired": {
+      "text": "Windows-drive projects opened through {{distro}} on another computer are offline. On that computer, open them at their Windows drive path, or remove them from Orca."
+    },
+    "wslMove.offline.refusalPaired": {
+      "text": "Projects in {{distro}} opened from Windows on another computer are offline. On that computer, move them to the {{distro}} host, or remove them from Orca. If {{distro}} uses WSL 1, convert it there first: {{command}}"
     },
     "wslMove.keptEdits.answerNotSaved": {
       "text": "Orca couldn't save your choice, so this notice stays. Try again."
@@ -67346,6 +67616,12 @@
     "keybindings.title.chatFind": {
       "text": "Find in chat"
     },
+    "keybindings.title.chatIncreaseEffort": {
+      "text": "Increase reasoning effort"
+    },
+    "keybindings.title.chatDecreaseEffort": {
+      "text": "Decrease reasoning effort"
+    },
     "keybindings.title.terminalToggleNativeChat": {
       "text": "Switch between Chat UI and terminal"
     },
@@ -67995,7 +68271,7 @@
       "text": "This Orca client is too old for the selected server. Update Orca on this machine. Client protocol {{clientProtocol}}, server requires client protocol {{requiredProtocol}}."
     },
     "runtime.compat.serverTooOld": {
-      "text": "The selected Orca server is too old for this client. Update Orca on the server. Server protocol {{serverProtocol}}, client requires server protocol {{requiredProtocol}}."
+      "text": "This app needs a newer Orca on {{host}}. On that computer, open orca.dev/download and install Orca over the old version. Until then, anything running there keeps running."
     },
     "runtime.remoteServerPairingErrors.invalidPairingCode": {
       "text": "Invalid pairing code. Expected an orca://pair?... URL or bare pairing payload."
@@ -68131,6 +68407,9 @@
     },
     "native.dialog.appIconImage": {
       "text": "App icon image"
+    },
+    "native.dialog.browserProfileFolder": {
+      "text": "Choose a browser profile folder"
     },
     "native.pet.openOrca": {
       "text": "Open Orca"
@@ -68624,8 +68903,14 @@
     "agentPicker.reasoning": {
       "text": "Reasoning"
     },
-    "agentPicker.openInTerminal": {
-      "text": "Open in terminal"
+    "agentPicker.commandNotRunnable": {
+      "text": "Command can’t run"
+    },
+    "agentPicker.otherAgents": {
+      "text": "Other agents"
+    },
+    "agentPicker.terminalIgnoresModel": {
+      "text": "{{agent}} uses its own model in the terminal. Your pick applies to chats."
     },
     "agentPicker.bots": {
       "text": "Bots"
@@ -68638,6 +68923,21 @@
     },
     "agentPicker.countMore": {
       "text": "{{count}} more"
+    },
+    "agentPicker.showFewer": {
+      "text": "Show fewer"
+    },
+    "agentPicker.jumpTo": {
+      "text": "Jump to"
+    },
+    "agentPicker.runsOn": {
+      "text": "Runs on"
+    },
+    "agentPicker.botOwnSettings": {
+      "text": "Model and reasoning are set in each bot’s settings."
+    },
+    "automations.botPaused": {
+      "text": "{{bot}} is paused"
     },
     "automations.externalManagers.onThisComputer": {
       "text": "{{providerLabel}} on this computer"
@@ -68792,6 +69092,9 @@
     "automations.runFailures.earlierRunQueued": {
       "text": "An earlier scheduled run was still waiting to start, so Orca skipped this one."
     },
+    "automations.runFailures.mailSenderNotConfirmed": {
+      "text": "A new email matched this rule, but Orca could not confirm its sender from Gmail's checks, so it was skipped."
+    },
     "automations.runFailures.sessionBusy": {
       "text": "Session busy"
     },
@@ -68918,29 +69221,11 @@
     "automations.botTarget.resultsTo": {
       "text": "Send results to"
     },
-    "automations.botTarget.resultsToChannel": {
-      "text": "A channel"
-    },
-    "automations.botTarget.resultsToChannelNeedsSlack": {
-      "text": "A channel (connect Slack first)"
-    },
     "automations.botTarget.resultsToThread": {
       "text": "The event's thread"
     },
-    "automations.botTarget.resultsToThreadNeedsEvents": {
-      "text": "The event's thread (only events, new conversation)"
-    },
-    "automations.botTarget.resultsToThreadUnsupported": {
-      "text": "The event's thread (Orca Cloud doesn't support this yet)"
-    },
     "automations.botTarget.resultsToNone": {
       "text": "Nowhere"
-    },
-    "automations.botTarget.channelPlaceholder": {
-      "text": "#channel or a Slack link"
-    },
-    "automations.botTarget.channelLabel": {
-      "text": "Channel"
     },
     "automations.botTarget.prompt": {
       "text": "What should it do?"
@@ -68977,15 +69262,6 @@
     },
     "automations.botTarget.searchEmpty": {
       "text": "No bots or projects match your search."
-    },
-    "automations.botTarget.resultsToLinear": {
-      "text": "A Linear issue"
-    },
-    "automations.botTarget.resultsToLinearNeedsLinear": {
-      "text": "A Linear issue (connect Linear first)"
-    },
-    "automations.botTarget.linearIssuePlaceholder": {
-      "text": "Issue key (e.g. ENG-123) or a Linear link"
     },
     "automations.botTarget.linearIssueLabel": {
       "text": "Linear issue"
@@ -69025,6 +69301,69 @@
     },
     "automations.botTarget.agentSameAsBot": {
       "text": "Same as {{name}}"
+    },
+    "automations.results.ownerDm": {
+      "text": "Your DM"
+    },
+    "automations.results.linearIssueAsk": {
+      "text": "Linear issue…"
+    },
+    "automations.results.useTyped": {
+      "text": "Use “{{place}}”"
+    },
+    "automations.results.connectChatApp": {
+      "text": "Connect {{name}} to a chat app to send results to a channel."
+    },
+    "automations.results.loading": {
+      "text": "Loading channels…"
+    },
+    "automations.results.searching": {
+      "text": "Searching…"
+    },
+    "automations.results.typeChannel": {
+      "text": "Type a channel, or paste a link."
+    },
+    "automations.results.more": {
+      "text": "Not all channels are shown. Type a name or paste a link for the others."
+    },
+    "automations.results.noMatch": {
+      "text": "No channels match your search."
+    },
+    "automations.results.noChannels": {
+      "text": "{{name}} isn't in a channel or group yet. Add it to one in the chat app, then open this list again."
+    },
+    "automations.results.issueHelp": {
+      "text": "Type a key like ENG-123, or paste a link."
+    },
+    "automations.results.channels": {
+      "text": "Channels"
+    },
+    "automations.results.joins": {
+      "text": "{{name}} joins when it posts"
+    },
+    "automations.results.gone": {
+      "text": "{{name}} can't post in this channel anymore. Pick another one."
+    },
+    "automations.results.noLinear": {
+      "text": "{{name}} isn't connected to Linear anymore."
+    },
+    "automations.results.threadNeeds": {
+      "text": "This works only when an event starts it, in a new conversation each time."
+    },
+    "automations.results.threadNeedsCloud": {
+      "text": "Orca Cloud doesn't support this yet."
+    },
+    "automations.results.issueSearch": {
+      "text": "Issue key or link"
+    },
+    "automations.results.search": {
+      "text": "Search or paste a link"
+    },
+    "automations.results.failed": {
+      "text": "Couldn't load the channels from {{app}}"
+    },
+    "automations.results.retry": {
+      "text": "Try again"
     },
     "automations.botEvents.label": {
       "text": "Events"
@@ -69157,6 +69496,15 @@
     },
     "automations.botEvents.unnamed.telegramBot_other": {
       "text": "{{count}} Telegram bots"
+    },
+    "automations.botEvents.unnamed.teamsChannel_one": {
+      "text": "a Microsoft Teams channel"
+    },
+    "automations.botEvents.unnamed.teamsChannel_other": {
+      "text": "{{count}} Microsoft Teams channels"
+    },
+    "automations.botEvents.unnamed.teamsChannel": {
+      "text": "{{count}} Microsoft Teams channels"
     },
     "automations.botEvents.newDraft": {
       "text": "Set up an automation that runs when "
@@ -69496,42 +69844,6 @@
     },
     "featureWall.steps.ship.description": {
       "text": "Let AI prepare commit and PR drafts for you."
-    },
-    "featureWall.tiles.tile01.title": {
-      "text": "Parallel workspace orchestration"
-    },
-    "featureWall.tiles.tile02.title": {
-      "text": "Ghostty-class terminal"
-    },
-    "featureWall.tiles.tile03.title": {
-      "text": "GitHub & Linear, native"
-    },
-    "featureWall.tiles.tile04.title": {
-      "text": "Supported CLI agents"
-    },
-    "featureWall.tiles.tile05.title": {
-      "text": "Embedded browser + Design Mode"
-    },
-    "featureWall.tiles.tile06.title": {
-      "text": "Remote workspaces"
-    },
-    "featureWall.tiles.tile07.title": {
-      "text": "Monaco editor, drag-to-agent"
-    },
-    "featureWall.tiles.tile08.title": {
-      "text": "Inline review, back to the agent"
-    },
-    "featureWall.tiles.tile09.title": {
-      "text": "Orca CLI"
-    },
-    "featureWall.tiles.tile10.title": {
-      "text": "Keyboard-native"
-    },
-    "featureWall.tiles.tile11.title": {
-      "text": "Usage & rate-limit aware"
-    },
-    "featureWall.tiles.tile12.title": {
-      "text": "PDFs, images, CSV, Markdown"
     },
     "setupScriptPrompt.candidateLabels.codexEnvironment": {
       "text": "Codex environment"
@@ -70127,6 +70439,18 @@
     "relayedWsl.errors.stillStarting": {
       "text": "The WSL host on {{machine}} is still starting. Try again in a moment."
     },
+    "bots.workIntro.eyebrow": {
+      "text": "New in Bots"
+    },
+    "bots.workIntro.title": {
+      "text": "Bots’ worker agents are now optional"
+    },
+    "bots.workIntro.body": {
+      "text": "Your bots can do the code work themselves. Task tracking is optional too."
+    },
+    "bots.workIntro.openSettings": {
+      "text": "Open settings"
+    },
     "bots.sharedAgents.ownerOffline": {
       "text": "{{ownerName}}’s computer is offline"
     },
@@ -70673,17 +70997,8 @@
     "bots.slack.connection.updatePermissions": {
       "text": "Update Slack permissions…"
     },
-    "bots.slack.errors.tripExpired": {
-      "text": "Slack didn’t finish. A newer sign-in may have replaced it. Start again."
-    },
-    "bots.slack.errors.wrongAccount": {
-      "text": "This sign-in was started from another Orca account. Sign in with Slack again from this one."
-    },
     "bots.slack.mentionLine": {
       "text": "Mention <code>@{{name}}</code> in a channel or DM."
-    },
-    "bots.slack.connect.linked": {
-      "text": "Slack linked."
     },
     "bots.slack.setupTitle": {
       "text": "Set up Slack"
@@ -70709,38 +71024,11 @@
     "bots.whoCanAsk.removePerson": {
       "text": "Remove {{name}}"
     },
-    "bots.whoCanAsk.onlyMe": {
-      "text": "Only me"
-    },
-    "bots.whoCanAsk.removeAll": {
-      "text": "Remove all"
-    },
-    "bots.whoCanAsk.removeAllPrompt_one": {
-      "text": "Remove all {{count}}?"
-    },
-    "bots.whoCanAsk.removeAllPrompt_other": {
-      "text": "Remove all {{count}}?"
-    },
     "bots.whoCanAsk.showMore": {
       "text": "Show {{count}} more"
     },
     "bots.whoCanAsk.showLess": {
       "text": "Show less"
-    },
-    "bots.whoCanAsk.selectedHeading": {
-      "text": "Selected"
-    },
-    "bots.whoCanAsk.canAsk": {
-      "text": "Can ask"
-    },
-    "bots.whoCanAsk.selected": {
-      "text": "{{count}} selected"
-    },
-    "bots.whoCanAsk.addOne": {
-      "text": "Add 1 person"
-    },
-    "bots.whoCanAsk.addMany": {
-      "text": "Add {{count}} people"
     },
     "bots.whoCanAsk.searchIn": {
       "text": "Search people in {{workspace}}"
@@ -70763,17 +71051,8 @@
     "bots.whoCanAsk.retry": {
       "text": "Try again"
     },
-    "bots.whoCanAsk.addedCount": {
-      "text": "{{count}} of {{max}} added"
-    },
     "bots.whoCanAsk.addFailed": {
       "text": "Couldn’t add {{names}}."
-    },
-    "bots.whoCanAsk.removeFailed": {
-      "text": "Couldn’t remove the people you added."
-    },
-    "bots.whoCanAsk.keptOnlyMe": {
-      "text": "Removed {{names}}."
     },
     "bots.whoCanAsk.fullBot": {
       "text": "Nobody was added: {{names}} would go past the {{count}} people a bot can have."
@@ -70790,11 +71069,8 @@
     "bots.whoCanAsk.addPeople": {
       "text": "Add people"
     },
-    "bots.whoCanAsk.removeAllPrompt": {
-      "text": "Remove all {{count}}?"
-    },
-    "bots.whoCanAsk.addSelected": {
-      "text": "Add {{count}}"
+    "bots.whoCanAsk.allAdded": {
+      "text": "They can already ask"
     },
     "bots.deepLink.missing": {
       "text": "That conversation isn't open on this computer."
@@ -70984,6 +71260,9 @@
     },
     "bots.connectors.title": {
       "text": "Connectors"
+    },
+    "bots.connectors.teams": {
+      "text": "Chat with the bot from Microsoft Teams channels, threads, and direct messages."
     },
     "bots.files.tab": {
       "text": "Files"
@@ -71177,9 +71456,6 @@
     "bots.linear.connection.finishSetup": {
       "text": "Finish setup"
     },
-    "bots.linear.whoCanAsk.outsiders": {
-      "text": "Everyone else in {{workspace}} gets a public reply to ask you."
-    },
     "bots.linear.whoCanAsk.needsSetup": {
       "text": "Finish setup to link your Linear account in {{workspace}}, then pick people here."
     },
@@ -71218,9 +71494,6 @@
     },
     "bots.linear.account.linkFromApp": {
       "text": "Link Linear from Orca on a computer paired to {{host}}."
-    },
-    "bots.linear.connect.connected": {
-      "text": "Linear connected."
     },
     "bots.github.connection.description": {
       "text": "{{repos}} · signed in as @{{login}}"
@@ -71299,9 +71572,6 @@
     },
     "bots.github.account.linkedOnHost": {
       "text": "Linked to {{host}}’s Orca account"
-    },
-    "bots.github.connect.connected": {
-      "text": "GitHub connected."
     },
     "bots.github.allRepositoriesShort": {
       "text": "all repositories"
@@ -71450,6 +71720,12 @@
     "bots.automations.on.telegramMessage": {
       "text": "On a Telegram message"
     },
+    "bots.automations.on.teamsMentioned": {
+      "text": "When you’re mentioned in Microsoft Teams"
+    },
+    "bots.automations.on.teamsMessage": {
+      "text": "On a Microsoft Teams message"
+    },
     "bots.automations.google.minutesBefore": {
       "text": "{{count}} min before"
     },
@@ -71549,9 +71825,6 @@
     "bots.accessRequest.decideFailed": {
       "text": "Couldn’t save your answer. Try again."
     },
-    "bots.connect.cancel": {
-      "text": "Cancel"
-    },
     "bots.connector.titleSeparator": {
       "text": " · "
     },
@@ -71566,9 +71839,6 @@
     },
     "bots.connector.credentialsUnreadable": {
       "text": "Couldn’t read credentials"
-    },
-    "bots.connector.credentialsUnreadableOwner": {
-      "text": "Couldn’t read the saved credentials on {{host}}. The owner has to set it up again on that computer."
     },
     "bots.connector.failedToStart": {
       "text": "Failed to start"
@@ -71857,6 +72127,9 @@
     },
     "bots.webhooks.errors.notFound": {
       "text": "This webhook was deleted."
+    },
+    "bots.webhooks.errors.goneOrNotShared": {
+      "text": "This webhook was deleted or isn’t shared with you."
     },
     "bots.webhooks.errors.unavailable": {
       "text": "Webhooks aren’t available right now."
@@ -74861,6 +75134,9 @@
     "bots.apps.line.lark": {
       "text": "Groups, threads, and direct messages"
     },
+    "bots.apps.line.teams": {
+      "text": "Channels, threads, and direct messages"
+    },
     "bots.apps.mcp.adding": {
       "text": "Adding {{app}}…"
     },
@@ -75004,9 +75280,6 @@
     },
     "bots.apps.addedCount": {
       "text": "{{count}} added"
-    },
-    "bots.apps.addedCaption": {
-      "text": "Added"
     },
     "bots.apps.chip.all": {
       "text": "All"
@@ -75617,6 +75890,9 @@
     "bots.chats.kindSide": {
       "text": "Side chat"
     },
+    "bots.chats.kindPlugin": {
+      "text": "Chat app"
+    },
     "bots.chats.waiting": {
       "text": "Waiting for you"
     },
@@ -75841,6 +76117,9 @@
     },
     "bots.cloudSignIn.discord": {
       "text": "Discord connects through Orca Cloud. Sign in to Orca to continue."
+    },
+    "bots.cloudSignIn.teams": {
+      "text": "Microsoft Teams connects through Orca Cloud. Sign in to Orca to continue."
     },
     "bots.tabs.homeDetail": {
       "text": "Home: the bot's main chat. Its memory, automations and requests from others land here."
@@ -76632,7 +76911,7 @@
       "text": "In a week"
     },
     "bots.items.snooze.inHours_one": {
-      "text": "In {{count}} hours"
+      "text": "In {{count}} hour"
     },
     "bots.items.snooze.inHours_other": {
       "text": "In {{count}} hours"
@@ -76796,12 +77075,6 @@
     "bots.search.announcement": {
       "text": "{{matches}}. {{paused}}"
     },
-    "bots.setup.forOnHost": {
-      "text": "for {{name}} on {{host}}"
-    },
-    "bots.setup.for": {
-      "text": "for {{name}}"
-    },
     "bots.usageLimit.continuesAt": {
       "text": "Continues at {{time}}"
     },
@@ -76867,6 +77140,12 @@
     },
     "bots.hover.openHome": {
       "text": "Open {{name}}’s Home"
+    },
+    "bots.failures.agentDisabledWithAlternatives": {
+      "text": "Bot agent \"{{agent}}\" is turned off in Agent settings on this host. Available agents on this host: {{agents}}."
+    },
+    "bots.failures.agentDisabledNoAlternatives": {
+      "text": "Bot agent \"{{agent}}\" is turned off in Agent settings on this host. No runnable bot agents are currently available on this host."
     },
     "bots.failures.itemsReadOnly": {
       "text": "This Orca is older than the one that last changed your items. Update Orca to edit them."
@@ -77001,7 +77280,7 @@
       "text": "Paste the whole address the sign-in page ended on."
     },
     "bots.failures.toolSignInAddressWrong": {
-      "text": "That isn't the address this sign-in ends on. Start it again with Connect, sign in, then paste the address your browser shows."
+      "text": "That address doesn’t match this sign-in. Paste the last address your browser showed after signing in, or start sign-in again."
     },
     "bots.failures.toolSignInEnded": {
       "text": "The sign-in had already ended or timed out. Start it again with Connect."
@@ -77282,6 +77561,24 @@
     "bots.notices.accessAsked": {
       "text": "{{person}} asked to use {{bot}}"
     },
+    "bots.notices.answerNotSent": {
+      "text": "{{bot}}'s answer didn't reach {{app}}"
+    },
+    "bots.notices.answerRefused": {
+      "text": "{{app}} refused it. The answer is in Orca."
+    },
+    "bots.notices.answerLate": {
+      "text": "{{app}} is not taking it yet. Orca keeps trying for a day."
+    },
+    "bots.notices.answerTooOld": {
+      "text": "{{app}} did not take it within a day. The answer is in Orca."
+    },
+    "bots.notices.answerMayMiss": {
+      "text": "Part of {{bot}}'s answer may be missing in {{app}}"
+    },
+    "bots.notices.answerUnsure": {
+      "text": "{{app}} did not confirm this part:"
+    },
     "bots.notices.webhookNeedsLook": {
       "text": "{{bot}}'s webhook needs a look"
     },
@@ -77519,9 +77816,6 @@
     "bots.batchMenu.unmuteCount": {
       "text": "Unmute Notifications for {{count}}"
     },
-    "bots.discord.connect.linked": {
-      "text": "Discord linked."
-    },
     "bots.discord.connection.yourDefaultHere": {
       "text": "Your default here: {{name}}"
     },
@@ -77560,12 +77854,6 @@
     },
     "bots.discord.whoCanAsk.roleNote": {
       "text": "Anyone with {{roles}} in {{server}} can ask {{name}} and use its tools. Approvals still need {{owner}}."
-    },
-    "bots.discord.whoCanAsk.addOneRole": {
-      "text": "Add 1 role"
-    },
-    "bots.discord.whoCanAsk.addSelected": {
-      "text": "Add {{count}}"
     },
     "bots.discord.whoCanAsk.searchIn": {
       "text": "Search Discord roles or people in {{server}}"
@@ -77636,9 +77924,6 @@
     "bots.discord.account.unlinked": {
       "text": "Add Discord from Connectors or Settings › Accounts › Linked accounts to link your account."
     },
-    "bots.telegram.card.thisComputer": {
-      "text": "this computer"
-    },
     "bots.telegram.card.checkPrivacyFailed": {
       "text": "Could not check Telegram privacy mode."
     },
@@ -77699,9 +77984,6 @@
     "bots.telegram.card.installedBy": {
       "text": "installed by {{owner}}"
     },
-    "bots.telegram.card.disconnected": {
-      "text": "Disconnected"
-    },
     "bots.telegram.card.conflict": {
       "text": "Polling conflict"
     },
@@ -77714,14 +77996,8 @@
     "bots.telegram.card.finishSetup": {
       "text": "Finish setup"
     },
-    "bots.telegram.card.waitingForPairCode": {
-      "text": "Waiting for the pair code"
-    },
     "bots.telegram.card.diagnosticsCopyFailed": {
       "text": "Could not copy diagnostics to clipboard"
-    },
-    "bots.telegram.card.setUpAgain": {
-      "text": "Set up again"
     },
     "bots.telegram.card.credentialsUnreadableDetail": {
       "text": "Couldn’t read the saved Telegram credentials on {{host}}. They may have been saved by another copy of Orca. Setting it up again replaces saved Telegram bots for all agents here."
@@ -77753,11 +78029,41 @@
     "bots.telegram.setupTitle": {
       "text": "Set up Telegram"
     },
+    "bots.pluginChat.whoCanAsk.notYet": {
+      "text": "People can be added here once they have written to {{name}} in {{app}}."
+    },
+    "bots.pluginChat.removeTitle": {
+      "text": "Remove {{app}}?"
+    },
+    "bots.pluginChat.removeNote": {
+      "text": "Its login is deleted, and nobody can ask {{name}} there any more. The plugin stays installed."
+    },
+    "bots.pluginChat.removeConfirm": {
+      "text": "Remove"
+    },
+    "bots.pluginChat.removeFailed": {
+      "text": "Could not remove {{app}}."
+    },
+    "bots.pluginChat.through": {
+      "text": "Through the plugin {{plugin}}"
+    },
+    "bots.pluginChat.removeAction": {
+      "text": "Remove {{app}}…"
+    },
+    "bots.pluginChat.signedOut": {
+      "text": "{{app}} signed {{name}} out. Reconnect to continue."
+    },
+    "bots.pluginChat.blocked": {
+      "text": "{{app}} doesn’t let {{name}} in."
+    },
+    "bots.pluginChat.loginLost": {
+      "text": "Its saved login is gone. Reconnect to continue."
+    },
+    "bots.pluginChat.howToAsk": {
+      "text": "Direct message <code>{{handle}}</code>, or mention it in a group. Reply to its messages to continue."
+    },
     "bots.lark.service.combined": {
       "text": "Feishu / Lark"
-    },
-    "bots.lark.manual.pairingPrompt": {
-      "text": "Send this message in a direct message to {{name}} in {{service}} so Orca knows you own the app."
     },
     "bots.lark.whoCanAsk.peopleIn": {
       "text": "People in {{org}}"
@@ -77770,12 +78076,6 @@
     },
     "bots.lark.whoCanAsk.groupTag": {
       "text": "Group"
-    },
-    "bots.lark.whoCanAsk.addOneGroup": {
-      "text": "Add 1 group"
-    },
-    "bots.lark.whoCanAsk.addManyGroups": {
-      "text": "Add {{count}} groups"
     },
     "bots.lark.whoCanAsk.loadFailedWithGroups": {
       "text": "Could not load people or groups from {{service}}. Try again."
@@ -77791,6 +78091,12 @@
     },
     "bots.lark.whoCanAsk.noMatchWithGroups": {
       "text": "No group or person matching “{{query}}”"
+    },
+    "bots.lark.whoCanAsk.noMatchColleaguesDetail": {
+      "text": "Groups {{name}} is in and people it may look up in {{org}} appear here."
+    },
+    "bots.lark.whoCanAsk.findColleagues": {
+      "text": "To find any colleague by name, <permissions>let this app look people up</permissions>"
     },
     "bots.lark.whoCanAsk.noMatchWithGroupsDetail": {
       "text": "Groups {{name}} is in and people it has seen in {{org}} appear here."
@@ -77935,45 +78241,6 @@
     },
     "bots.chatAgentSwitch.defaultStays": {
       "text": "{{name}}’s default stays {{agent}}. Switch in Home Chat to change it."
-    },
-    "bots.followUpsChangeNotice.title": {
-      "text": "New: bots read follow-ups sooner"
-    },
-    "bots.followUpsChangeNotice.details": {
-      "text": "Details"
-    },
-    "bots.followUpsChangeDialog.title": {
-      "text": "Messages to a busy bot"
-    },
-    "bots.followUpsChangeDialog.description": {
-      "text": "What happens when you send a message while a bot is working."
-    },
-    "bots.followUpsChangeDialog.steerTitle": {
-      "text": "Pick up at the next step"
-    },
-    "bots.followUpsChangeDialog.steerTag": {
-      "text": "New default"
-    },
-    "bots.followUpsChangeDialog.steerDescription": {
-      "text": "Faster, and corrections land sooner. The bot may change course mid-task."
-    },
-    "bots.followUpsChangeDialog.queueTitle": {
-      "text": "Wait until done"
-    },
-    "bots.followUpsChangeDialog.queueTag": {
-      "text": "Previous"
-    },
-    "bots.followUpsChangeDialog.queueDescription": {
-      "text": "Current work isn’t interrupted, but your message waits its turn."
-    },
-    "bots.followUpsChangeDialog.footnote": {
-      "text": "Slack messages aren’t affected. You can change this anytime in Settings › Bots."
-    },
-    "bots.followUpsChangeDialog.usePrevious": {
-      "text": "Use previous"
-    },
-    "bots.followUpsChangeDialog.keepNew": {
-      "text": "Keep new default"
     },
     "bots.pins.saveFailed": {
       "text": "Could not save pins on this device."
@@ -78142,6 +78409,93 @@
     },
     "bots.offlineSkills.onDrive": {
       "text": "Skills not loaded from offline projects on a Windows drive: {{projects}}. See each project in the sidebar for how to open it, then start a new chat."
+    },
+    "bots.teams.connection.addCompanyShort": {
+      "text": "Add company"
+    },
+    "bots.teams.connection.addCompany": {
+      "text": "Add to another company"
+    },
+    "bots.teams.connection.openSetup": {
+      "text": "Open setup"
+    },
+    "bots.teams.connection.stopped": {
+      "text": "{{name}} can’t answer in Teams right now."
+    },
+    "bots.teams.connection.connected": {
+      "text": "connected"
+    },
+    "bots.teams.connection.connectedByYou": {
+      "text": "connected by you"
+    },
+    "bots.teams.connection.waitingAdmin": {
+      "text": "An admin of the company has to act before {{name}} can answer in Teams."
+    },
+    "bots.teams.disconnect.title": {
+      "text": "Disconnect {{name}} from {{company}}?"
+    },
+    "bots.teams.disconnect.unfinished": {
+      "text": "This ends the setup of {{name}} in Teams."
+    },
+    "bots.teams.disconnect.note": {
+      "text": "{{name}} stops answering in Teams at once. It stays in your company’s list of Teams apps until an admin removes it there."
+    },
+    "bots.teams.disconnect.confirm": {
+      "text": "Disconnect"
+    },
+    "bots.teams.disconnect.from": {
+      "text": "Disconnect from {{company}}…"
+    },
+    "bots.teams.disconnect.menu": {
+      "text": "Disconnect…"
+    },
+    "bots.teams.howToAsk": {
+      "text": "Mention <code>@{{name}}</code> in a channel it is in, or send it a direct message."
+    },
+    "bots.teams.status.attention": {
+      "text": "Needs attention"
+    },
+    "bots.teams.status.waitingAdmin": {
+      "text": "Waiting for admin"
+    },
+    "bots.teams.status.making": {
+      "text": "Setting up"
+    },
+    "bots.teams.whoCanAsk.place": {
+      "text": "{{name}}’s teams"
+    },
+    "bots.teams.whoCanAsk.noMatchDetail": {
+      "text": "Only people in a team you share with {{name}} can be added. Anyone else gets a private note to ask you."
+    },
+    "bots.teams.whoCanAsk.outsiders": {
+      "text": "Everyone else at {{company}} gets a private note to ask you."
+    },
+    "bots.teams.whoCanAsk.outsidersUnnamed": {
+      "text": "Everyone else at your company gets a private note to ask you."
+    },
+    "bots.teams.whoCanAsk.notYet": {
+      "text": "Finish setup first to pick the people who can ask {{name}} in Teams."
+    },
+    "bots.teams.update.button": {
+      "text": "Update in Teams"
+    },
+    "bots.teams.update.old": {
+      "text": "Teams still shows {{name}}’s old name or picture."
+    },
+    "bots.teams.unreadable.team": {
+      "text": "{{name}} can’t read earlier messages in {{team}}. A team owner can fix it: remove {{name}} from the team and add it again."
+    },
+    "bots.teams.unreadable.unnamed": {
+      "text": "{{name}} can’t read earlier messages in a team. A team owner can fix it: remove {{name}} from the team and add it again."
+    },
+    "bots.member.teamPaused": {
+      "text": "This agent's computer can't check your team right now. You can use it again once it can."
+    },
+    "bots.member.askAdmin": {
+      "text": "Only an Admin can do this. Ask {{names}}."
+    },
+    "bots.member.adminOnly": {
+      "text": "Only an Admin can do this."
     },
     "plugins.catalogWindowsGitMissing": {
       "text": "Orca can’t find Git on Windows. Git in WSL alone won’t work. Install Git for Windows or add Git to the Windows PATH, then restart Orca and refresh."
@@ -78470,8 +78824,23 @@
     "speechModelUpdate.pill.downloadingTooltip": {
       "text": "{{done}} of {{size}} MB"
     },
+    "speechModelUpdate.pill.english": {
+      "text": "English"
+    },
+    "speechModelUpdate.pill.european": {
+      "text": "25 European"
+    },
+    "speechModelUpdate.pill.cjk": {
+      "text": "CJK + English"
+    },
+    "speechModelUpdate.pill.allLanguages": {
+      "text": "All ~100 languages"
+    },
+    "speechModelUpdate.pill.advanced": {
+      "text": "Settings → Voice · Cloud and advanced"
+    },
     "speechModelUpdate.pill.ready": {
-      "text": "Dictation is ready. Press <kbd></kbd>"
+      "text": "Dictation is ready · Press <kbd></kbd>"
     },
     "speechModelUpdate.pill.readyNoShortcut": {
       "text": "Dictation is ready."
@@ -78718,6 +79087,9 @@
     },
     "languages.byPublisher": {
       "text": "by {{publisher}}"
+    },
+    "languages.orcaOfficial": {
+      "text": "Orca official"
     },
     "languages.deviceTag": {
       "text": "your device"
@@ -79592,6 +79964,12 @@
     "statusBar.usage.blockedUntilResetUnknown": {
       "text": "Blocked until the {{window}} limit resets"
     },
+    "statusBar.usage.limitReached": {
+      "text": "{{limit}} limit reached · {{usage}}"
+    },
+    "statusBar.usage.modelWeekly": {
+      "text": "{{model}} weekly"
+    },
     "statusBar.usage.cursorModelsPool": {
       "text": "Cursor Models"
     },
@@ -80009,9 +80387,6 @@
     "sidebarPill.readyTitle": {
       "text": "Orca v{{v}} ready"
     },
-    "sidebarPill.restart": {
-      "text": "Restart"
-    },
     "agentOptions.modelDescription.claudeFable": {
       "text": "Most capable for the hardest, longest-running tasks"
     },
@@ -80081,6 +80456,30 @@
     "hostCopy.piDialogTooLarge": {
       "text": "Pi requested a dialog that was too large or exceeded the open dialog limit, so Orca cancelled it."
     },
+    "hostCopy.branchNoLongerAvailable": {
+      "text": "This branch is no longer available. Refresh the branch list and choose another branch."
+    },
+    "hostCopy.branchRemotesUnreadable": {
+      "text": "Orca couldn't read this repository's remotes. Check its remote settings in a terminal, then try again."
+    },
+    "hostCopy.branchRemoteNotConfigured": {
+      "text": "This remote is no longer configured. Fetch from a configured remote, then try again."
+    },
+    "hostCopy.branchAlreadyExists": {
+      "text": "A local branch named {{branch}} already exists. Switch to that branch instead."
+    },
+    "hostCopy.branchCheckedOutElsewhere": {
+      "text": "Checked out in {{path}}. Open that workspace or switch its branch in a terminal, then try again."
+    },
+    "hostCopy.branchTrackingNotFetched": {
+      "text": "Orca couldn't set up tracking for {{branch}} because this remote branch isn't included in the remote's fetch settings. Update that remote's fetch settings, fetch the branch, then try again."
+    },
+    "hostCopy.branchTrackingBusy": {
+      "text": "Orca couldn't set up tracking because another Git action is updating this repository. Wait for it to finish, then try again."
+    },
+    "hostCopy.branchSwitchFailed": {
+      "text": "Orca couldn't switch branches. Check this repository in a terminal, then try again."
+    },
     "hostCopy.workspacePortInvalidTarget": {
       "text": "Invalid process or port."
     },
@@ -80110,6 +80509,9 @@
     },
     "hostCopy.workspacePortNotOnServer": {
       "text": "This workspace does not run on this server."
+    },
+    "hostCopy.gitLabJobTraceHeadOmitted": {
+      "text": "[Earlier log output omitted: this job log is too large to load in full.]"
     },
     "ports.relayedForwards.thisComputer": {
       "text": "The computer this WSL host runs on"
@@ -80177,9 +80579,6 @@
     "forms.port": {
       "text": "Enter a port from 1 to 65535."
     },
-    "threads.untitled": {
-      "text": "New thread"
-    },
     "threads.error": {
       "text": "Could not start thread"
     },
@@ -80222,12 +80621,6 @@
     "threads.finishedUnread": {
       "text": "Agent finished · Unread"
     },
-    "threads.delete": {
-      "text": "Delete thread"
-    },
-    "threads.deleteTitle": {
-      "text": "Delete thread “{{title}}”?"
-    },
     "threads.deleteClosed": {
       "text": "This removes the thread from the sidebar. Saved sessions and workspace files are kept."
     },
@@ -80243,8 +80636,11 @@
     "threads.closeError": {
       "text": "Could not close the thread."
     },
-    "threads.deleteError": {
-      "text": "Could not delete the thread."
+    "threads.deleteMenu": {
+      "text": "Delete Thread"
+    },
+    "threads.deleteCountMenu": {
+      "text": "Delete {{count}} Threads"
     },
     "threads.doneError": {
       "text": "Could not save the thread status."
@@ -80299,6 +80695,9 @@
     },
     "threads.host": {
       "text": "Threads without a project are unavailable on this host. Start in an open workspace instead."
+    },
+    "threads.hostPending": {
+      "text": "Wait for Orca to verify this host, then try again."
     },
     "threads.homeError": {
       "text": "Could not start a thread without a project."
@@ -80377,6 +80776,66 @@
     },
     "threads.unconfirmed": {
       "text": "Unconfirmed"
+    },
+    "threads.snooze.until": {
+      "text": "Snooze until"
+    },
+    "threads.snooze.time": {
+      "text": "Time"
+    },
+    "threads.snooze.pickLater": {
+      "text": "Pick a later time"
+    },
+    "threads.snooze.untilTime": {
+      "text": "Snooze until {{time}}"
+    },
+    "threads.snooze.action": {
+      "text": "Snooze thread"
+    },
+    "threads.snooze.menu": {
+      "text": "Snooze"
+    },
+    "threads.snooze.pick": {
+      "text": "Pick a time…"
+    },
+    "threads.snooze.forHours_one": {
+      "text": "{{count}} hour"
+    },
+    "threads.snooze.forHours_other": {
+      "text": "{{count}} hours"
+    },
+    "threads.snooze.tomorrow": {
+      "text": "Tomorrow"
+    },
+    "threads.snooze.nextWeek": {
+      "text": "Next week"
+    },
+    "threads.snooze.now": {
+      "text": "now"
+    },
+    "threads.snooze.inMinutes": {
+      "text": "in {{minutes}}m"
+    },
+    "threads.snooze.inHours": {
+      "text": "in {{hours}}h"
+    },
+    "threads.snooze.inDays": {
+      "text": "in {{days}}d"
+    },
+    "threads.snooze.wake": {
+      "text": "Wake thread"
+    },
+    "threads.snooze.woke": {
+      "text": "Woke"
+    },
+    "threads.snooze.section": {
+      "text": "Snoozed"
+    },
+    "threads.snooze.wokeFrom": {
+      "text": "Woke from snooze"
+    },
+    "threads.snooze.quarterHour": {
+      "text": "15 minutes"
     },
     "repoBaseRefPicker.wslDistroStopped": {
       "text": "WSL distro '{{distro}}' is not running."
@@ -80888,6 +81347,12 @@
     "startPage.commandPlaceholder": {
       "text": "Command to run (optional)"
     },
+    "startPage.openBrowser": {
+      "text": "Open browser"
+    },
+    "startPage.newFile": {
+      "text": "New file"
+    },
     "startPage.disconnected": {
       "text": "{{name}} is disconnected."
     },
@@ -80906,6 +81371,9 @@
     "startPage.missingBaseBranchHelp": {
       "text": "Create an initial commit (for example on main), or pick another branch to start from in Options, then try again."
     },
+    "startPage.moreProjects": {
+      "text": "+{{count}} more"
+    },
     "startPage.projectOrFolder": {
       "text": "Project or folder"
     },
@@ -80917,6 +81385,9 @@
     },
     "startPage.whereSearch": {
       "text": "Search workspaces"
+    },
+    "startPage.recentPlaces": {
+      "text": "Recent"
     },
     "startPage.namedPlace": {
       "text": "{{place}} “{{name}}”"
@@ -81037,6 +81508,159 @@
     },
     "startPage.noTypedSources": {
       "text": "No issues or pull requests yet"
+    },
+    "startPage.hostNeedsProject": {
+      "text": "Needs a project"
+    },
+    "startPage.hostChanged": {
+      "text": "This host changed. Choose a host again before sending."
+    },
+    "startPage.chooseDraftHost": {
+      "text": "Choose a host for this draft before sending."
+    },
+    "startPage.hostUnavailable": {
+      "text": "This host is unavailable. Choose another host."
+    },
+    "startPage.hostUpdate.updateAndSend": {
+      "text": "Update & send"
+    },
+    "startPage.hostUpdate.updateAndStart": {
+      "text": "Update & start"
+    },
+    "startPage.hostUpdate.retry": {
+      "text": "Retry update"
+    },
+    "startPage.hostUpdate.gettingReady": {
+      "text": "Getting ready"
+    },
+    "startPage.hostUpdate.restarting": {
+      "text": "Restarting"
+    },
+    "startPage.hostUpdate.updating": {
+      "text": "Updating"
+    },
+    "startPage.hostUpdate.updatingProgress": {
+      "text": "Updating {{percent}}%"
+    },
+    "startPage.hostUpdate.stepDownload": {
+      "text": "On {{host}}, open {{url}}"
+    },
+    "startPage.hostUpdate.stepInstall": {
+      "text": "Install Orca over the old version"
+    },
+    "startPage.hostUpdate.stepOpen": {
+      "text": "Open Orca again"
+    },
+    "startPage.hostUpdate.hostRestarting": {
+      "text": "Restarting Orca on {{host}}"
+    },
+    "startPage.hostUpdate.hostUpdating": {
+      "text": "Updating Orca on {{host}}"
+    },
+    "startPage.hostUpdate.checking": {
+      "text": "Checking {{host}} for an update…"
+    },
+    "startPage.hostUpdate.checkFailed": {
+      "text": "Couldn't check {{host}} for an update"
+    },
+    "startPage.hostUpdate.failed": {
+      "text": "Couldn't update Orca on {{host}}"
+    },
+    "startPage.hostUpdate.chat": {
+      "text": "Opens in a terminal on {{host}}"
+    },
+    "startPage.hostUpdate.tooOld": {
+      "text": "Orca on {{host}} is too old"
+    },
+    "startPage.hostUpdate.dontSend": {
+      "text": "Don't send"
+    },
+    "startPage.hostUpdate.sendsAfter": {
+      "text": "Stay here to send once {{host}} is back"
+    },
+    "startPage.hostUpdate.review": {
+      "text": "Update…"
+    },
+    "startPage.hostUpdate.firstDisconnects_one": {
+      "text": "May disconnect {{count}} terminal on {{host}}"
+    },
+    "startPage.hostUpdate.firstDisconnects_other": {
+      "text": "May disconnect {{count}} terminals on {{host}}"
+    },
+    "startPage.hostUpdate.first": {
+      "text": "Updates Orca on {{host}} first"
+    },
+    "startPage.hostUpdate.updateForChat": {
+      "text": "Update for chat"
+    },
+    "startPage.hostUpdate.update": {
+      "text": "Update"
+    },
+    "startPage.hostUpdate.byHand": {
+      "text": "Update by hand"
+    },
+    "startPage.hostUpdate.details": {
+      "text": "Details"
+    },
+    "startPage.hostUpdate.showSteps": {
+      "text": "Show steps"
+    },
+    "startPage.hostUpdate.title": {
+      "text": "Update Orca on {{host}}"
+    },
+    "startPage.hostUpdate.disconnects_one": {
+      "text": "Orca restarts there, which may disconnect {{count}} open terminal for a moment."
+    },
+    "startPage.hostUpdate.disconnects_other": {
+      "text": "Orca restarts there, which may disconnect {{count}} open terminals for a moment."
+    },
+    "startPage.hostUpdate.updateAnyway": {
+      "text": "Update anyway"
+    },
+    "startPage.hostUpdate.copyFailed": {
+      "text": "Couldn't copy the steps."
+    },
+    "startPage.hostUpdate.copied": {
+      "text": "Copied"
+    },
+    "startPage.hostUpdate.copySteps": {
+      "text": "Copy steps"
+    },
+    "startPage.hostUpdate.notSent": {
+      "text": "Orca on {{host}} is updated, but your task wasn't sent. Check the choices under it, then send it."
+    },
+    "startPage.alwaysStartNew": {
+      "text": "Always start in a new workspace?"
+    },
+    "startPage.alwaysStartLast": {
+      "text": "Always start in your last workspace?"
+    },
+    "tabMove.busy": {
+      "text": "This tab is still starting. Try again in a moment."
+    },
+    "tabMove.stays": {
+      "text": "This tab belongs to its workspace."
+    },
+    "tabMove.unsaved": {
+      "text": "Save this file before moving it to another window."
+    },
+    "tabMove.alreadyOpen": {
+      "text": "This file is already open in that workspace."
+    },
+    "tabMove.failed": {
+      "text": "Could not move the tab to that workspace."
+    },
+    "tabMove.otherHost": {
+      "text": "Tabs can only move between workspaces on the same host."
+    },
+    "tabMove.menuItem": {
+      "text": "Move to Workspace…"
+    },
+    "tabMove.title": {
+      "text": "Move Tab to Workspace"
+    },
+    "tabMove.description": {
+      "text": "Choose a workspace on the same host."
     }
   }
 }
